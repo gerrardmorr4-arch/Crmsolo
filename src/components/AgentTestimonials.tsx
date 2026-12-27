@@ -47,13 +47,13 @@ const FINDINGS: EditorialFinding[] = [
     id: 'streak',
     crmName: 'Streak',
     slug: 'streak-for-real-estate-agents',
-    score: 9.0,
-    priceLabel: 'free tier',
+    score: 8.4,
+    priceLabel: 'pipelines from $49/mo',
     bestFor: 'Gmail-native workflow and zero-friction inbox organization',
     strengths: [
       'No separate web browser tab required — it lives entirely inside your standard Gmail inbox layout.',
       'Unmatched ease of use: looks and feels like a beautiful spreadsheet layered on top of your email threads.',
-      'The Free tier is highly capable, letting you track unlimited deals and log emails with zero friction.',
+      'Pipelines and email logging live inside Gmail; the free plan is email tools only, with no pipelines.',
       'Excellent email open tracking tells you exactly who is reading your property sheets and when.'
     ],
     tradeOffs: [
@@ -68,8 +68,8 @@ const FINDINGS: EditorialFinding[] = [
     id: 'followupboss',
     crmName: 'Follow Up Boss',
     slug: 'followupboss-for-real-estate-agents',
-    score: 9.5,
-    priceLabel: 'from $69/mo',
+    score: 8.8,
+    priceLabel: '$69/mo + $39 calling',
     bestFor: 'Active lead conversion & high-volume lead follow-up',
     strengths: [
       'Highly specialized for real estate out-of-the-box — hooks into the major portals and local listing services instantly with zero setup.',
@@ -78,7 +78,7 @@ const FINDINGS: EditorialFinding[] = [
       'Exceptional customer support team that understands the real estate transaction cycle inside and out.'
     ],
     tradeOffs: [
-      'No free tier — after the 14-day trial, the entry price is $69/mo, which is high for brand new agents on a strict budget.',
+      'No free tier — Grow is $69/mo ($58 annual) and calling adds $39/mo ($33 annual), so budget $91–$108/mo solo.',
       'Pricing can escalate quickly if you add assistants or want the built-in dialer plan.',
       "Does not have a strict, visual stage-change checklist enforcement tool like Pipedrive's deal-stage locks."
     ],
@@ -117,7 +117,7 @@ const FINDINGS: EditorialFinding[] = [
     ],
     tradeOffs: [
       'Completely useless if your agency uses Microsoft Outlook or Office 365.',
-      'Starting price of $29/mo is higher than Streak, and the Starter tier limits you to 2,500 contacts.'
+      'Basic is $29/mo ($23 annual) for up to 2,500 contacts; automation and bulk email wait for Professional.'
     ],
     bgColor: 'bg-accent/10',
     textColor: 'text-accent'

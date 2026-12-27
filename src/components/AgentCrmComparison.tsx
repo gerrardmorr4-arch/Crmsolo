@@ -51,17 +51,17 @@ const ROWS: ComparisonRow[] = [
     id: 'streak',
     name: 'Streak',
     slug: 'streak-for-real-estate-agents',
-    score: 9.0,
-    startingPrice: 0,
-    priceLabel: 'Free tier',
+    score: 8.4,
+    startingPrice: 49,
+    priceLabel: '$49/mo pipelines',
     bestFor: 'Gmail-native workflow and zero-friction inbox organization',
-    freeTier: true,
+    freeTier: false,
     googleWorkspaceNative: true,
     builtForRealEstate: false,
     strengths: [
       'No separate web browser tab required — it lives entirely inside your standard Gmail inbox layout.',
       'Unmatched ease of use: looks and feels like a beautiful spreadsheet layered on top of your email threads.',
-      'The Free tier is highly capable, letting you track unlimited deals and log emails with zero friction.',
+      'Pipelines and email logging live inside Gmail, so follow-up happens where conversations already are.',
       'Excellent email open tracking tells you exactly who is reading your property sheets and when.'
     ],
     tradeOffs: [
@@ -74,9 +74,9 @@ const ROWS: ComparisonRow[] = [
     id: 'followupboss',
     name: 'Follow Up Boss',
     slug: 'followupboss-for-real-estate-agents',
-    score: 9.5,
+    score: 8.8,
     startingPrice: 69,
-    priceLabel: '$69/mo',
+    priceLabel: '$69/mo + $39 calling',
     bestFor: 'Active lead conversion & high-volume lead follow-up',
     freeTier: false,
     googleWorkspaceNative: false,
@@ -88,7 +88,7 @@ const ROWS: ComparisonRow[] = [
       'Exceptional customer support team that understands the real estate transaction cycle inside and out.'
     ],
     tradeOffs: [
-      'No free tier — after the 14-day trial, the entry price is $69/mo, which is high for brand new agents on a strict budget.',
+      'No free tier — Grow is $69/mo ($58 annual) and calling adds $39/mo ($33 annual), so budget $91–$108/mo solo.',
       'Pricing can escalate quickly if you add assistants or want the built-in dialer plan.',
       "Does not have a strict, visual stage-change checklist enforcement tool like Pipedrive's deal-stage locks."
     ]
@@ -131,7 +131,7 @@ const ROWS: ComparisonRow[] = [
     ],
     tradeOffs: [
       'Completely useless if your agency uses Microsoft Outlook or Office 365.',
-      'Starting price of $29/mo is higher than Streak, and the Starter tier limits you to 2,500 contacts.'
+      'Basic is $29/mo ($23 annual) for up to 2,500 contacts; automation and bulk email wait for Professional.'
     ]
   },
   {
@@ -146,11 +146,11 @@ const ROWS: ComparisonRow[] = [
     googleWorkspaceNative: false,
     builtForRealEstate: false,
     strengths: [
-      'The most generous free tier in the software industry: store up to 1,000,000 contacts with zero expiration.',
+      'Free CRM covers up to 2 users and 1,000 contacts, with pipeline, email tracking and meeting links.',
       'Includes a built-in meeting scheduler link that syncs with Google Calendar and Outlook.'
     ],
     tradeOffs: [
-      'Paid upgrade tiers escalate dramatically (Pro plans can exceed $400-$500/month).',
+      'Professional is about $90/seat/mo billed annually plus required onboarding, so the upgrade cliff is steep.',
       'Generic corporate SaaS terminology (e.g. "Deals", "Companies") rather than real estate terms (e.g. "Listings").'
     ]
   }
