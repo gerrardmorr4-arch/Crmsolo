@@ -229,7 +229,7 @@ export function updateMetaTags(options: SEOOptions) {
       'founder': {
         '@type': 'Person',
         'name': 'Eugene Boniface',
-        'jobTitle': 'Chief Analyst & Real Estate Systems Strategist'
+        'jobTitle': 'Founder, Editor'
       }
     }
   ];

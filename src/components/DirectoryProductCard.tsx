@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { outboundRel, isTrackedReferral } from '../lib/outbound';
 import NavLink from './NavLink';
 import { CRMReview } from '../types';
 import { 
@@ -175,12 +176,15 @@ export const DirectoryProductCard: React.FC<DirectoryProductCardProps> = ({
                 id={`directory-cta-visit-${review.id}`}
                 href={review.affiliateLink}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel={outboundRel(review.affiliateLink)}
                 className="w-full flex items-center justify-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 px-4 rounded-xl text-xs sm:text-sm shadow-sm transition active:scale-95"
               >
                 <span>Visit Official Site</span>
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
+              {isTrackedReferral(review.affiliateLink) && (
+                <p className="text-[10px] text-slate-500 text-center">Referral link — we may earn a commission.</p>
+              )}
 
               <button
                 id={`directory-read-review-${review.id}`}

@@ -57,10 +57,14 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
   const handleContactSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (contactName && contactEmail && contactMessage) {
+      // No form backend is connected: open the visitor's email app with the
+      // message pre-filled instead of pretending it was sent.
+      const subject = encodeURIComponent(`CRMsolo contact: ${contactSubject}`);
+      const body = encodeURIComponent(
+        `Name: ${contactName}\nEmail: ${contactEmail}\nTopic: ${contactSubject}\n\n${contactMessage}`
+      );
+      window.location.href = `mailto:Eugeneboniface4@yahoo.com?subject=${subject}&body=${body}`;
       setFormSubmitted(true);
-      setContactName('');
-      setContactEmail('');
-      setContactMessage('');
     }
   };
 
@@ -98,7 +102,7 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
                 About CRMsolo &amp; Our Mission
               </h1>
               <p className="text-gray-400 text-xs font-mono">
-                FOUNDED BY AN INDEPENDENT RESIDENTIAL BROKER FOR THE INDUSTRY
+                AN INDEPENDENT EDITORIAL SITE FOR SOLO AGENTS
               </p>
             </div>
 
@@ -111,9 +115,9 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
                 EB
               </div>
               <div className="space-y-1 text-center md:text-left">
-                <h2 className="font-bold text-primary font-display text-base">Eugene Boniface, Founder &amp; Chief Analyst</h2>
+                <h2 className="font-bold text-primary font-display text-base">Eugene Boniface, Founder &amp; Editor</h2>
                 <p className="text-xs text-gray-600 leading-relaxed">
-                  Eugene Boniface is an independent real estate technology practitioner and founder of CRMsolo. Based in Ferrol, Spain, Eugene reviews sales management tools, CRM automation platforms, and lead pipeline software to help solo brokers streamline daily workflows without corporate clutter.
+                  Eugene Boniface founded CRMsolo and edits its reviews. Based in Ferrol, Spain, he researches CRM and planning software from vendor documentation, published pricing, and release notes, and writes for solo agents who need practical tools without enterprise bloat. CRMsolo does not claim first-hand lab testing: ratings are editorial assessments, as explained on the methodology page.
                 </p>
                 <div className="pt-2 text-[11px] text-gray-500 font-mono flex flex-wrap justify-center md:justify-start gap-4">
                   <span>📍 Avenida de Esteiro 161, Ferrol, Spain</span>
@@ -123,7 +127,7 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
             </div>
 
             <div className="space-y-3">
-              <h2 className="font-display font-bold text-lg text-primary">Why independent agents trust CRMsolo:</h2>
+              <h2 className="font-display font-bold text-lg text-primary">How CRMsolo works:</h2>
               <ul className="space-y-2.5 text-xs text-gray-600">
                 <li className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-accent shrink-0 mt-0.5" />
@@ -131,13 +135,35 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-accent shrink-0 mt-0.5" />
-                  <span><strong>Zero-Fluff scoring:</strong> We score based on mobile response lag, speed of custom property fields, and cost per feature.</span>
+                  <span><strong>Plain scoring:</strong> We score mobile usefulness, real-estate fit, pricing transparency, and everyday ease of use — the criteria and weights are published on the methodology page.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-accent shrink-0 mt-0.5" />
                   <span><strong>No gated calculators:</strong> Our ROI estimator works completely without requiring an email unlock.</span>
                 </li>
               </ul>
+            </div>
+
+            <div className="space-y-3 text-sm text-gray-600 leading-relaxed">
+              <h2 className="font-display font-bold text-lg text-primary">Editorial policy</h2>
+              <p>
+                Reviews are written from vendor documentation, published pricing pages, release notes, and
+                user-reported behaviour. Where pricing or features have changed since a review was updated,
+                the vendor's current page is the source of truth — please tell us via the contact page and we
+                will correct the review. Scores are our editorial judgement for a solo-agent use case, not a
+                measurement, and no vendor can pay to change a score.
+              </p>
+              <p>
+                The site is funded by tracked referral links for a small number of vendors (currently Pipedrive
+                and Streak) and, if approved, advertising. That funding is disclosed on the affiliate
+                disclosure page and next to referral calls to action. Other vendor links are direct links
+                that earn CRMsolo nothing.
+              </p>
+              <p>
+                We do not publish customer testimonials, aggregate ratings, or first-hand testing claims we
+                cannot support. If you spot a claim on this site that looks unsupported, contact us and we
+                will review it.
+              </p>
             </div>
           </div>
         )}
@@ -152,12 +178,19 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
             <p className="text-gray-600 text-sm leading-relaxed">
               CRMsolo ratings are an editorial assessment, not a controlled or independently audited benchmark. We determine each 0-10 score by weighing four criteria for how well a tool fits a solo real estate agent:
             </p>
+            <p className="text-gray-600 text-sm leading-relaxed">
+              Sources are vendor documentation, published pricing, release notes, and user-reported behaviour.
+              We do not claim hands-on lab testing, timed measurements, or customer surveys. Pricing is
+              checked against the vendor's published tiers at update time and can change afterwards, so
+              confirm the current price and trial terms with the vendor before buying. Where sources conflict,
+              the review says so rather than asserting a single figure.
+            </p>
 
             <div className="divide-y divide-gray-100">
               <div className="py-4 space-y-1">
                 <h2 className="font-display font-bold text-primary text-sm">1. Mobile Utility (30% Weight)</h2>
                 <p className="text-xs text-gray-500">
-                  Solo agents close deals on the move. We look at mobile app latency, offline note synchronization, and how many taps it takes to log a buyer call outcome.
+                  Solo agents work on the move. We assess, from documented features, whether the mobile app supports offline notes, quick call logging, and pipeline updates away from a desk. We do not run latency or tap-count measurements.
                 </p>
               </div>
 
@@ -181,6 +214,15 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
                   The best CRM is the one you actually use. We assess visual clutter, cognitive load, and whether updating deal boards feels intuitive or like tedious data-entry chores.
                 </p>
               </div>
+            </div>
+
+            <div className="space-y-3 text-sm text-gray-600 leading-relaxed">
+              <h2 className="font-display font-bold text-lg text-primary">Corrections and updates</h2>
+              <p>
+                Each review shows when it was last updated. If a price, feature, or claim here is wrong,
+                contact us with the vendor source and we will correct it. Referral relationships do not
+                change scores; they are disclosed on the affiliate disclosure page.
+              </p>
             </div>
           </div>
         )}
@@ -206,15 +248,15 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
           {formSubmitted ? (
             <div className="p-6 bg-success/15 border border-success/30 rounded-2xl text-center space-y-3 animate-in zoom-in duration-150">
               <span className="text-4xl">📬</span>
-              <h2 className="text-lg font-bold text-primary font-display">Message Sent Successfully!</h2>
+              <h2 className="text-lg font-bold text-primary font-display">Your email app should now be open</h2>
               <p className="text-xs text-gray-600 max-w-sm mx-auto">
-                Thank you for reaching out. Eugene reads every email and will get back to your broker address within 24 hours.
+                Your message has not been sent yet — please press send in your email app. If no app opened, email Eugeneboniface4@yahoo.com directly. We reply as soon as we can; no response time is guaranteed.
               </p>
               <button 
                 onClick={() => setFormSubmitted(false)}
                 className="px-4 py-2 bg-primary text-white font-bold text-xs rounded-xl"
               >
-                Send another message
+                Write another message
               </button>
             </div>
           ) : (
@@ -227,12 +269,12 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
                     value={contactName}
                     onChange={(e) => setContactName(e.target.value)}
                     className="w-full px-3 py-2 border rounded-xl text-sm bg-gray-50 focus:bg-white"
-                    placeholder="John Doe"
+                    placeholder="Your name"
                     required
                   />
                 </div>
                 <div className="space-y-1">
-                  <label className="text-xs font-bold text-gray-600 block">Broker Email</label>
+                  <label className="text-xs font-bold text-gray-600 block">Your Email</label>
                   <input
                     type="email"
                     value={contactEmail}
@@ -272,7 +314,7 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
                 type="submit"
                 className="w-full py-3 bg-accent hover:bg-accent/90 text-primary font-bold text-sm rounded-xl flex items-center justify-center gap-2"
               >
-                <Send className="w-4 h-4" /> Send Broker Message &rarr;
+                <Send className="w-4 h-4" /> Open email app to send &rarr;
               </button>
             </form>
           )}
@@ -284,27 +326,82 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
   if (pageType === 'privacy') {
     return (
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-6">
-        <div className="bg-white p-6 md:p-8 rounded-3xl border border-gray-100 shadow-xs space-y-6 text-sm text-gray-600 leading-relaxed">
+        <div className="bg-white p-6 md:p-8 rounded-3xl border border-gray-100 shadow-xs space-y-5 text-sm text-gray-600 leading-relaxed">
           <h1 className="text-3xl font-extrabold text-primary font-display">Privacy Policy</h1>
-          <p className="text-xs text-gray-400 font-mono">LAST UPDATED: JULY 2026</p>
-          
+          <p className="text-xs text-gray-400 font-mono">LAST UPDATED: DECEMBER 2026</p>
+
           <p>
-            Welcome to CRMsolo (crmsolo.online). Your privacy is of paramount importance to us. This Privacy Policy documents how we handle user-input variables inside our interactive tools, such as the CRM ROI Calculator, as well as general browser cookie logging.
+            This policy explains what data crmsolo.online ("CRMsolo", "we") processes, why, and the choices
+            you have. The site is operated by Eugene Boniface in Ferrol, Spain. Questions or requests:
+            <a href="mailto:Eugeneboniface4@yahoo.com" className="text-accent font-bold hover:underline"> Eugeneboniface4@yahoo.com</a>.
           </p>
 
-          <h2 className="font-display font-bold text-primary text-base mt-4">1. Calculator Inputs Anonymity</h2>
+          <h2 className="font-display font-bold text-primary text-base mt-4">1. Data you give us</h2>
           <p>
-            When you enter your average leads, commissions, wages, and tool spends in the CRM ROI Calculator, this data is computed completely on your client-side browser device. CRMsolo does not collect, log, or transmit these metrics to our server logs unless you explicitly request a shared URL.
+            There is no account system and no form backend on this site. The contact and newsletter forms
+            open your own email app with a pre-filled message; nothing you type into them is stored on our
+            servers. If you send that email, we receive your name, email address, and message, and we use
+            them only to reply or to add you to a future mailing list if you asked for that. You can ask us
+            to delete that email at any time.
+          </p>
+          <p>
+            Interactive tools such as the ROI calculator, checklist, and quiz run in your browser. Inputs
+            are not transmitted to us. Some preferences (for example checklist or filter choices and your
+            cookie-consent choice) are stored in your browser's local storage so the site can remember them
+            on your device; you can clear them in your browser settings.
           </p>
 
-          <h2 className="font-display font-bold text-primary text-base mt-4">2. Cookies and Tracking</h2>
+          <h2 className="font-display font-bold text-primary text-base mt-4">2. Cookies, analytics, and consent</h2>
           <p>
-            This site loads an AgentLane analytics/WebMCP snippet and Google Analytics 4, which may process general site-activity and technical browser data (such as pages visited, approximate location, and device/browser information) using cookies or similar technologies. Our ads.txt file declares Google as an authorized seller for potential Google AdSense advertising; if ad serving is enabled, Google and its partners may use cookies to serve and measure ads, and you can manage ad personalization in your Google Ads Settings. If additional analytics or advertising services are added, this policy will be updated to name them.
+            Analytics cookies are off by default. Only if you accept in the consent banner do we load Google
+            Analytics 4 (measurement ID G-1ZY4TRNJZJ) and the AgentLane analytics snippet. They may process
+            pages visited, approximate location, device and browser information, and similar site-activity
+            data using cookies or similar technologies. If you reject, those scripts are not loaded. You can
+            change your choice at any time with the "Cookie settings" link in the footer, which clears your
+            stored choice and asks again.
           </p>
 
-          <h2 className="font-display font-bold text-primary text-base mt-4">3. Third-Party Referral Disclosures</h2>
+          <h2 className="font-display font-bold text-primary text-base mt-4">3. Advertising</h2>
           <p>
-            Clicking on any CRM signup button routes you to our affiliate partner sites (Pipedrive, HubSpot, Zoho). These portals utilize standard partner tracking cookies to trace referral credits. Please review their independent privacy policy procedures.
+            Our ads.txt file declares Google as an authorized seller for potential Google AdSense
+            advertising. If ad serving is enabled, third-party vendors, including Google, use cookies to
+            serve ads based on your prior visits to this or other websites. Google's use of advertising
+            cookies enables it and its partners to serve ads to you based on your visit to this site and/or
+            other sites on the internet. You may opt out of personalized advertising by visiting
+            <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener" className="text-accent font-bold hover:underline"> Google Ads Settings</a>,
+            and you can opt out of some third-party vendors' use of cookies for personalized advertising at
+            <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener" className="text-accent font-bold hover:underline"> aboutads.info</a>.
+            Before personalized ads are served to visitors in the EEA or UK, a Google-certified consent
+            management platform will be used to obtain consent as required.
+          </p>
+
+          <h2 className="font-display font-bold text-primary text-base mt-4">4. Outbound and referral links</h2>
+          <p>
+            Some outbound links are tracked referral links (currently Pipedrive and Streak); the vendor may
+            set cookies to attribute a signup. Other vendor links are direct links. Once you leave this
+            site, the vendor's own privacy policy applies.
+          </p>
+
+          <h2 className="font-display font-bold text-primary text-base mt-4">5. Processors and retention</h2>
+          <p>
+            Hosting is provided by Vercel, which processes standard server logs (such as IP address and
+            request data) to deliver and secure the site. If you consent to analytics, Google and AgentLane
+            process analytics data under their own terms. Emails you send us are kept only as long as needed
+            to handle your request or maintain a mailing list you joined, and are then deleted.
+          </p>
+
+          <h2 className="font-display font-bold text-primary text-base mt-4">6. Your rights</h2>
+          <p>
+            If you are in the EEA or UK, you have rights to access, correct, delete, restrict, or object to
+            processing of your personal data, and to data portability. To exercise them, email
+            Eugeneboniface4@yahoo.com. You also have the right to complain to your data-protection authority
+            (in Spain, the AEPD). We do not sell personal data.
+          </p>
+
+          <h2 className="font-display font-bold text-primary text-base mt-4">7. Changes</h2>
+          <p>
+            If we add analytics, advertising, or a mailing-list provider, this policy will be updated to
+            name it before or when it starts processing data.
           </p>
         </div>
       </div>
@@ -330,20 +427,25 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
           </p>
 
           <ul className="list-disc pl-5 space-y-1.5 text-xs text-gray-500">
-            <li><strong>Pipedrive Partner Network:</strong> We receive compensation when you start a trial and subscribe.</li>
-            <li><strong>HubSpot Affiliate Program:</strong> We receive commission splits when users transition to paid tiers.</li>
-            <li><strong>Zoho Partner Alliance:</strong> We receive credits when brokers establish custom workspace databases.</li>
+            <li><strong>Pipedrive referral link:</strong> tracked link; we may earn compensation if you sign up through it.</li>
+            <li><strong>Streak referral link:</strong> tracked link; we may earn compensation if you sign up through it.</li>
+            <li><strong>All other vendor links</strong> (including HubSpot, Zoho, Follow Up Boss, and the planning-tool directory) are direct links to the vendor. They are not tracked referral links and earn CRMsolo nothing.</li>
           </ul>
+          <p>
+            Tracked referral links are marked with rel="sponsored" in the page code and are identified near
+            the call to action where practical. If we join further programs, this page will be updated to
+            name them.
+          </p>
 
           <h2 className="font-display font-bold text-primary text-base mt-4">Why This Does Not Affect Rankings</h2>
           <p>
-            Partnership status does not determine our scores. Overall ratings and scorecard breakdowns reflect the editorial judgement described on our methodology page, and the CRM ROI Calculator applies the same formulas and pricing tiers to every system regardless of who pays referral splits. We always warn readers of the "HubSpot professional trap" and openly document Zoho's setup complexity.
+            Partnership status does not determine our scores. Overall ratings and scorecard breakdowns reflect the editorial judgement described on our methodology page, and the CRM ROI Calculator applies the same formulas and pricing tiers to every system regardless of who pays referral splits. For example, our reviews document HubSpot's higher-tier pricing jump and Zoho's setup complexity even though neither link earns us anything.
           </p>
 
           <div className="p-4 bg-accent/5 border border-accent/20 rounded-xl flex items-center gap-2">
             <ShieldCheck className="w-5 h-5 text-accent shrink-0" />
             <span className="text-xs text-primary font-semibold">
-              Thank you for supporting our research by choosing to click our tracking links!
+              If you use a tracked referral link, it costs you nothing extra and helps fund the site. Thank you.
             </span>
           </div>
         </div>

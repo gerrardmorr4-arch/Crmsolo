@@ -32,7 +32,7 @@ const FINDINGS: EditorialFinding[] = [
     strengths: [
       'The clean, visual layout maps perfectly to real estate pipeline stages (e.g. Active Listing, Under Contract, Closing).',
       'The mobile app is blazing fast — upload photo showing notes or schedule next check-in while sitting in your car.',
-      'Extremely custom-field-friendly: we added fields for listing date, contract expiration, and loan condition deadlines in under 2 minutes.',
+      'Custom-field-friendly: listing date, contract expiration, and loan condition deadlines can be tracked as custom fields.',
       'No clunky legacy enterprise bloat. It gets out of your way.'
     ],
     tradeOffs: [
@@ -112,7 +112,7 @@ const FINDINGS: EditorialFinding[] = [
     priceLabel: 'from $29/mo',
     bestFor: 'Google Workspace power users & automated contact scraping',
     strengths: [
-      'Officially endorsed by Google: integrates so deeply into Gmail that you never have to leave your inbox to manage buyers.',
+      'Built for Gmail: pipelines live inside your inbox, so buyer follow-up happens where your email already is.',
       'Scrapes contact phone numbers, email addresses, and company details automatically, eliminating manual data entry.'
     ],
     tradeOffs: [

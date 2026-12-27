@@ -166,10 +166,6 @@ export function resolveBreadcrumbs(currentPath: string, customCrumbs?: Breadcrum
       crumbs.push({ label: 'Affiliate Disclosure', path: '/affiliate-disclosure' });
       break;
 
-    case 'admin':
-      crumbs.push({ label: 'Admin Portal', path: '/admin' });
-      break;
-
     // Legacy alias hubs must resolve their breadcrumb to the canonical URL so
     // alias pages never link to another alias (or to the bare /comparison path,
     // which is not prerendered and 404s).

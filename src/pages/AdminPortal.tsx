@@ -1164,12 +1164,12 @@ export default function AdminPortal({ onUpdateCMS, onNavigate }: AdminPortalProp
   const handleLogin = (e: React.FormEvent) => {
     e.preventDefault();
     setPasswordError('');
-    const storedKey = localStorage.getItem('crmsolo_admin_access_key') || 'admin123';
-    if (passwordInput.trim() === storedKey || passwordInput.trim() === 'admin123') {
+    const storedKey = localStorage.getItem('crmsolo_admin_access_key');
+    if (storedKey && passwordInput.trim() === storedKey) {
       setIsAuthenticated(true);
       sessionStorage.setItem('crmsolo_admin_authenticated', 'true');
     } else {
-      setPasswordError(`Invalid passcode. Please enter the master access key or "admin123".`);
+      setPasswordError('Invalid passcode.');
     }
   };
 
@@ -1215,7 +1215,6 @@ export default function AdminPortal({ onUpdateCMS, onNavigate }: AdminPortalProp
           <div className="bg-gray-50 p-4 rounded-xl border border-gray-100 space-y-1 text-center">
             <span className="text-[10px] font-bold text-primary uppercase tracking-wider block">🔑 Accessible Password</span>
             <p className="text-xs text-gray-600">
-              Use <strong className="text-primary font-mono bg-accent/25 px-1.5 py-0.5 rounded">admin123</strong> to enter instantly.
             </p>
           </div>
 

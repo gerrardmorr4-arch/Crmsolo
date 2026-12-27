@@ -122,7 +122,7 @@ export default function BlueprintsPage({ blueprintSlug, onNavigate }: Blueprints
             Real Estate CRM <span className="text-accent">Automation Blueprints</span>
           </h1>
           <p className="text-gray-300 text-sm md:text-base leading-relaxed">
-            Eliminate lead leakage and save 10+ hours every week. Plug these battle-tested Zapier webhooks, 2-minute speed-to-lead scripts, closing Kanban boards, and Pinterest traffic funnels directly into your CRM.
+            Reduce lead leakage with repeatable follow-up. Plug these documented Zapier webhooks, 2-minute speed-to-lead scripts, closing Kanban boards, and Pinterest traffic funnels directly into your CRM.
           </p>
         </div>
       </div>

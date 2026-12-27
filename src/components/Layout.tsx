@@ -1,12 +1,13 @@
 import NavLink from './NavLink';
 import React, { useState, useEffect, useRef } from 'react';
-import { Menu, X, Mail, BookOpen, Calculator, Layers, Info, Check, Sparkles, Star, ChevronRight, ChevronUp, ChevronDown, Lock, Search, FileText, ArrowRight, Award, Zap } from 'lucide-react';
+import { Menu, X, Mail, BookOpen, Calculator, Layers, Info, Check, Sparkles, Star, ChevronRight, ChevronUp, ChevronDown, Search, FileText, ArrowRight, Award, Zap } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import SponsorBanner from './SponsorBanner';
 import JoinAgentNewsletter from './JoinAgentNewsletter';
 import NavSearchBar from './NavSearchBar';
 import PrintFooter from './PrintFooter';
 import Breadcrumbs from './Breadcrumbs';
+import ConsentBanner from './ConsentBanner';
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -55,7 +56,6 @@ export default function Layout({ children, currentPath, onNavigate, stickyCta = 
     { name: 'CRM Reviews', path: '/reviews', icon: Star },
     { name: 'Comparisons', path: '/compare', icon: Layers },
     { name: 'Blog', path: '/blog', icon: Info },
-    { name: 'Admin Portal', path: '/admin', icon: Lock },
     { name: 'About', path: '/about', icon: Info },
   ];
 
@@ -101,14 +101,9 @@ export default function Layout({ children, currentPath, onNavigate, stickyCta = 
             <span className="font-semibold text-accent inline-flex items-center gap-1 mr-1">
               <Sparkles className="w-3.5 h-3.5" /> Independent Real Estate Software Reviews:
             </span>
-            We research every CRM independently. CRMsolo may earn affiliate commissions when you sign up.
+            Editorial CRM reviews. Some outbound links are referral links and CRMsolo may earn a commission if you sign up through them.
           </div>
-          <button
-            onClick={() => onNavigate('/admin')}
-            className="inline-flex items-center gap-1.5 px-3 py-1 bg-accent/20 hover:bg-accent/30 text-accent font-bold text-[11px] rounded-full border border-accent/40 transition cursor-pointer shrink-0"
-          >
-            <Lock className="w-3 h-3 text-accent" /> Admin Portal (Access Key)
-          </button>
+          <NavLink to="/affiliate-disclosure" onNavigate={onNavigate} className="inline-flex items-center gap-1.5 px-3 py-1 bg-accent/20 hover:bg-accent/30 text-accent font-bold text-[11px] rounded-full border border-accent/40 transition shrink-0">Affiliate disclosure</NavLink>
         </div>
       </div>
 
@@ -293,15 +288,7 @@ export default function Layout({ children, currentPath, onNavigate, stickyCta = 
               {/* Drawer Footer */}
               <div className="p-4 border-t border-gray-200 bg-gray-50 text-[10px] text-gray-500 font-mono flex items-center justify-between shrink-0">
                 <span>&copy; {new Date().getFullYear()} CRMsolo</span>
-                <button
-                  onClick={() => {
-                    onNavigate('/admin');
-                    setMobileMenuOpen(false);
-                  }}
-                  className="flex items-center gap-1 text-primary hover:text-accent font-bold transition cursor-pointer"
-                >
-                  <Lock className="w-3 h-3" /> Admin Portal
-                </button>
+                <span>Editorial reviews</span>
               </div>
             </motion.div>
           </div>
@@ -373,6 +360,7 @@ export default function Layout({ children, currentPath, onNavigate, stickyCta = 
                   >
                     {stickyCta.linkText} <ChevronRight className="w-4 h-4" />
                   </button>
+                  <span className="text-[10px] text-gray-400">Some outbound links are referral links — we may earn a commission.</span>
 
                   {/* Desktop collapse button */}
                   <button
@@ -480,9 +468,8 @@ export default function Layout({ children, currentPath, onNavigate, stickyCta = 
           </div>
 
           <div className="md:col-span-3 space-y-2">
-            <h3 className="text-white font-black tracking-widest uppercase text-[10px] border-l-2 border-accent pl-2">Legal & Admin</h3>
+            <h3 className="text-white font-black tracking-widest uppercase text-[10px] border-l-2 border-accent pl-2">Legal</h3>
             <ul className="space-y-1.5 pt-1">
-              <li><NavLink to='/admin' onNavigate={onNavigate} className="text-accent font-bold hover:underline flex items-center gap-1"><Lock className="w-3 h-3" /> Admin Portal</NavLink></li>
               <li><NavLink to='/privacy-policy' onNavigate={onNavigate} className="hover:text-white transition">Privacy Policy</NavLink></li>
               <li><NavLink to='/affiliate-disclosure' onNavigate={onNavigate} className="hover:text-white transition">Affiliate Disclosure</NavLink></li>
               <li><NavLink to='/terms' onNavigate={onNavigate} className="hover:text-white transition">Terms of Service</NavLink></li>
@@ -497,12 +484,12 @@ export default function Layout({ children, currentPath, onNavigate, stickyCta = 
           <div>
             <p>&copy; {new Date().getFullYear()} CRMsolo (crmsolo.online). All rights reserved.</p>
             <p className="mt-1 max-w-2xl leading-normal text-[11px]">
-              Disclaimer: The ratings, calculations, and recommendations provided by CRMsolo are based on mathematical assumptions and user inputs. Actual results vary by local property market, agent performance, lead quality, and daily usage. CRMsolo operates independently and receives monetary referral compensation from reviewed software programs via affiliate integrations.
+              Disclaimer: The ratings, calculations, and recommendations provided by CRMsolo are based on mathematical assumptions and user inputs. Actual results vary by local property market, agent performance, lead quality, and daily usage. Some outbound links are tracked referral links (currently Pipedrive and Streak) and CRMsolo may earn a commission if you sign up through them; other vendor links are direct links that earn CRMsolo nothing.
             </p>
           </div>
           <div className="flex gap-4 shrink-0 text-gray-400">
             <NavLink to='/' onNavigate={onNavigate} className="hover:text-white">Home</NavLink>
-            <a href="https://araplhn.org/4/b779be47c3f1d8bd0456e9684451d5ca" className="hover:text-white transition">Partner Resources</a>
+            <button onClick={() => { try { localStorage.removeItem('crmsolo_consent'); } catch {} window.location.reload(); }} className="hover:text-white transition cursor-pointer">Cookie settings</button>
           </div>
         </div>
       </footer>
@@ -511,6 +498,7 @@ export default function Layout({ children, currentPath, onNavigate, stickyCta = 
       <div className="px-6">
         <PrintFooter currentPath={currentPath} />
       </div>
+      <ConsentBanner />
 
     </div>
   );

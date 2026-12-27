@@ -130,7 +130,7 @@ export const BuyerGuide: React.FC<BuyerGuidePageProps> = ({
               <div className="flex flex-wrap items-center gap-4 text-xs text-slate-400 pt-2">
                 <span className="flex items-center gap-1">
                   <User className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>Eugene Boniface (Chief Analyst)</span>
+                  <span>Eugene Boniface (Founder, Editor)</span>
                 </span>
                 <span className="flex items-center gap-1">
                   <Clock className="w-3.5 h-3.5 text-emerald-400" />

@@ -41,20 +41,44 @@
       also replaces the title, description, canonical and Open Graph tags above
       with route-specific values.
     -->
-    <!-- AgentLane Analytics / AI WebMCP Snippet -->
-    <script>
-      window.__WEBMCP_CONFIG__ = {
-        domainPublicId: "dom-69afsedgtvdb"
-      };
-    </script>
-    <script defer src="https://cdn.agentlane.com/v1/snippet.js" data-domain="dom-69afsedgtvdb"></script>
-    <!-- Google Analytics 4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1ZY4TRNJZJ"></script>
+    <!-- Analytics consent gate: GA4 + AgentLane load only after opt-in.
+         Consent Mode defaults are denied until the visitor accepts. -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-1ZY4TRNJZJ');
+      gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied'
+      });
+      window.__crmsoloLoadAnalytics = function () {
+        if (window.__crmsoloAnalyticsLoaded) return;
+        window.__crmsoloAnalyticsLoaded = true;
+        gtag('consent', 'update', {
+          ad_storage: 'granted',
+          ad_user_data: 'granted',
+          ad_personalization: 'granted',
+          analytics_storage: 'granted'
+        });
+        window.__WEBMCP_CONFIG__ = { domainPublicId: "dom-69afsedgtvdb" };
+        var agentlane = document.createElement('script');
+        agentlane.defer = true;
+        agentlane.src = 'https://cdn.agentlane.com/v1/snippet.js';
+        agentlane.setAttribute('data-domain', 'dom-69afsedgtvdb');
+        document.head.appendChild(agentlane);
+        var ga = document.createElement('script');
+        ga.async = true;
+        ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-1ZY4TRNJZJ';
+        document.head.appendChild(ga);
+        gtag('js', new Date());
+        gtag('config', 'G-1ZY4TRNJZJ');
+      };
+      try {
+        if (localStorage.getItem('crmsolo_consent') === 'granted') {
+          window.__crmsoloLoadAnalytics();
+        }
+      } catch (e) { /* storage unavailable: stay denied */ }
     </script>
   </head>
   <body>

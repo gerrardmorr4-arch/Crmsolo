@@ -26,7 +26,7 @@ export default function Markdown({ content }: MarkdownProps) {
           const id = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
           return (
             <h2 id={id} key={blockIdx} className="font-display font-bold text-xl text-primary mt-6 mb-2 scroll-mt-28">
-              {text}
+              {parseInlineStyles(text)}
             </h2>
           );
         }
@@ -37,7 +37,7 @@ export default function Markdown({ content }: MarkdownProps) {
           const id = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
           return (
             <h3 id={id} key={blockIdx} className="font-display font-semibold text-lg text-primary mt-4 mb-2 scroll-mt-28">
-              {text}
+              {parseInlineStyles(text)}
             </h3>
           );
         }
@@ -48,7 +48,7 @@ export default function Markdown({ content }: MarkdownProps) {
           const id = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
           return (
             <h2 id={id} key={blockIdx} className="font-display font-extrabold text-2xl text-primary mt-8 mb-3 pb-1 border-b border-gray-100 scroll-mt-28">
-              {text}
+              {parseInlineStyles(text)}
             </h2>
           );
         }
@@ -132,14 +132,31 @@ export default function Markdown({ content }: MarkdownProps) {
   );
 }
 
-// Simple bold / italic parser
+// Inline parser: markdown links [text](url), bold **text**, code `text`.
+// External links open in a new tab; tracked referral links are labelled
+// sponsored, other external links are plain noopener.
 function parseInlineStyles(text: string): React.ReactNode[] {
-  // Regex match bold **text** or code `text`
-  const parts = text.split(/(\*\*.*?\*\*|`.*?`)/);
-  
+  const parts = text.split(/(\[[^\]]+\]\([^)\s]+\)|\*\*.*?\*\*|`.*?`)/);
+
   return parts.map((part, idx) => {
+    const link = part.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
+    if (link) {
+      const [, label, href] = link;
+      const isExternal = /^https?:\/\//i.test(href);
+      const isReferral = href.includes('pipedrive.com/taf/') || href.includes('streak.sjv.io/');
+      return (
+        <a
+          key={idx}
+          href={href}
+          {...(isExternal ? { target: '_blank', rel: isReferral ? 'sponsored noopener' : 'noopener' } : {})}
+          className="text-accent font-semibold hover:underline"
+        >
+          {label}
+        </a>
+      );
+    }
     if (part.startsWith('**') && part.endsWith('**')) {
-      return <strong key={idx} className="font-semibold text-primary">{part.slice(2, -2)}</strong>;
+      return <strong key={idx} className="font-semibold text-primary">{parseInlineStyles(part.slice(2, -2))}</strong>;
     }
     if (part.startsWith('`') && part.endsWith('`')) {
       return <code key={idx} className="bg-gray-100 px-1.5 py-0.5 rounded text-xs font-mono text-red-600">{part.slice(1, -1)}</code>;

@@ -8,7 +8,6 @@ import BlogList from './pages/BlogList';
 import StaticPages from './pages/StaticPages';
 import ROICalculator from './components/ROICalculator';
 import FeatureChecklist from './components/FeatureChecklist';
-import AdminPortal from './pages/AdminPortal';
 import { Directory } from './pages/Directory';
 import { BuyerGuide } from './pages/BuyerGuide';
 import BlueprintsPage from './pages/BlueprintsPage';
@@ -158,7 +157,7 @@ export default function App() {
         rating: score / 2,
         ratingLabel: `${score}/10 Score`,
         onLinkClick: () => {
-          if (pipedrive) window.open(pipedrive.affiliateLink, '_blank', 'referrer');
+          if (pipedrive) window.open(pipedrive.affiliateLink, '_blank', 'noopener');
         }
       };
     }
@@ -171,7 +170,7 @@ export default function App() {
         rating: score / 2,
         ratingLabel: `${score}/10 Score`,
         onLinkClick: () => {
-          if (streak) window.open(streak.affiliateLink, '_blank', 'referrer');
+          if (streak) window.open(streak.affiliateLink, '_blank', 'noopener');
         }
       };
     }
@@ -184,7 +183,7 @@ export default function App() {
         rating: score / 2,
         ratingLabel: `${score}/10 Score`,
         onLinkClick: () => {
-          if (followupboss) window.open(followupboss.affiliateLink, '_blank', 'referrer');
+          if (followupboss) window.open(followupboss.affiliateLink, '_blank', 'noopener');
         }
       };
     }
@@ -192,8 +191,7 @@ export default function App() {
       return {
         text: "Ready to test Pipedrive vs Streak with your local market leads?",
         linkText: "Launch ROI Calculator",
-        rating: 4.9,
-        ratingLabel: "4.9/5 Agent Rating",
+        ratingLabel: "Editorial comparison",
         onLinkClick: () => handleNavigate('/calculator')
       };
     }
@@ -243,10 +241,14 @@ export default function App() {
       );
     }
 
-    // 2.8 Admin CMS & Settings Portal
+    // Admin tooling is intentionally not shipped in the public bundle.
     if (currentPath === '/admin' || currentPath === '/settings') {
       return (
-        <AdminPortal onUpdateCMS={reloadCmsData} onNavigate={handleNavigate} />
+        <div className="max-w-md mx-auto text-center py-20 space-y-4">
+          <h1 className="text-2xl font-bold text-primary font-display">Not available</h1>
+          <p className="text-gray-500 text-sm">This page is not part of the public site.</p>
+          <button onClick={() => handleNavigate('/')} className="px-5 py-2.5 bg-primary text-white font-bold text-xs rounded-xl">Return to home page</button>
+        </div>
       );
     }
 

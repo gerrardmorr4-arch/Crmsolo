@@ -1,4 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
+import { outboundRel } from '../lib/outbound';
 import { 
   Check, 
   X, 
@@ -828,10 +829,10 @@ export default function FeatureChecklist({ onNavigateToCRM, reviews }: FeatureCh
                     <a
                       href={(winner as any).reviewData.affiliateLink}
                       target="_blank"
-                      referrerPolicy="no-referrer"
+                      rel={outboundRel((winner as any).reviewData.affiliateLink)}
                       className="mt-2.5 w-full py-3 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-[10px] uppercase tracking-wider rounded-xs flex items-center justify-center gap-1 hover:text-accent transition-colors cursor-pointer text-center"
                     >
-                      Start Free Trial &rarr;
+                      Visit vendor site &rarr;
                     </a>
                   )}
                 </div>

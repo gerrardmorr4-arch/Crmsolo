@@ -110,13 +110,12 @@ export default function SponsorBanner({ slot, className = '' }: SponsorBannerPro
           <a
             href={slotSettings.fallbackLink || '#'}
             target="_blank"
-            rel="noopener noreferrer"
+            rel="sponsored noopener"
             className="group block w-full relative overflow-hidden rounded-xs border border-accent/20 bg-primary shadow-xs transition hover:border-accent hover:shadow-md cursor-pointer"
           >
             <img
               src={slotSettings.fallbackImage}
               alt="Sponsor Advertisement"
-              referrerPolicy="no-referrer"
               className="w-full h-full object-cover transition duration-300 group-hover:scale-102 max-h-[160px] md:max-h-[200px]"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/20 to-transparent flex flex-col justify-end p-4 text-left">

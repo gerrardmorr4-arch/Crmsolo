@@ -75,7 +75,29 @@ export default function PinterestKitSection() {
   };
 
   const handleDownloadFile = (format: 'txt' | 'md' = 'txt') => {
-    window.open(`/api/download-pinterest-kit?format=${format}`, '_blank');
+    const lines = [
+      'CRMsolo Pinterest Pin Kit',
+      '==========================',
+      '',
+      ...pinTemplates.flatMap((pin) => [
+        pin.title,
+        pin.subtitle,
+        `Destination: ${pin.destinationUrl}`,
+        pin.description,
+        `Tags: ${pin.tags.join(' ')}`,
+        '',
+      ]),
+      'Keyword ideas:',
+      keywords2530.join(', '),
+      '',
+    ];
+    const blob = new Blob([lines.join('\n')], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `crmsolo-pinterest-kit.${format}`;
+    link.click();
+    URL.revokeObjectURL(url);
   };
 
   const generateAndDownloadImage = (pin: typeof pinTemplates[0]) => {
@@ -201,7 +223,7 @@ export default function PinterestKitSection() {
     // Footer Domain
     ctx.fillStyle = '#64748b';
     ctx.font = 'bold 28px sans-serif';
-    ctx.fillText('crmsolo.online • The Solo Agent Tech Authority', 500, 1420);
+    ctx.fillText('crmsolo.online', 500, 1420);
 
     // Download PNG
     const link = document.createElement('a');
@@ -220,10 +242,10 @@ export default function PinterestKitSection() {
             <Sparkles className="w-3.5 h-3.5" /> Pinterest &amp; Google SEO Traffic Engine
           </div>
           <h2 className="text-2xl sm:text-3xl font-extrabold font-display text-white">
-            Downloadable Pinterest Viral Pin &amp; SEO Kit
+            Downloadable Pinterest Pin &amp; SEO Kit
           </h2>
           <p className="text-slate-400 text-sm max-w-2xl leading-relaxed">
-            Copy and paste these pre-formatted 2026 Pinterest Pin headlines, descriptions, and long-tail SEO hashtags to generate instant clicks, impressions, and referral traffic to CRMSolo.
+            Copy and paste these pre-formatted Pinterest pin headlines, descriptions, and hashtags. Results depend on your account and content; no traffic outcome is guaranteed.
           </p>
         </div>
 
@@ -281,7 +303,7 @@ export default function PinterestKitSection() {
       {/* Pin Templates List */}
       <div className="space-y-6">
         <h3 className="text-lg font-bold text-slate-200 flex items-center gap-2">
-          <Bookmark className="w-4 h-4 text-amber-400" /> 5 Pre-Formatted High-Converting Pin Posts
+          <Bookmark className="w-4 h-4 text-amber-400" /> 5 Pre-Formatted Pin Posts
         </h3>
 
         <div className="grid grid-cols-1 gap-6">

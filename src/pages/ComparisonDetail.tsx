@@ -1,4 +1,5 @@
 import NavLink from '../components/NavLink';
+import { outboundRel } from '../lib/outbound';
 import { CRMReview, CRMComparison } from '../types';
 import { Check, X, ShieldAlert, Award, Star, HelpCircle, ArrowUpRight, ArrowRight, Sparkles, AlertCircle, ChevronRight, Download, Printer } from 'lucide-react';
 import NewsletterSignup from '../components/NewsletterSignup';
@@ -422,7 +423,7 @@ export default function ComparisonDetail({ comparisonSlug, comparisons, reviews,
         
         <div className="space-y-3 relative z-10">
           <span className="text-accent text-[9px] font-bold tracking-widest uppercase px-2 py-0.5 bg-accent/15 border border-accent/25 rounded-full">
-            Our Hand-Tested Verdict Summary
+            Our Editorial Verdict Summary
           </span>
           <p className="text-gray-100 text-sm md:text-base leading-relaxed font-sans font-medium">
             {currentComp.verdictSummary}
@@ -432,19 +433,20 @@ export default function ComparisonDetail({ comparisonSlug, comparisons, reviews,
             <a
               href={crmA.affiliateLink}
               target="_blank"
-              referrerPolicy="no-referrer"
+              rel={outboundRel(crmA.affiliateLink)}
               className="px-5 py-3 bg-accent hover:bg-accent/90 text-primary font-bold text-xs rounded-xl shadow-xs text-center flex items-center justify-center gap-1 cursor-pointer"
             >
-              Try {crmA.name} Trial &rarr;
+              Visit {crmA.name} &rarr;
             </a>
             <a
               href={crmB.affiliateLink}
               target="_blank"
-              referrerPolicy="no-referrer"
+              rel={outboundRel(crmB.affiliateLink)}
               className="px-5 py-3 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-xs rounded-xl shadow-xs text-center flex items-center justify-center gap-1 cursor-pointer"
             >
-              Try {crmB.name} Trial &rarr;
+              Visit {crmB.name} &rarr;
             </a>
+            <span className="text-[10px] text-gray-400 self-center">Pipedrive/Streak links are referral links; others are direct.</span>
             <button
               onClick={() => onNavigate('/compare')}
               className="px-5 py-3 bg-transparent hover:underline text-gray-300 font-semibold text-xs text-center cursor-pointer"

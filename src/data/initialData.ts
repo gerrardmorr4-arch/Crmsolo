@@ -448,7 +448,7 @@ Skip Wise Agent if you want an IDX property-search website included, if video te
       }
     ],
     pros: [
-      'Officially endorsed by Google: integrates so deeply into Gmail that you never have to leave your inbox to manage buyers.',
+      'Built for Gmail: pipelines live inside your inbox, so buyer follow-up happens where your email already is.',
       'Scrapes contact phone numbers, email addresses, and company details automatically from incoming emails.',
       'Modern, stunning UI with Google Material design aesthetics that looks incredible on Mac, iPad, and iPhone.',
       'Bi-directional sync with Google Calendar ensures client showing appointments and inspection reminders are always in sync.'
@@ -1246,7 +1246,7 @@ export const initialGuides: CRMGuide[] = [
     "metaDescription": "A comprehensive, GetApp-style buyer's guide to real estate CRMs: core features, pricing models, deployment options, and how to evaluate vendors.",
     "excerpt": "A comprehensive, GetApp-style directory buyer's guide for agents. Discover core features, pricing models, deployment options, and selection criteria.",
     "category": "Buyer's Guide",
-    "author": "Eugene Boniface (Chief Analyst)",
+    "author": "Eugene Boniface (Founder, Editor)",
     "readTime": "12 min read",
     "agentStage": "all",
     "budgetTier": "all",
@@ -1414,7 +1414,7 @@ Online buyers browsing the major portals or Facebook at 9 PM submit inquiries to
     "metaTitle": 'Eugene Boniface E-E-A-T CRM Scoring Guide',
     "excerpt": "How CRMsolo founder Eugene Boniface evaluates CRM software using strict Google E-E-A-T criteria: Experience, Expertise, Authoritativeness, and...",
     "category": "Founder Strategy",
-    "author": "Eugene Boniface (Founder & Chief Analyst)",
+    "author": "Eugene Boniface (Founder, Editor)",
     "readTime": "7 min read",
     "agentStage": "all",
     "budgetTier": "all",

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { outboundRel } from '../lib/outbound';
 import { motion, AnimatePresence } from 'motion/react';
 import { 
   Sparkles, 
@@ -475,17 +476,17 @@ export default function AgentProfileQuiz({ reviews, onNavigate, className = '' }
                         <a
                           href={PIPEDRIVE_REFERRAL_URL}
                           target="_blank"
-                          rel="noopener noreferrer"
+                          rel="sponsored noopener"
                           className="w-full py-3.5 bg-accent hover:bg-accent/90 text-slate-950 font-black uppercase tracking-widest text-xs rounded-xs shadow-md transition duration-150 flex items-center justify-center gap-2 cursor-pointer"
                         >
-                          <span>Claim Exclusive Pipedrive Offer &amp; Free Trial</span>
+                          <span>See Pipedrive Pricing &amp; Trial</span>
                           <ExternalLink className="w-4 h-4" />
                         </a>
                       ) : (
                         <a
                           href={topMatch.review?.affiliateLink || '#'}
                           target="_blank"
-                          rel="noopener noreferrer"
+                          rel={outboundRel(topMatch.review?.affiliateLink)}
                           className="w-full py-3.5 bg-accent hover:bg-accent/90 text-slate-950 font-black uppercase tracking-widest text-xs rounded-xs shadow-md transition duration-150 flex items-center justify-center gap-2 cursor-pointer"
                         >
                           <span>Explore {topMatch.name} Official Site</span>
@@ -534,7 +535,7 @@ export default function AgentProfileQuiz({ reviews, onNavigate, className = '' }
                           <a
                             href={PIPEDRIVE_REFERRAL_URL}
                             target="_blank"
-                            rel="noopener noreferrer"
+                            rel="sponsored noopener"
                             className="text-xs font-bold text-accent hover:underline flex items-center gap-1"
                           >
                             Pipedrive Link <ExternalLink className="w-3 h-3" />

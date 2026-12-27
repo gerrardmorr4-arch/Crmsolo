@@ -166,7 +166,7 @@ export default function ReviewPrintPreviewModal({
                           {crm.name} CRM Review
                         </h1>
                         <p className="text-[11px] text-gray-500 font-mono flex items-center gap-1 mt-0.5">
-                          <Calendar className="w-3 h-3" /> Tested &amp; Last Updated: {crm.lastUpdated}
+                          <Calendar className="w-3 h-3" /> Last Updated: {crm.lastUpdated}
                         </p>
                       </div>
                     </div>

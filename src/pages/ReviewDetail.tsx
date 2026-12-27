@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { outboundRel } from '../lib/outbound';
 import { CRMReview } from '../types';
 import Markdown from '../components/Markdown';
 import { Check, X, Star, Calendar, DollarSign, ArrowUpRight, Shield, Award, Sparkles, Printer, HelpCircle, ChevronDown } from 'lucide-react';
@@ -100,7 +101,7 @@ export default function ReviewDetail({ crm, onNavigate }: ReviewDetailProps) {
                 {crm.name} Review
               </h1>
               <p className="text-xs text-gray-400 font-mono flex items-center gap-1 mt-1">
-                <Calendar className="w-3.5 h-3.5" /> Tested &amp; Last Updated: {crm.lastUpdated}
+                <Calendar className="w-3.5 h-3.5" /> Last Updated: {crm.lastUpdated}
               </p>
             </div>
           </div>
@@ -275,7 +276,7 @@ export default function ReviewDetail({ crm, onNavigate }: ReviewDetailProps) {
                       <a
                         href={crm.affiliateLink}
                         target="_blank"
-                        referrerPolicy="no-referrer"
+                        rel={outboundRel(crm.affiliateLink)}
                         className={`w-full py-2.5 text-center text-xs font-bold rounded-xl block transition active:scale-95 ${
                           isMiddle 
                             ? 'bg-accent hover:bg-accent/90 text-primary' 
@@ -290,6 +291,8 @@ export default function ReviewDetail({ crm, onNavigate }: ReviewDetailProps) {
               })}
             </div>
           </div>
+
+          <p className="text-[11px] text-gray-500">Outbound vendor links: Pipedrive and Streak links are tracked referral links and CRMsolo may earn a commission if you sign up through them. Other vendor links are direct and earn CRMsolo nothing. Confirm current pricing and trial terms with the vendor.</p>
 
           {/* 6. Review Page FAQ Section (SEO Structured Data Enabled) */}
           <div id="review-faqs" className="scroll-mt-28 bg-white p-6 md:p-8 rounded-3xl border border-gray-100 shadow-xs space-y-6">
@@ -354,7 +357,7 @@ export default function ReviewDetail({ crm, onNavigate }: ReviewDetailProps) {
                 <a
                   href={crm.affiliateLink}
                   target="_blank"
-                  referrerPolicy="no-referrer"
+                  rel={outboundRel(crm.affiliateLink)}
                   className="px-6 py-3 bg-accent hover:bg-accent/90 text-primary font-bold text-xs rounded-xl shadow-sm text-center flex items-center justify-center gap-1 cursor-pointer"
                 >
                   Start Your Free Trial with {crm.name} <ArrowUpRight className="w-4 h-4" />
