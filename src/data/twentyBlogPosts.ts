@@ -389,5 +389,150 @@ export const twentyBlogPosts: BlogPost[] = [
     "author": "Eugene Boniface",
     "publishDate": "August 03, 2026",
     "category": "Lead Generation"
-  }
+  },
+{
+  "id": "follow-up-boss-pricing-solo-agents",
+  "slug": "follow-up-boss-pricing-solo-agents",
+  "title": "Follow Up Boss Pricing: What a Solo Agent Really Pays in 2026",
+  "metaTitle": "Follow Up Boss Pricing 2026: Solo Agent Cost",
+  "metaDescription": "Follow Up Boss Grow is $69 per user monthly or $58 billed annually, plus $39 for calling. Here is the real solo-agent cost and when it is worth it.",
+  "excerpt": "Follow Up Boss Grow is $69 per user monthly or $58 billed annually, plus $39 for calling. Here is the real solo-agent cost and when it is worth it.",
+  "content": "### The short answer\n\nFollow Up Boss does not have a free plan. For one agent, the entry point is the **Grow plan at $69 per user per month billed monthly, or $58 per user per month billed annually**, plus tax where applicable. Prices on this page were checked against the vendor's published pricing in December 2026; confirm the current figure before you buy, because plans change.\n\nThe part most solo agents miss is calling. On Grow, built-in calling is a paid add-on at **$39 per user per month billed monthly, or $33 billed annually**. So the realistic solo-agent bill is one of these:\n\n| Setup | Monthly billing | Annual billing (per month) |\n| --- | --- | --- |\n| Grow, no calling | $69 | $58 |\n| Grow with calling | $108 | $91 |\n\nOver a year that is $696 without calling on annual billing, or $1,092 with it. That is the number to compare against other CRMs, not the $58 headline.\n\n### What Grow actually includes\n\nGrow is not a stripped-down teaser plan. Published plan details include unlimited contacts, Smart Lists, Action Plans for automated follow-up sequences, email and texting, lead routing, reporting, integrations with lead sources, and the mobile app. For a solo agent whose leads arrive from the major portals, a website, or open houses, that covers the core job: every lead lands in one place, gets an immediate automated touch, and sits on a list you work every day.\n\nWhat Grow does not include is the calling system itself. If you plan to work leads by phone from inside the CRM — click-to-call, call recording, call lists — budget for the add-on from day one rather than discovering it after setup.\n\n### Pro and Platform are team plans, not solo upgrades\n\nThe other two plans are priced for teams. **Pro is $499 per month including 10 users** ($416 billed annually), with extra users at $49 each, and unlimited calling and texting included. **Platform is $1,000 per month including 30 users** ($833 billed annually), extra users $20 each.\n\nA solo agent should not buy Pro to get calling. Grow plus the calling add-on is $108 a month; Pro is $499. Pro only starts to make sense when you have several agents sharing lead flow, because the per-user maths flips: ten users on Grow with calling cost far more than Pro's flat rate. If you are one person, or one person plus an assistant, Grow is the plan.\n\n### When Follow Up Boss is worth $69 to $108 a month\n\nFollow Up Boss earns its price when lead volume is your bottleneck. If you receive a steady flow of portal, website, or advertising leads and your problem is responding fast and following up consistently, Action Plans and Smart Lists are built exactly for that. Agents who buy leads usually feel the cost least, because one recovered deal pays for years of subscription.\n\nIt is harder to justify when your business is mostly sphere of influence and referrals, with a handful of new leads a month. In that case a cheaper pipeline CRM can hold your contacts and reminders for a fraction of the price, and the money is better spent on staying in touch with people who already know you.\n\n### Costs people forget to budget\n\n* **Tax.** Published prices exclude tax where applicable.\n* **Your lead spend.** The CRM does not generate leads; it works the leads you feed it.\n* **Setup time.** Importing contacts, connecting lead sources, and writing your first Action Plans takes focused hours. Budget an afternoon, not ten minutes.\n* **Annual billing lock-in.** The $58 rate means paying for a year up front. If you are unsure, start monthly, prove you use it daily for two or three months, then switch.\n\n### How to decide in one trial\n\nFollow Up Boss offers a free trial (14 days is the commonly published length; confirm on the pricing page). Use it properly: import your real contacts, connect one real lead source, build one Action Plan for new leads and one for past clients, and work from Smart Lists every morning. If by day ten the CRM is the first tab you open, the price is defensible. If you are still keeping the real list in a spreadsheet, cancel and buy something simpler.\n\n### Bottom line\n\nBudget **$58 to $69 a month without calling, or $91 to $108 with it**, for one agent. That is premium pricing for a solo CRM, justified by lead-handling depth rather than features you will never open. Compare it against Pipedrive's pricing before deciding, especially if your lead flow is modest.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "CRM Pricing",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "follow up boss pricing",
+    "follow up boss cost",
+    "follow up boss grow plan"
+  ],
+  "featuredTools": [
+    {
+      "name": "Follow Up Boss review",
+      "url": "/reviews/followupboss-for-real-estate-agents"
+    },
+    {
+      "name": "Pipedrive vs Follow Up Boss",
+      "url": "/compare/pipedrive-vs-followupboss"
+    }
+  ]
+},
+{
+  "id": "pipedrive-pricing-real-estate-agents",
+  "slug": "pipedrive-pricing-real-estate-agents",
+  "title": "Pipedrive Pricing for Real Estate Agents: Which Plan Do You Actually Need?",
+  "metaTitle": "Pipedrive Pricing 2026: Plans for Agents",
+  "metaDescription": "Pipedrive costs $14 to $79 per seat monthly billed annually. For most solo agents the real choice is Lite versus Growth. Here is how to pick.",
+  "excerpt": "Pipedrive costs $14 to $79 per seat monthly billed annually. For most solo agents the real choice is Lite versus Growth. Here is how to pick.",
+  "content": "### The short answer\n\nPipedrive has four plans, all priced per seat. Checked against published pricing in December 2026, billed annually they are **Lite $14, Growth $39, Premium $59, and Ultimate $79 per seat per month**. Billed monthly the same plans are $24, $49, $79, and $99. Prices exclude VAT where it applies, and Pipedrive has changed its plan names and prices before, so confirm the current ladder on its pricing page before budgeting.\n\nFor a solo real estate agent, this is really a two-plan decision: Lite if you want a visual pipeline and reminders, Growth if you want email sync and automation. Premium and Ultimate add team and security features most solo agents will never use.\n\n### Lite at $14: a pipeline, not an automation engine\n\nLite covers leads, deals, pipelines, and calendar, with activity reminders that keep follow-up from slipping. You can build stages that match how you actually work — new lead, contacted, viewing booked, offer, under contract, closed — and see every client on one board. Published limits put Lite at 2,500 leads and deals per seat, which is plenty for one agent.\n\nThe catch is what Lite leaves out: full two-way email sync with open and click tracking, and workflow automations, start on Growth. On Lite you are logging activity more manually. If your follow-up is mostly phone calls, messages, and personal emails you write yourself, that may be fine. If you want the CRM to send the nurture sequence while you are at viewings, Lite will frustrate you within a month.\n\n### Growth at $39: where most agents should land\n\nGrowth adds full email sync with tracking, automations, email sequences, forecasts, and a meeting scheduler. In practice that means a new lead can trigger an automatic email, a reminder task for you, and a stage move, without you touching anything. Published limits rise to 5,000 leads and deals per seat and 50 active automations per company.\n\nAt $39 a month billed annually ($468 a year), Growth sits well below Follow Up Boss Grow with calling, and above the budget CRMs. For an agent closing a steady number of deals who wants automation without team software, it is the sensible default.\n\n### Premium and Ultimate: skip unless you have a specific reason\n\nPremium at $59 adds LeadBooster lead generation and routing, custom scoring, shared team inboxes, and contracts with e-signatures. The e-signature and document features can replace a separate tool, which is the one solo-agent argument for Premium. Ultimate at $79 adds security rules, enrichment, and a sandbox account — agency and compliance territory, not solo-agent needs.\n\nBuy Premium for a named feature you will use weekly, not for headroom. You can upgrade later in minutes; downgrading after building workflows on higher-tier features is messier.\n\n### The real cost traps\n\n* **Per-seat billing.** You pay for every seat on the subscription, assigned or not. Remove seats when an assistant leaves.\n* **Annual billing.** The $14 and $39 figures require paying a year up front: $168 or $468 per seat. Monthly billing costs noticeably more.\n* **Add-ons.** Campaigns, LeadBooster on lower plans, and other add-ons are priced separately. Add them to the plan price before comparing.\n* **VAT.** European agents without a valid VAT number should expect VAT on top of published prices.\n\n### Which plan, by how you work\n\n* **Sphere and referrals, low lead volume:** Lite. A clean pipeline and daily activity list beat automation you do not need.\n* **Steady portal or website leads:** Growth. Email sync and sequences protect your response time.\n* **You want documents and e-signatures inside the CRM:** price Premium against your current e-signature tool first.\n* **Team of several agents:** Growth or Premium, and compare against Follow Up Boss Pro once you pass roughly five users.\n\n### Bottom line\n\nMost solo agents should start on **Growth at $39 a month billed annually**, or Lite at $14 if they honestly will not use automation. Either way, Pipedrive's pricing is transparent and month-to-month is available, which makes it a low-risk first CRM. The expensive mistake is buying Premium or Ultimate for features that sound good in a demo and never get opened again.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "CRM Pricing",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "pipedrive pricing",
+    "pipedrive cost per user",
+    "pipedrive plans real estate"
+  ],
+  "featuredTools": [
+    {
+      "name": "Pipedrive review",
+      "url": "/reviews/pipedrive-for-real-estate-agents"
+    },
+    {
+      "name": "Pipedrive vs Streak",
+      "url": "/compare/pipedrive-vs-streak"
+    }
+  ]
+},
+{
+  "id": "best-free-crm-real-estate-agents",
+  "slug": "best-free-crm-real-estate-agents",
+  "title": "Best Free CRM for Real Estate Agents: What Free Really Gets You",
+  "metaTitle": "Best Free CRM for Real Estate Agents (2026)",
+  "metaDescription": "The best free CRMs for agents are HubSpot, Streak, and EngageBay, each with real limits. Here is what free includes, where it breaks, and when to pay.",
+  "excerpt": "The best free CRMs for agents are HubSpot, Streak, and EngageBay, each with real limits. Here is what free includes, where it breaks, and when to pay.",
+  "content": "### The short answer\n\nThree free plans are genuinely usable for a solo agent: **HubSpot's free CRM, Streak's free tier inside Gmail, and EngageBay's free plan**. Each is free forever rather than a trial, and each has a specific wall you will hit. The right choice depends on where you live during the day: HubSpot if you want a full CRM you can grow into, Streak if your business runs inside Gmail, EngageBay if you want marketing tools bundled in.\n\nFree is a starting point, not a strategy. The goal is a system you will still be using in a year, so judge these plans by their limits, not their feature lists.\n\n### HubSpot free: the most complete free CRM\n\nHubSpot's free CRM includes contact and deal management, a visual pipeline, email tracking, meeting scheduling, and forms. Current published limits are tighter than they used to be: free covers **up to 2 users and 1,000 contacts**, not the unlimited database older articles describe. For a new agent building a sphere list, 1,000 contacts is workable. For an established agent importing years of past clients, it is not.\n\nThe other wall is automation. Sequences and serious workflow automation sit on paid tiers, and HubSpot's paid ladder climbs quickly, with Starter around $20 a month list price and Professional near $90 to $100 per seat plus onboarding. Start free with eyes open: HubSpot is easy to start and expensive to grow.\n\n### Streak free: best if you live in Gmail\n\nStreak builds the CRM inside Gmail itself. Email threads become deal cards on a pipeline board, with snippets for templated replies and basic email tracking on the free tier. There is no separate app to remember to open, which is exactly why Gmail-based agents actually keep it updated.\n\nThe limits are the mirror image of its strength. It only works inside Google Workspace, the mobile experience follows Gmail's interface, and deeper features such as multiple custom pipelines sit on paid plans (the Solo plan has been published around $15 a month; confirm current pricing). If you use Outlook or Apple Mail, Streak is not an option at all.\n\n### EngageBay free: CRM plus marketing, small caps\n\nEngageBay bundles CRM, email marketing, and landing pages, which suits an agent who wants one login for contacts and newsletters. Its free plan covers **250 contacts and 1,000 emails a month**, with automation starting on the Growth tier rather than the entry paid plan. That contact cap is the smallest of the three, so EngageBay free fits a brand-new agent with a small list, or a test drive before paying.\n\n### What free never includes\n\n* **Serious automation.** Multi-step nurture sequences are the first thing vendors put behind a paywall.\n* **Calling and texting.** Built-in phone systems are paid everywhere; budget separately if you need them.\n* **Unlimited contacts.** Every free plan caps contacts, users, or emails. Know your number before importing.\n* **Priority support.** Free users get help centres and community forums, not a person on the phone.\n\n### How to choose in one afternoon\n\nCount your contacts first. Under 250, any of the three works. Between 250 and 1,000, HubSpot or Streak. Over 1,000, free is a trial in disguise, so compare paid plans instead. Then check your inbox: Gmail all day points to Streak; anything else points to HubSpot. Finally, import your real list and work from the CRM for a week. The best free CRM is the one still open on day seven.\n\n### When to stop being free\n\nPay when one of three things happens: you hit a contact cap, you catch yourself manually sending the same follow-up email for the fifth time, or a lead goes cold because nothing reminded you. At that point a $15 to $40 a month plan is not a cost problem, it is cheaper than one lost listing. Until then, free done consistently beats paid done occasionally.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "CRM Guides",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "best free crm real estate agents",
+    "free real estate crm",
+    "free crm for realtors"
+  ],
+  "featuredTools": [
+    {
+      "name": "HubSpot review",
+      "url": "/reviews/hubspot-crm-for-solo-real-estate"
+    },
+    {
+      "name": "Streak review",
+      "url": "/reviews/streak-for-real-estate-agents"
+    },
+    {
+      "name": "EngageBay review",
+      "url": "/reviews/engagebay-crm-for-realtors"
+    }
+  ]
+},
+{
+  "id": "kvcore-boldtrail-lofty-pricing-solo-agents",
+  "slug": "kvcore-boldtrail-lofty-pricing-solo-agents",
+  "title": "kvCORE (BoldTrail) and Lofty Pricing: Should a Solo Agent Pay $449+ a Month?",
+  "metaTitle": "kvCORE vs Lofty Pricing for Solo Agents",
+  "metaDescription": "kvCORE (BoldTrail) and Lofty hide pricing behind demos, with reported solo costs around $449 to $750 a month. Here is what that buys and who should skip it.",
+  "excerpt": "kvCORE (BoldTrail) and Lofty hide pricing behind demos, with reported solo costs around $449 to $750 a month. Here is what that buys and who should skip it.",
+  "content": "### The short answer\n\nNeither platform publishes prices. **kvCORE, rebranded as BoldTrail by Inside Real Estate in June 2024, and Lofty (formerly Chime) are both quote-only**, sold through demos with contracts. Third-party reports through 2026 consistently put a solo agent around **$449 to $750 a month** for BoldTrail and about **$449 a month plus a $500 setup fee** for Lofty's entry package, with team and brokerage tiers running $700 to $1,500 or more. Treat every figure here as a reported range, not a rate card, and get your own quote in writing.\n\nThat is five to ten times what a pipeline CRM costs. The question is not whether these platforms are powerful. It is whether a solo agent uses enough of the bundle to justify it.\n\n### What the money buys\n\nBoth are all-in-one platforms, not just CRMs. The bundle typically includes a property-search website connected to your listing service, the CRM itself, behaviour-triggered email and text campaigns, lead scoring, a dialer, and advertising tools. Lofty adds AI follow-up as a paid add-on, published in its help centre at $60 a month for 200 leads. BoldTrail consolidates the old kvCORE, BoomTown, and back-office tools under one name.\n\nPriced separately, a website, CRM, texting tool, and campaign platform can approach the same total. The bundle argument is real for teams. For one agent, the maths depends entirely on whether the website and lead generation actually produce business.\n\n### The costs behind the quote\n\n* **Setup fees.** Reported from about $500 for a solo agent to several thousand for teams.\n* **Contracts.** Twelve-month terms are commonly reported. Month-to-month freedom is not the model here.\n* **Lead generation spend.** Advertising budgets and management fees sit on top of the subscription.\n* **Add-ons.** AI agents, power dialers, and premium modules are priced separately on both platforms.\n* **Exit costs.** Your website, lead history, and campaigns live inside the platform. Ask what you can export before you sign, not after.\n\n### Who should seriously consider them\n\nAgents and small teams buying or generating significant online lead volume, who want the website, CRM, and follow-up automation in one system and will work the leads daily. If your agency already provides BoldTrail or Lofty as part of your fees, use it properly before buying anything else; a provided platform used daily beats a paid one used occasionally.\n\nBrokerages standardising many agents on one system are the other natural buyer, which is who the pricing is really designed for.\n\n### Who should skip them\n\nSolo agents whose business is sphere, referrals, and a modest number of portal leads. At $449-plus a month, the platform must produce roughly an extra deal every month or two just to break even against a $39 to $69 CRM, before counting ad spend. Most solo agents are better served by a transparent-priced CRM, a simple website, and money kept for marketing that reaches people who already know them.\n\nAlso skip any quote you cannot get in writing with the setup fee, contract length, renewal terms, and export rights spelled out. Quote-only pricing rewards agents who negotiate and punishes agents who sign on the demo call.\n\n### Questions to ask on the demo\n\n* What is the total first-year cost, including setup, add-ons, and required lead spend?\n* What is the contract term, and what does early exit cost?\n* Which features in this demo are in my package, and which are paid add-ons?\n* If I leave, what data and content can I export, in what format?\n* What happens to my website and its search rankings if I cancel?\n\n### Bottom line\n\nBoldTrail and Lofty are team and brokerage platforms that a determined solo agent can buy, at reported solo costs around **$449 to $750 a month plus setup**. If online lead generation is your growth engine and you will work it daily, get quotes from both and negotiate. If not, a published-price CRM such as Pipedrive or Follow Up Boss gives you the follow-up system without the five-figure annual commitment.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "CRM Pricing",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "kvcore pricing",
+    "boldtrail pricing",
+    "lofty pricing",
+    "lofty crm cost"
+  ],
+  "featuredTools": [
+    {
+      "name": "Follow Up Boss pricing guide",
+      "url": "/blog/follow-up-boss-pricing-solo-agents"
+    },
+    {
+      "name": "Real Geeks review",
+      "url": "/reviews/real-geeks-crm-lead-generation-review"
+    }
+  ]
+},
+{
+  "id": "crm-for-new-real-estate-agents",
+  "slug": "crm-for-new-real-estate-agents",
+  "title": "CRM for New Real Estate Agents: What to Buy in Your First Year",
+  "metaTitle": "Best CRM for New Real Estate Agents",
+  "metaDescription": "New agents need a simple pipeline, reminders, and a price that survives a slow quarter. Here is how to choose a first CRM and set it up in a week.",
+  "excerpt": "New agents need a simple pipeline, reminders, and a price that survives a slow quarter. Here is how to choose a first CRM and set it up in a week.",
+  "content": "### The short answer\n\nIn your first year, buy **simple and cheap, or start free**: HubSpot or Streak free if your list is small, Pipedrive Lite at $14 a month billed annually if you want a clean visual pipeline, or Pipedrive Growth at $39 if you already have leads to automate. Skip the $449-plus all-in-one platforms and team CRMs until you have the lead volume to feed them.\n\nA new agent's CRM problem is not features. It is having every contact in one place, knowing who to call today, and never letting a warm lead go quiet. Any of the tools above does that. The expensive mistake is buying software for the business you hope to have in three years while neglecting the follow-up that gets you there.\n\n### What your first CRM must do\n\n* **Hold everyone.** Past colleagues, friends, family, open house visitors, portal leads. If someone might buy, sell, or refer, they belong in the CRM with a note on how you know them.\n* **Show a pipeline.** Stages you can see at a glance, from new lead to closed, so nothing hides in your inbox.\n* **Remind you daily.** A task list for today is the feature that makes money. Everything else is decoration in year one.\n* **Work on your phone.** You will add contacts at open houses and viewings, not at a desk.\n* **Export your data.** Your list is your business. Confirm you can take it with you before you build on any platform.\n\n### What you do not need yet\n\nAI lead scoring, team lead routing, transaction management suites, and built-in advertising platforms solve problems you do not have. Neither does a property-search website bundled into a contract. New agents who sign twelve-month platform contracts before their first closing are funding the vendor's growth, not their own.\n\n### A realistic first-year budget\n\nFree is fine while your list is under a few hundred contacts and leads are occasional. Once you are working leads weekly, $14 to $39 a month is the sensible band. Follow Up Boss at $58 to $108 a month becomes reasonable when portal or advertising leads arrive daily and response speed decides who wins them. BoldTrail and Lofty money, $449-plus a month plus setup, waits until lead generation is a proven channel, not a hope.\n\nKeep the subscription month-to-month or annual only when the discount is large and you have used the tool daily for a few months. Cash flow in year one is uneven; your software bill should not pretend otherwise.\n\n### Set it up in one week\n\n* **Day 1:** Import contacts from your phone and email. Tag how you know each person.\n* **Day 2:** Build pipeline stages that match your process, and delete the default stages you will never use.\n* **Day 3:** Write three email templates: new lead reply, open house follow-up, and a monthly check-in for your sphere.\n* **Day 4:** Set a daily task habit. Every contact gets a next step with a date, or they are archived.\n* **Day 5:** Connect your lead sources and calendar so new enquiries land in the CRM automatically.\n* **Weekend:** Work the list. Call your sphere, log every conversation, and set the next reminder before you hang up.\n\n### The habit that matters more than the tool\n\nAgents do not fail at CRM because they picked the wrong logo. They fail because the database goes stale: contacts without notes, leads without next steps, a pipeline that reflects last month. Fifteen minutes at the start of the day, working today's tasks and adding yesterday's conversations, keeps any of these systems alive. A free CRM updated daily will outperform a premium platform opened monthly, every time.\n\n### Bottom line\n\nStart free or under $40 a month, get every contact in, and build the daily follow-up habit. Upgrade when a specific limit — contact cap, no automation, lead volume — is costing you business, and not before. Your first CRM decision should be boring, reversible, and cheap, so your money and attention stay on conversations that lead to listings.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "CRM Guides",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "crm for new real estate agents",
+    "best crm new agents",
+    "first crm real estate"
+  ],
+  "featuredTools": [
+    {
+      "name": "Best free CRM guide",
+      "url": "/blog/best-free-crm-real-estate-agents"
+    },
+    {
+      "name": "Pipedrive pricing guide",
+      "url": "/blog/pipedrive-pricing-real-estate-agents"
+    }
+  ]
+}
 ];
