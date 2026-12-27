@@ -44,7 +44,7 @@ export const automationBlueprints: AutomationBlueprint[] = [
     category: 'Speed-to-Lead',
     difficulty: 'Beginner',
     timeToDeploy: '15 Minutes',
-    roiImpact: '+391% conversion probability vs 30-minute response',
+    roiImpact: 'Faster response can improve qualification odds (illustrative estimate)',
     targetCrms: ['Follow Up Boss', 'Pipedrive', 'Streak', 'Wise Agent'],
     summary: 'A streamlined webhook automation blueprint that captures incoming portal leads, validates phone numbers, and sends a non-robotic text message to start a real conversation within 2 minutes.',
     triggerEvent: 'New lead submitted on the major portals, or Meta Lead Ad form.',

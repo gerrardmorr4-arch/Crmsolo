@@ -127,7 +127,7 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
               <ul className="space-y-2.5 text-xs text-gray-600">
                 <li className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-accent shrink-0 mt-0.5" />
-                  <span><strong>We research tools directly:</strong> We work from vendor documentation, published pricing, and hands-on use where we have it, rather than from second-hand summaries.</span>
+                  <span><strong>We research tools directly:</strong> We work from vendor documentation, published pricing, release notes, and user-reported behaviour. Our ratings are editorial assessments, not first-hand lab tests.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-accent shrink-0 mt-0.5" />
@@ -299,7 +299,7 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
 
           <h2 className="font-display font-bold text-primary text-base mt-4">2. Cookies and Tracking</h2>
           <p>
-            We integrate standard analytics scripts (such as Google Analytics 4) to monitor general site activity, calculator starts, and affiliate referral link click tracking. These analytics services do not collect personally identifiable broker details.
+            This site loads an AgentLane analytics/WebMCP snippet, which may process general site-activity and technical browser data. We do not currently load Google Analytics 4 or Google AdSense in the site code. If additional analytics or advertising services are added, this policy will be updated to name them.
           </p>
 
           <h2 className="font-display font-bold text-primary text-base mt-4">3. Third-Party Referral Disclosures</h2>

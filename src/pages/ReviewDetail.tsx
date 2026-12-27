@@ -37,7 +37,7 @@ export default function ReviewDetail({ crm, onNavigate }: ReviewDetailProps) {
     },
     {
       question: `Does ${crm.name} offer a free trial or money-back guarantee?`,
-      answer: `Yes, ${crm.name} offers a free trial or money-back guarantee period so solo real estate agents can test the interface and pipeline setup before committing.`
+      answer: `Trial and refund terms vary by vendor and plan. Check ${crm.name}'s current pricing page before committing, and confirm whether a free trial or money-back guarantee applies to the plan you choose.`
     }
   ];
 

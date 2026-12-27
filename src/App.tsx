@@ -63,7 +63,7 @@ const ROUTE_FALLBACKS: RouteFallback[] = [
     match: p => p === '/reviews',
     title: 'Tested CRM Reviews for Solo Agents',
     description: 'Read our honest verdicts and detailed reviews of Pipedrive, Streak, Follow Up Boss, Copper, and Wise Agent.',
-    keywords: ['tested crm reviews', 'honest crm review', 'pipedrive review', 'streak review', 'follow up boss review']
+    keywords: ['crm reviews', 'honest crm review', 'pipedrive review', 'streak review', 'follow up boss review']
   },
   {
     match: p => p === '/compare' || p === '/comparisons',

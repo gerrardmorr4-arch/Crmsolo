@@ -222,7 +222,7 @@ export function generateROICalculatorPDF(data: ROIPDFData): jsPDF {
   doc.setFontSize(8);
   doc.setTextColor(100, 116, 139);
   const notes = [
-    '• Speed-to-lead multiplier: Inquiries contacted in under 5 minutes qualify at 21x higher rates, delivering up to 2.1x conversion gains.',
+    '• Speed-to-lead: Published research links contacting inquiries within minutes with higher qualification rates; calculator multipliers are illustrative.',
     '• Administrative time savings: Automated CRM pipelines eliminate 60% of repetitive data entry, email drafting, and calendar reminders.',
     '• Net ROI Formula: (Additional Commission Revenue + Time Savings Value) - (New Annual CRM License Cost - Existing Tool Spend).'
   ];

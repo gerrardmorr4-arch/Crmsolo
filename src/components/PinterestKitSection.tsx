@@ -42,7 +42,7 @@ export default function PinterestKitSection() {
       title: 'Pipedrive vs Follow Up Boss: Which CRM Wins for Solo Agents?',
       subtitle: 'Head-to-head review: speed-to-lead and highest return on investment.',
       destinationUrl: `${targetSite}/comparison/pipedrive-vs-followupboss-for-solo-agents`,
-      description: 'Pipedrive vs Follow Up Boss head-to-head review. Which CRM gives solo agents the fastest speed-to-lead and highest return on investment? Read the unbiased breakdown before buying. #PipedriveVsFollowUpBoss #AgentCRM #RealEstateSoftware #AgentTools',
+      description: 'Pipedrive vs Follow Up Boss head-to-head review. Which CRM gives solo agents the fastest speed-to-lead and highest return on investment? Read the editorial breakdown before buying. #PipedriveVsFollowUpBoss #AgentCRM #RealEstateSoftware #AgentTools',
       tags: ['#PipedriveVsFollowUpBoss', '#AgentCRM', '#RealEstateSoftware', '#AgentTools']
     },
     {

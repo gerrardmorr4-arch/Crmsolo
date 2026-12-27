@@ -86,11 +86,11 @@ export default function JoinAgentNewsletter({ className = '', source = 'Footer N
           </div>
 
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-black font-display uppercase tracking-tight text-white max-w-3xl mx-auto leading-tight">
-            Join 1,420+ Real Estate Agents Getting Monthly CRM Benchmarks &amp; Deals
+            Join Solo Agents Getting Monthly CRM Benchmarks &amp; Deals
           </h2>
 
           <p className="text-slate-300 text-xs sm:text-sm max-w-2xl mx-auto leading-relaxed">
-            Zero marketing fluff or lead spam. Receive exclusive CRM discount codes, software update alerts, and real estate workflow breakdowns delivered straight to your inbox.
+            Zero marketing fluff or lead spam. Receive CRM offers when available, software update alerts, and real estate workflow breakdowns delivered straight to your inbox.
           </p>
         </div>
 

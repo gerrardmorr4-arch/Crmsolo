@@ -512,13 +512,13 @@ export default function Home({ reviews, guides, blogs, onNavigate }: HomeProps) 
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-xs font-bold uppercase tracking-wider mb-3">
                 <Sparkles className="w-3.5 h-3.5" />
-                5,873 Tools Indexed Across 22 Categories
+                Planning Tools Directory Across 22 Categories
               </div>
               <h2 className="text-3xl md:text-5xl font-black font-display uppercase tracking-tight text-white">
                 PLANNING TOOLS &amp; SOFTWARE DIRECTORY
               </h2>
               <p className="text-slate-300 text-sm md:text-base max-w-2xl mt-2 leading-relaxed">
-                Objective reviews, feature scoring, and compliance notes for Agile (8), Time Tracking (5), Project Management (3), Gantt Charts (5), and Job Costing (3).
+                Editorial reviews, feature scoring, and compliance notes for Agile (8), Time Tracking (5), Project Management (3), Gantt Charts (5), and Job Costing (3).
               </p>
             </div>
 
@@ -526,7 +526,7 @@ export default function Home({ reviews, guides, blogs, onNavigate }: HomeProps) 
               onClick={() => onNavigate('/planning-tools')}
               className="px-6 py-4 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs uppercase tracking-widest rounded-xl transition duration-150 active:scale-95 flex items-center gap-2 shrink-0 cursor-pointer shadow-lg shadow-emerald-500/20"
             >
-              Explore All 22 Categories <ArrowRight className="w-4 h-4" />
+              Explore the Categories <ArrowRight className="w-4 h-4" />
             </button>
           </div>
 
@@ -712,7 +712,7 @@ export default function Home({ reviews, guides, blogs, onNavigate }: HomeProps) 
               The CRMsolo Review Methodology
             </h3>
             <p className="text-gray-600 text-sm leading-relaxed">
-              We do not copy-paste features or compile reviews with AI generators. We assess each system from a solo agent perspective, working from vendor documentation, published pricing, and hands-on use where we have it. We score systems based on mobile speed, easy custom property fields, email sync reliability, and cost-per-feature value.
+              We assess each system from a solo agent perspective, working from vendor documentation, published pricing, release notes, and user-reported behaviour. These are editorial assessments, not first-hand lab tests. We score systems based on mobile speed, easy custom property fields, email sync reliability, and cost-per-feature value.
             </p>
             <div className="flex gap-6 pt-2">
               <button
