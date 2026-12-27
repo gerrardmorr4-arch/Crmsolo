@@ -146,6 +146,11 @@ export function getReviews(): CRMReview[] {
     pipedrive.affiliateLink = 'https://www.pipedrive.com/taf/WHY0MH';
     changed = true;
   }
+  const engagebay = reviews.find(r => r.id === 'engagebay');
+  if (engagebay && engagebay.affiliateLink !== 'https://www.engagebay.com?ref=5152130128936960') {
+    engagebay.affiliateLink = 'https://www.engagebay.com?ref=5152130128936960';
+    changed = true;
+  }
   if (changed) {
     localStorage.setItem(REVIEWS_KEY, JSON.stringify(reviews));
   }

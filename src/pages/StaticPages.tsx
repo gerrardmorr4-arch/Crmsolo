@@ -154,8 +154,8 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
                 measurement, and no vendor can pay to change a score.
               </p>
               <p>
-                The site is funded by tracked referral links for a small number of vendors (currently Pipedrive
-                and Streak) and, if approved, advertising. That funding is disclosed on the affiliate
+                The site is funded by tracked referral links for a small number of vendors (currently Pipedrive,
+                Streak and EngageBay) and, if approved, advertising. That funding is disclosed on the affiliate
                 disclosure page and next to referral calls to action. Other vendor links are direct links
                 that earn CRMsolo nothing.
               </p>
@@ -377,7 +377,7 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
 
           <h2 className="font-display font-bold text-primary text-base mt-4">4. Outbound and referral links</h2>
           <p>
-            Some outbound links are tracked referral links (currently Pipedrive and Streak); the vendor may
+            Some outbound links are tracked referral links (currently Pipedrive, Streak and EngageBay); the vendor may
             set cookies to attribute a signup. Other vendor links are direct links. Once you leave this
             site, the vendor's own privacy policy applies.
           </p>
@@ -429,6 +429,7 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
           <ul className="list-disc pl-5 space-y-1.5 text-xs text-gray-500">
             <li><strong>Pipedrive referral link:</strong> tracked link; we may earn compensation if you sign up through it.</li>
             <li><strong>Streak referral link:</strong> tracked link; we may earn compensation if you sign up through it.</li>
+            <li><strong>EngageBay referral link:</strong> tracked link; we may earn compensation if you sign up through it.</li>
             <li><strong>All other vendor links</strong> (including HubSpot, Zoho, Follow Up Boss, and the planning-tool directory) are direct links to the vendor. They are not tracked referral links and earn CRMsolo nothing.</li>
           </ul>
           <p>

@@ -292,7 +292,7 @@ export default function ReviewDetail({ crm, onNavigate }: ReviewDetailProps) {
             </div>
           </div>
 
-          <p className="text-[11px] text-gray-500">Outbound vendor links: Pipedrive and Streak links are tracked referral links and CRMsolo may earn a commission if you sign up through them. Other vendor links are direct and earn CRMsolo nothing. Confirm current pricing and trial terms with the vendor.</p>
+          <p className="text-[11px] text-gray-500">Outbound vendor links: Pipedrive, Streak and EngageBay links are tracked referral links and CRMsolo may earn a commission if you sign up through them. Other vendor links are direct and earn CRMsolo nothing. Confirm current pricing and trial terms with the vendor.</p>
 
           {/* 6. Review Page FAQ Section (SEO Structured Data Enabled) */}
           <div id="review-faqs" className="scroll-mt-28 bg-white p-6 md:p-8 rounded-3xl border border-gray-100 shadow-xs space-y-6">

@@ -735,7 +735,7 @@ Skip Close if you prospect mainly by email and sphere contact, if you need trans
     targetAgents: ['Brand New Agent', 'Budget-Conscious Solo Agent', 'Side-Hustle Broker'],
     oneLinePitch: 'An affordable all-in-one suite combining free CRM contact pipelines, email newsletters, appointment booking links, and landing pages.',
     bestFor: 'New agents seeking a low-cost alternative to HubSpot',
-    affiliateLink: 'https://www.engagebay.com',
+    affiliateLink: 'https://www.engagebay.com?ref=5152130128936960',
     lastUpdated: 'December 2026',
     ratingBreakdown: {
       easeOfUse: 8.7,

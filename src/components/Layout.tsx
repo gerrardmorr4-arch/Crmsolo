@@ -484,7 +484,7 @@ export default function Layout({ children, currentPath, onNavigate, stickyCta = 
           <div>
             <p>&copy; {new Date().getFullYear()} CRMsolo (crmsolo.online). All rights reserved.</p>
             <p className="mt-1 max-w-2xl leading-normal text-[11px]">
-              Disclaimer: The ratings, calculations, and recommendations provided by CRMsolo are based on mathematical assumptions and user inputs. Actual results vary by local property market, agent performance, lead quality, and daily usage. Some outbound links are tracked referral links (currently Pipedrive and Streak) and CRMsolo may earn a commission if you sign up through them; other vendor links are direct links that earn CRMsolo nothing.
+              Disclaimer: The ratings, calculations, and recommendations provided by CRMsolo are based on mathematical assumptions and user inputs. Actual results vary by local property market, agent performance, lead quality, and daily usage. Some outbound links are tracked referral links (currently Pipedrive, Streak and EngageBay) and CRMsolo may earn a commission if you sign up through them; other vendor links are direct links that earn CRMsolo nothing.
             </p>
           </div>
           <div className="flex gap-4 shrink-0 text-gray-400">

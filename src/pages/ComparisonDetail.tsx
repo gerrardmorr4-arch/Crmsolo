@@ -446,7 +446,7 @@ export default function ComparisonDetail({ comparisonSlug, comparisons, reviews,
             >
               Visit {crmB.name} &rarr;
             </a>
-            <span className="text-[10px] text-gray-400 self-center">Pipedrive/Streak links are referral links; others are direct.</span>
+            <span className="text-[10px] text-gray-400 self-center">Pipedrive/Streak/EngageBay links are referral links; others are direct.</span>
             <button
               onClick={() => onNavigate('/compare')}
               className="px-5 py-3 bg-transparent hover:underline text-gray-300 font-semibold text-xs text-center cursor-pointer"

@@ -143,7 +143,7 @@ function parseInlineStyles(text: string): React.ReactNode[] {
     if (link) {
       const [, label, href] = link;
       const isExternal = /^https?:\/\//i.test(href);
-      const isReferral = href.includes('pipedrive.com/taf/') || href.includes('streak.sjv.io/');
+      const isReferral = href.includes('pipedrive.com/taf/') || href.includes('streak.sjv.io/') || href.includes('engagebay.com?ref=');
       return (
         <a
           key={idx}

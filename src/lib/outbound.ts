@@ -4,6 +4,7 @@
 const TRACKED_REFERRAL_PATTERNS = [
   'pipedrive.com/taf/',
   'streak.sjv.io/',
+  'engagebay.com?ref=',
 ];
 
 export function isTrackedReferral(url: string | undefined | null): boolean {
