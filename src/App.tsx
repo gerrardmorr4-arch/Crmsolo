@@ -165,8 +165,8 @@ export default function App() {
       const streak = reviews.find(r => r.id === 'streak');
       const score = streak ? streak.overallScore : 8.8;
       return {
-        text: "Evaluate Streak's permanent free tier to organize your sphere right inside Gmail.",
-        linkText: "Get Streak Free",
+        text: "Evaluate Streak's Gmail-native pipelines ($49/user/month; free plan is email tools only).",
+        linkText: "See Streak pricing",
         rating: score / 2,
         ratingLabel: `${score}/10 Score`,
         onLinkClick: () => {

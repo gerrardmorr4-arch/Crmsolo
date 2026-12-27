@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { readTimeFor } from '../lib/readTime';
 import { motion } from 'motion/react';
 import { CRMReview, CRMGuide, BlogPost } from '../types';
 import { useSEO } from '../lib/seo';
@@ -621,7 +622,7 @@ export default function Home({ reviews, guides, blogs, onNavigate }: HomeProps) 
                   </div>
                   <div className="flex justify-between items-center text-[10px] text-gray-400 font-bold uppercase tracking-wider">
                     <span>By {guide.author}</span>
-                    <span>{guide.readTime}</span>
+                    <span>{readTimeFor(guide.content)}</span>
                   </div>
                 </div>
               ))}

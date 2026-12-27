@@ -370,7 +370,7 @@ export const Directory: React.FC<DirectoryPageProps> = ({
                     What is the best CRM software for a brand new solo real estate agent?
                   </h4>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    For brand new agents with minimal initial budget, <strong>Streak CRM</strong> (free tier inside Gmail) or <strong>EngageBay</strong> provide immediate contact organization with zero overhead. Once closing 2-3 transactions per quarter, upgrading to <strong>Pipedrive ($14/mo)</strong> provides visual Kanban pipeline tracking that prevents client drop-off.
+                    For brand new agents with minimal initial budget, <strong>HubSpot free CRM</strong> (within its caps) or <strong>EngageBay</strong> provide immediate contact organization with low overhead. Streak lives inside Gmail but pipelines start at $49/user/month — its free plan is email tools only. Once closing 2-3 transactions per quarter, upgrading to <strong>Pipedrive ($14/mo)</strong> provides visual Kanban pipeline tracking that prevents client drop-off.
                   </p>
                 </div>
 
@@ -388,7 +388,7 @@ export const Directory: React.FC<DirectoryPageProps> = ({
                     How much does real estate CRM software typically cost?
                   </h4>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Solo agent pricing ranges from <strong>$0/month</strong> (Streak free tier, HubSpot free tools) to <strong>$14–$49/month</strong> for top visual pipelines (Pipedrive, Wise Agent, Copper). High-volume lead conversion engines with built-in dialers (Follow Up Boss) cost <strong>$69–$119/month</strong>, while full IDX home search website bundles (Real Geeks) cost <strong>$299/month</strong>.
+                    Solo agent pricing ranges from <strong>$0/month</strong> (HubSpot free CRM within caps) to <strong>$14–$49/month</strong> for top visual pipelines (Pipedrive, Wise Agent, Copper). High-volume lead conversion engines with built-in dialers (Follow Up Boss) cost <strong>$69/month plus $39 calling</strong>, while full IDX home search website bundles (Real Geeks) cost <strong>$399/month plus setup</strong>.
                   </p>
                 </div>
 

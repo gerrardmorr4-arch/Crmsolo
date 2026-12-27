@@ -132,45 +132,33 @@ Pipedrive is a sales pipeline tool, not a marketing platform or a client portal.
     slug: 'streak-for-real-estate-agents',
     name: 'Streak CRM',
     logo: '📥',
-    overallScore: 9.0,
-    categoryBadge: 'Best Free Tier',
-    pricingModel: 'free-tier',
-    startingPrice: 0,
+    overallScore: 8.4,
+    categoryBadge: 'Gmail Native',
+    pricingModel: 'paid-subscription',
+    startingPrice: 49,
     freeTrialDays: 14,
-    featuresList: ['Native Inside Gmail', 'Email Open Tracking', 'Snippet Templates', 'Unlimited Free Deals', 'Google Sheets Sync', 'Mail Merge Drips', 'Mobile Gmail Addon'],
+    featuresList: ['Native Inside Gmail', 'Email Open Tracking', 'Snippet Templates', 'Unlimited Pipelines (Pro)', 'Google Sheets Sync', 'Mail Merge Drips', 'Mobile Gmail Addon'],
     deployments: ['Web / Chrome Extension', 'iOS App', 'Android App'],
     targetAgents: ['New Real Estate Agent', 'Gmail Power User', 'Zero-Budget Starter'],
-    oneLinePitch: 'The only CRM built 100% inside Gmail, turning your inbox into an interactive spreadsheet and real estate transaction tracker.',
+    oneLinePitch: 'A CRM built inside Gmail, turning your inbox into a pipeline and transaction tracker — but the free plan is email tools only, with no pipelines.',
     bestFor: 'Gmail-native workflow and zero-friction inbox organization',
     affiliateLink: 'https://streak.sjv.io/crmsolo-realestate',
-    lastUpdated: 'August 2026',
+    lastUpdated: 'December 2026',
     ratingBreakdown: {
       easeOfUse: 9.4,
-      valueForMoney: 9.1,
+      valueForMoney: 7.4,
       realEstateFeatures: 8.2,
       mobileApp: 8.8
     },
     pricingTiers: [
       {
-        name: 'Free Tier',
+        name: 'Free (email tools only)',
         price: 0,
         period: 'month',
         features: [
-          'Core CRM (unlimited deals & contacts)',
-          'Basic email tracking (know when emails are read)',
-          'Email snippets (reusable text templates)',
-          'G-Suite / Gmail integration natively'
-        ]
-      },
-      {
-        name: 'Solo',
-        price: 15,
-        period: 'month',
-        features: [
-          'Custom pipelines and shared contacts',
-          'Advanced email tracking & read notifications',
-          'Shared snippets & templates with team/assistants',
-          'Link emails to multiple pipelines'
+          'Email and link tracking, snippets, mail merge up to 50 sends/day',
+          'Streak Share and thread splitter',
+          'No CRM pipelines — this is not a free CRM'
         ]
       },
       {
@@ -178,17 +166,26 @@ Pipedrive is a sales pipeline tool, not a marketing platform or a client portal.
         price: 49,
         period: 'month',
         features: [
-          'Shared pipelines & contact databases',
-          'Automatic email sharing & logging on team level',
-          'Rich reporting dashboards & lead charts',
-          'API access and external integrations'
+          'Per user/month billed annually ($59 billed monthly)',
+          'Unlimited pipelines, records and contacts inside Gmail',
+          'Mail merge up to 1,500 sends/day, standard reports, REST API'
+        ]
+      },
+      {
+        name: 'Pro+',
+        price: 69,
+        period: 'month',
+        features: [
+          'Per user/month billed annually ($89 billed monthly)',
+          'Automations, Zapier and direct integrations, webhooks',
+          'Advanced reports and priority support'
         ]
       }
     ],
     pros: [
       'No separate web browser tab required — it lives entirely inside your standard Gmail inbox layout.',
       'Unmatched ease of use: looks and feels like a beautiful spreadsheet layered on top of your email threads.',
-      'The Free tier is highly capable, letting you track unlimited deals and log emails with zero friction.',
+      'The free email tools (tracking, snippets, 50 merges/day) are genuinely useful even before you pay for pipelines.',
       'Excellent email open tracking tells you exactly who is reading your property sheets and when.'
     ],
     cons: [
@@ -196,50 +193,45 @@ Pipedrive is a sales pipeline tool, not a marketing platform or a client portal.
       'Does not have a robust built-in meeting scheduler link, requiring you to use third-party tools like Calendly.',
       'The mobile app relies on Gmail\'s native UI, which can feel less robust for advanced on-the-road CRM features.'
     ],
-    verdict: 'For solo real estate agents whose entire life runs inside Gmail, Streak CRM is a magnificent choice. It requires virtually zero database configuration because it treats your emails as active cards on a visual board.',
+    verdict: 'For solo agents whose entire life runs inside Gmail, Streak removes tab-switching — but budget honestly: pipelines start at $49/user/month billed annually, so it is a premium convenience, not the free CRM older guides describe.',
     detailedReview: `
-### Why Streak CRM Wins for Gmail-Centric Agents
+### What Streak actually is in December 2026
 
-If your business is driven primarily by email communications and you hate switching between multiple tabs and applications, **Streak CRM** represents the ultimate streamlined CRM solution. 
+Streak lives inside Gmail: pipelines, boxes (deal records), snippets and mail merge sit in the inbox instead of a separate tab. For an agent whose client communication is almost entirely email, that removes the copy-paste step that kills CRM habits. The important correction to older guides — including earlier versions of this page — is pricing. Streak retired its $15 Solo plan and removed pipelines from the free plan in 2024. As checked in December 2026, the free plan is email tools only: tracking, snippets and mail merge up to 50 sends a day, with no CRM pipelines. The first plan with pipelines is **Pro at $49 per user/month billed annually ($59 monthly)**; automations, Zapier and direct integrations start on **Pro+ at $69 annually ($89 monthly)**. Confirm current figures on Streak's pricing page before buying.
 
-Instead of forcing you to copy and paste client information into an external system, Streak lives **directly inside Gmail**. It transforms your standard inbox interface into an interactive Kanban board where each email thread functions as a deal card.
+### Where it fits a solo agent
 
----
+The fit is narrow and real: Gmail-first agents with a manageable number of active deals who want every thread attached to a record without leaving the inbox. Boxes can track stage, budget and condition dates, snippets handle repeated emails, and tracking shows whether property sheets were opened. It is weaker as a transaction system: no native client portal, scheduling depends on integrations (Pro+), and reporting is basic until Pro+. Outlook or Apple Mail users cannot use it at all.
 
-### The Power of Inbox Integration
+### The honest cost comparison
 
-Streak is built to eliminate database friction:
-*   **Convert Emails in One Click:** When a new lead emails you from an open house or portal, you can create a "Box" (deal card) directly from the Gmail thread without leaving the page.
-*   **Aesthetic Spreadsheets:** The pipeline view acts like a beautiful spreadsheet embedded in Gmail. You can group columns by contract stages, budget, or condition timelines.
-*   **Snippet Efficiency:** Streak includes native "Snippets" (email templates) that you can load instantly with text shortcuts, perfect for sending buyer disclosure guidelines or scheduler links in 3 seconds.
+At $49/month annually, Streak costs more than Pipedrive's entry tier and approaches Follow Up Boss Grow money, without real-estate-specific lead routing. You are paying for inbox residence, not features. That can still be worth it if tab-switching is why your last CRM died — a used $49 system beats an abandoned $14 one — but new agents on a tight budget should start with a genuinely free CRM or a cheap pipeline tool and revisit Streak once email volume justifies it. Every user is a full paid seat, including an assistant who only reads the pipeline, so team cost scales fast.
 
----
+### Setup that works
 
-### Pricing Value: Is the Solo Tier Worth It?
-
-For a single agent, Streak's **Free Tier** is incredibly generous, providing core CRM pipelines and basic email tracking. However, upgrading to the **Solo plan ($15/mo)** is a no-brainer to unlock multiple custom pipelines and advanced real-time email read receipts.
-    `
+Keep one pipeline for transactions with verifiable stages, one for sphere follow-up, and resist building a box for everything. Use snippets for the five emails you send weekly, and let tracking inform follow-up timing rather than becoming surveillance theatre. Trial Pro+ (14 days) with real threads, not sample data, and decide before the trial ends whether inbox residence changed your daily habit — that, not the feature list, is the product.
+`
   },
   {
     id: 'followupboss',
     slug: 'followupboss-for-real-estate-agents',
     name: 'Follow Up Boss',
     logo: '🎯',
-    overallScore: 9.5,
-    categoryBadge: 'Top Rated 2026',
+    overallScore: 8.8,
+    categoryBadge: 'Lead Conversion',
     pricingModel: 'paid-subscription',
     startingPrice: 69,
     freeTrialDays: 14,
     featuresList: ['200+ Portal Integrations', 'Action Plans (Automated Drips)', 'Built-in 2-Way SMS & Calling', 'Instant Speed-to-Lead Notifications', 'Listing Data Sync', 'Call Recording & Transcripts', 'Smart Lists'],
     deployments: ['Web / Cloud', 'iOS App', 'Android App'],
     targetAgents: ['High-Volume Lead Buyer', 'Established Solo Producer', 'Growing Real Estate Team'],
-    oneLinePitch: 'The undisputed real estate industry gold standard for high-performance lead conversion, instant SMS follow-up, and native portal sync.',
+    oneLinePitch: 'A real-estate-specific lead-conversion CRM with Action Plans and portal integrations — calling on Grow is a paid add-on, so budget the real total.',
     bestFor: 'Active lead conversion & high-volume lead follow-up',
     affiliateLink: 'https://www.followupboss.com/partner',
-    lastUpdated: 'August 2026',
+    lastUpdated: 'December 2026',
     ratingBreakdown: {
       easeOfUse: 9.2,
-      valueForMoney: 8.9,
+      valueForMoney: 8.1,
       realEstateFeatures: 9.8,
       mobileApp: 9.6
     },
@@ -249,32 +241,29 @@ For a single agent, Streak's **Free Tier** is incredibly generous, providing cor
         price: 69,
         period: 'month',
         features: [
-          'Unlimited leads & contacts with zero limitations',
-          'Two-way email sync & text messaging built-in',
-          'Native integrations with the major portals, & 200+ lead sources',
-          'Action Plans (automated drip email/text sequences)'
+          'Per user/month ($58 billed annually), 14-day trial, no contract',
+          'Lead routing, Smart Lists, Action Plans, 200+ lead-source integrations',
+          'FUB Calling is an add-on: +$39/user/month (+$33 annually) — real solo total $108 or $91'
         ]
       },
       {
         name: 'Pro',
-        price: 119,
+        price: 499,
         period: 'month',
         features: [
-          'Built-in dialer for calling leads directly from CRM',
-          'Call recording & automatic transcriptions',
-          'Shared team inboxes & round-robin routing',
-          'Advanced collaboration and reporting tools'
+          'Includes 10 users ($416/month billed annually); extra users $49 ($41 annually)',
+          'Unlimited calling and texting included for all users',
+          'Team routing, collaboration and reporting'
         ]
       },
       {
         name: 'Platform',
-        price: 229,
+        price: 1000,
         period: 'month',
         features: [
-          'Enterprise-grade reporting and API endpoints',
-          'Dedicated account manager and setup support',
-          'Priority 24/7 phone support',
-          'White-glove database migration'
+          'Includes 30 users ($833/month billed annually); extra users $20 ($17 annually)',
+          'Unlimited calling and texting included',
+          'Built for large teams and brokerages, not solo agents'
         ]
       }
     ],
@@ -289,34 +278,24 @@ For a single agent, Streak's **Free Tier** is incredibly generous, providing cor
       'Pricing can escalate quickly if you add assistants or want the built-in dialer plan.',
       'Does not have a strict, visual stage-change checklist enforcement tool like Pipedrive\'s deal-stage locks.'
     ],
-    verdict: 'If you have a marketing budget, are actively buying leads, and want a CRM built purely for real estate without general SaaS compromises, Follow Up Boss is the absolute best CRM you can buy.',
+    verdict: 'If you actively buy or generate online leads and need real-estate-specific follow-up automation, Follow Up Boss is the strongest fit we cover — provided you budget $91–$108/month solo with calling, not the $69 headline.',
     detailedReview: `
-### Is Follow Up Boss the Best Real Estate CRM?
+### What Follow Up Boss is for
 
-For active real estate agents who prioritize speed-to-lead and automated follow-ups above all else, **Follow Up Boss** is the industry standard. Unlike general CRM platforms that try to serve dentists, software developers, and agents alike, Follow Up Boss is built **solely for residential real estate**.
+Follow Up Boss is built only for residential real estate: lead routing from portals and websites, Smart Lists, and Action Plans that fire texts, emails and tasks the moment a lead arrives. That specificity is the product. A general CRM can be configured to imitate it, but the configuration is your evenings; here the lead sources, stages and follow-up logic arrive pre-built. It suits agents with a real lead flow — bought portal leads, a generating website, a team inbox — far more than agents whose business is sphere and referrals, where a simpler pipeline tool does the job for a fifth of the price.
 
-At **$69/month**, it is a premium investment compared to Pipedrive or Streak. However, the software pays for itself by ensuring not a single paid lead ever slips through the cracks.
+### The real solo price (December 2026)
 
----
+Grow is **$69 per user/month, or $58 billed annually**, with a 14-day trial and no contract. The catch older reviews understate: outbound calling, your own number, call recording and several AI summaries need **FUB Calling at +$39/user/month (+$33 annually)**. A solo agent who wants the dialer pays **$108/month, or $91 billed annually**. Pro ($499/month including 10 users) and Platform ($1,000 including 30) include unlimited calling but are team products; a solo agent should not buy them. Confirm current pricing on the vendor page before committing, and decide during the trial whether you will actually call from the CRM — if you live on your personal mobile, Grow without calling may be enough.
 
-### Action Plans: The Ultimate Lead Nurture Engine
+### Action Plans and Smart Lists
 
-The crown jewel of Follow Up Boss is its **Action Plans**. When a lead is captured from a major portal, or your own IDX website, Follow Up Boss immediately executes a pre-written, highly optimized text and email sequence:
-*   **Minute 1:** Instant customized text reply introducing yourself and offering property specs.
-*   **Day 1:** Automatic email with high-value local neighborhood market updates.
-*   **Day 3:** Task reminder for the agent to make a direct personal call.
+The value is disciplined follow-up: instant first response, scheduled nurture, and Smart Lists that surface who needs contact today. Used well, no paid lead waits overnight. Used lazily, automated texts to stale leads burn your number's reputation and annoy people; the plans need your voice, your market content and regular pruning. Speed helps, but published response-time research is often quoted with inflated multipliers — treat fast follow-up as good practice, not a guaranteed conversion multiple.
 
-These Action Plans run seamlessly in the background, allowing you to cultivate relationships even when you are actively presenting at listing consultations or showing homes.
+### Limits
 
----
-
-### Built-In Dialer and Mobile Dominance
-
-Agents live on their phones. Follow Up Boss's mobile app is considered by many top producers to be the best on the market.
-*   **Direct Dialing:** The built-in dialer lets you make calls from your business line inside the app, which automatically records the call and creates a text transcript.
-*   **Instant Notifications:** Receive push alerts the second a hot prospect visits your website or opens an email.
-*   **Listing-data integrations:** Review local listing data and property photos directly within client transaction screens.
-    `
+No built-in IDX website or lead generation: you bring the leads. No free tier. Per-seat pricing makes assistants expensive on Grow. And like every CRM, it reflects the discipline put into it — unworked Smart Lists are just a more expensive guilt pile. Buy it when lead volume, not hope, justifies $91+ a month.
+`
   },
   {
     id: 'wiseagent',
@@ -1069,7 +1048,7 @@ export const initialComparisons: CRMComparison[] = [
     title: 'Pipedrive vs Streak CRM: Visual Pipelines vs Gmail Inbox (2026)',
     "metaTitle": 'Pipedrive vs Streak CRM (2026)',
     "metaDescription": 'Pipedrive vs Streak CRM for solo agents: visual pipelines vs a Gmail inbox tracker, compared on 2026 pricing, mobile experience, and automation.',
-    verdictSummary: 'For solo agents focused strictly on moving deals through a visual pipeline with minimal overhead, Pipedrive is the clear winner. However, if you are a newly licensed agent on a tight budget who wants to live entirely within their Gmail inbox, Streak\'s Free/Solo tiers are an unbeatable, low-overhead starting point.',
+    verdictSummary: 'For solo agents focused strictly on moving deals through a visual pipeline with minimal overhead, Pipedrive is the clear winner. However, if you are a newly licensed agent on a tight budget who wants to live entirely within their Gmail inbox, Streak\'s Gmail-native workflow is a low-friction starting point — at $49/user/month for pipelines, not free.',
     overallWinnerId: 'pipedrive',
     categoryWinners: {
       'Ease of Use': {
@@ -1080,9 +1059,9 @@ export const initialComparisons: CRMComparison[] = [
         winnerId: 'streak',
         reason: 'Streak lives directly inside Gmail as a native extension. It automatically links active emails to customer pipelines without CCing, forwarding, or leaving your inbox.'
       },
-      'Free & Budget Options': {
+      'Budget Options': {
         winnerId: 'streak',
-        reason: 'Streak includes a permanent, highly functional Free tier with email tracking. Pipedrive offers a 14-day trial but no permanent free option.'
+        reason: 'Streak\'s free plan is email tools only (no pipelines); pipelines start at $49/user/month billed annually. Pipedrive starts far cheaper with a 14-day trial.'
       },
       'Customizability for Real Estate': {
         winnerId: 'pipedrive',
@@ -1127,12 +1106,12 @@ export const initialComparisons: CRMComparison[] = [
     title: 'Streak CRM vs Follow Up Boss: Gmail Native vs Dedicated Real Estate Platform',
     "metaTitle": 'Streak CRM vs Follow Up Boss (2026)',
     "metaDescription": 'Streak CRM vs Follow Up Boss for solo agents: Gmail-native tracking vs a dedicated lead conversion platform, on 2026 pricing, features, and a verdict.',
-    verdictSummary: 'For new or solo agents who run their entire business via email and want a low-cost, zero-friction inbox tracker, Streak CRM is a perfect starting point. If you have an active lead generation budget and require specialized property integrations, Action Plans, and built-in text dialing, Follow Up Boss is the premier choice.',
+    verdictSummary: 'For solo agents who run their entire business via email and want a zero-friction inbox tracker, Streak CRM fits — at $49/user/month for pipelines, so it is not the budget option. If you have an active lead generation budget and require specialized property integrations, Action Plans, and built-in text dialing, Follow Up Boss is the premier choice.',
     overallWinnerId: 'followupboss',
     categoryWinners: {
-      'Zero-Cost Start': {
+      'Entry Cost': {
         winnerId: 'streak',
-        reason: 'Streak\'s Free tier is highly robust, including basic email tracking. Follow Up Boss has no permanent free tier, offering only a 14-day trial.'
+        reason: 'Streak pipelines start at $49/user/month billed annually (free plan is email tools only). Follow Up Boss Grow is $69 ($58 annually) plus calling; neither has a free CRM tier.'
       },
       'Lead Nurture Value': {
         winnerId: 'followupboss',
@@ -1214,7 +1193,7 @@ export const initialComparisons: CRMComparison[] = [
     title: 'Wise Agent vs LionDesk: Transaction System vs Video Marketing',
     "metaTitle": 'Wise Agent vs LionDesk (2026)',
     "metaDescription": 'Wise Agent vs LionDesk: a transaction and commission system vs video-centric marketing, compared on 2026 pricing, features, and agent fit.',
-    verdictSummary: 'Wise Agent is the superior all-around transaction management and marketing CRM for $49/mo flat. LionDesk is ideal for agents whose primary outreach strategy is personalized video emails and video texting.',
+    verdictSummary: 'Wise Agent is the safer all-around transaction and marketing CRM at $49/mo flat. LionDesk availability is in question amid reported wind-down — get written confirmation of availability, term and data exit before considering it.',
     overallWinnerId: 'wiseagent',
     categoryWinners: {
       'Transaction Management': {
@@ -1233,6 +1212,40 @@ export const initialComparisons: CRMComparison[] = [
         winnerId: 'wiseagent',
         reason: 'Wise Agent includes native property flyer builders and lead capture landing pages at no additional cost.'
       }
+    }
+  },
+  {
+    id: 'hubspot-vs-pipedrive',
+    slug: 'hubspot-vs-pipedrive',
+    crmAId: 'hubspot',
+    crmBId: 'pipedrive',
+    title: 'HubSpot vs Pipedrive for Solo Real Estate Agents (2026)',
+    metaTitle: 'HubSpot vs Pipedrive (2026)',
+    metaDescription: 'HubSpot vs Pipedrive for solo agents: free CRM with contact caps vs a paid visual pipeline, compared on 2026 pricing, automation and fit.',
+    verdictSummary: 'Start on HubSpot free if budget is zero and your contact list is small; choose Pipedrive when visual pipeline discipline and real-estate custom fields matter more than a free tier. HubSpot costs climb quickly once marketing automation enters the picture.',
+    overallWinnerId: 'pipedrive',
+    categoryWinners: {
+      'Free Start': { winnerId: 'hubspot', reason: 'HubSpot free CRM covers up to 2 users and 1,000 contacts (December 2026); Pipedrive has a trial, not a free tier.' },
+      'Pipeline Usability': { winnerId: 'pipedrive', reason: 'Pipedrive drag-and-drop stages and activity view are built around daily deal progression for a solo agent.' },
+      'Automation Cost': { winnerId: 'pipedrive', reason: 'HubSpot automation depth sits in higher tiers with onboarding costs; Pipedrive sequences arrive at a solo-friendly tier.' },
+      'Real Estate Fit': { winnerId: 'pipedrive', reason: 'Custom deal fields for listing, condition and closing dates are simpler to run daily in Pipedrive.' }
+    }
+  },
+  {
+    id: 'engagebay-vs-hubspot',
+    slug: 'engagebay-vs-hubspot',
+    crmAId: 'engagebay',
+    crmBId: 'hubspot',
+    title: 'EngageBay vs HubSpot for Solo Real Estate Agents (2026)',
+    metaTitle: 'EngageBay vs HubSpot (2026)',
+    metaDescription: 'EngageBay vs HubSpot for solo agents: low-cost all-in-one marketing and CRM vs a free CRM that gets expensive, on 2026 pricing and caps.',
+    verdictSummary: 'EngageBay suits a solo agent who wants CRM plus email marketing in one low-cost bill and can live with contact caps; HubSpot suits a zero-budget start inside a polished ecosystem, provided you accept the upgrade cliff.',
+    overallWinnerId: 'draw',
+    categoryWinners: {
+      'Free Start': { winnerId: 'hubspot', reason: 'HubSpot free CRM is the stronger zero-cost start, within its user and contact caps.' },
+      'Marketing Included': { winnerId: 'engagebay', reason: 'EngageBay bundles email marketing and automation at solo prices; HubSpot marketing depth is a paid step up.' },
+      'Ease of Daily Use': { winnerId: 'hubspot', reason: 'HubSpot interface polish and ecosystem integrations are ahead for most solo users.' },
+      'Cost at Growth': { winnerId: 'engagebay', reason: 'EngageBay Growth pricing stays solo-scale; HubSpot Professional tiers and onboarding are team-scale money.' }
     }
   }
 ];

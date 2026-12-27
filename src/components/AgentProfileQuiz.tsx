@@ -135,7 +135,7 @@ export default function AgentProfileQuiz({ reviews, onNavigate, className = '' }
       streakScore += 5;
       pipedriveScore += 4;
       followupbossScore += 1;
-      reasons.streak.push('Lowest cost barrier with a permanent free plan directly inside Chrome');
+      reasons.streak.push('Lives inside Gmail/Chrome — pipelines from $49/user/month, free plan is email tools only');
       reasons.pipedrive.push('Low starting tier ($14/mo) with zero bloated feature clutter');
     }
 

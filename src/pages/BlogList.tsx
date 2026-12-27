@@ -7,6 +7,7 @@ import NewsletterSignup from '../components/NewsletterSignup';
 import { useSEO } from '../lib/seo';
 import SponsorBanner from '../components/SponsorBanner';
 import PinterestKitSection from '../components/PinterestKitSection';
+import { readTimeFor } from '../lib/readTime';
 
 interface BlogListProps {
   blogSlug: string | null;
@@ -154,9 +155,9 @@ export default function BlogList({ blogSlug, blogs, onNavigate }: BlogListProps)
                     {blog.category}
                   </span>
                   <div className="flex items-center gap-3 text-gray-400 font-medium">
-                    {blog.readTime && (
+                    {blog.content && (
                       <span className="flex items-center gap-1 font-mono">
-                        <Clock className="w-3 h-3" /> {blog.readTime}
+                        <Clock className="w-3 h-3" /> {readTimeFor(blog.content)}
                       </span>
                     )}
                     <span className="flex items-center gap-1 font-mono">
@@ -242,9 +243,9 @@ export default function BlogList({ blogSlug, blogs, onNavigate }: BlogListProps)
           <span className="text-xs bg-primary/5 text-primary font-bold px-3 py-1 rounded-full uppercase tracking-wider">
             {currentPost.category}
           </span>
-          {currentPost.readTime && (
+          {currentPost.content && (
             <span className="text-xs text-gray-500 font-mono flex items-center gap-1">
-              <Clock className="w-3.5 h-3.5" /> {currentPost.readTime}
+              <Clock className="w-3.5 h-3.5" /> {readTimeFor(currentPost.content)}
             </span>
           )}
         </div>

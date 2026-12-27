@@ -1,4 +1,5 @@
 import NavLink from '../components/NavLink';
+import { readTimeFor } from '../lib/readTime';
 import { useState, useEffect } from 'react';
 import { CRMGuide } from '../types';
 import Markdown from '../components/Markdown';
@@ -135,7 +136,7 @@ export default function GuideDetail({ guideSlug, guides, onNavigate }: GuideDeta
                     {guide.category}
                   </span>
                   <span className="text-gray-400 font-medium">
-                    {guide.readTime}
+                    {readTimeFor(guide.content)}
                   </span>
                 </div>
                 <h2 className="text-xl font-bold text-primary font-display leading-snug">
@@ -257,7 +258,7 @@ export default function GuideDetail({ guideSlug, guides, onNavigate }: GuideDeta
             {currentGuide.category}
           </span>
           <span className="text-xs text-gray-400 font-medium font-mono">
-            {currentGuide.readTime}
+            {readTimeFor(currentGuide.content)}
           </span>
         </div>
 

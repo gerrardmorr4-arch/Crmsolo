@@ -1,4 +1,5 @@
 import NavLink from '../components/NavLink';
+import { readTimeFor } from '../lib/readTime';
 import React, { useState } from 'react';
 import { CRMGuide } from '../types';
 import { 
@@ -157,7 +158,7 @@ export const BuyerGuide: React.FC<BuyerGuidePageProps> = ({
                   </span>
                   <span className="text-xs text-slate-400 flex items-center gap-1">
                     <Clock className="w-3 h-3" />
-                    <span>{guide.readTime}</span>
+                    <span>{readTimeFor(guide.content)}</span>
                   </span>
                 </div>
 

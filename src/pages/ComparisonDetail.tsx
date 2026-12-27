@@ -38,11 +38,11 @@ export default function ComparisonDetail({ comparisonSlug, comparisons, reviews,
   const comparisonFaqs = isPillarPage ? [
     {
       question: "Which CRM is best overall for a solo real estate agent?",
-      answer: "Pipedrive is our top overall pick (9.2/10) for solo agents due to its intuitive visual pipeline and affordable starting cost ($14/mo). For Gmail-native power users, Streak is the best free option ($0/mo), while Follow Up Boss ($69/mo) leads for high-volume lead converting."
+      answer: "Pipedrive is our top overall pick (9.2/10) for solo agents due to its intuitive visual pipeline and affordable starting cost ($14/mo). For Gmail-native power users, Streak keeps pipelines in the inbox from $49/user/month billed annually (free plan is email tools only), while Follow Up Boss ($69/mo plus $39 calling on Grow) leads for high-volume lead converting."
     },
     {
       question: "What is the most affordable real estate CRM?",
-      answer: "Streak CRM offers a generous free tier directly inside Gmail. Pipedrive is the most cost-effective standalone CRM starting at $14/month."
+      answer: "HubSpot offers a free CRM within caps (2 users, 1,000 contacts, December 2026). Streak free is email tools only, no pipelines. Pipedrive is the most cost-effective standalone pipeline starting at $14/month."
     },
     {
       question: "Do solo agents need a complex CRM system?",
@@ -74,7 +74,7 @@ export default function ComparisonDetail({ comparisonSlug, comparisons, reviews,
     {
       category: 'Overall Score',
       pipedrive: '★ 9.2/10',
-      streak: '★ 9.0/10',
+      streak: '★ 8.4/10',
       followupboss: '★ 8.8/10',
       winner: 'Pipedrive',
       badge: 'Editor\'s Choice'
@@ -82,10 +82,10 @@ export default function ComparisonDetail({ comparisonSlug, comparisons, reviews,
     {
       category: 'Starting Price',
       pipedrive: '$14/mo',
-      streak: '$0/mo (Free)',
+      streak: '$49/mo (annual)',
       followupboss: '$69/mo',
-      winner: 'Streak',
-      badge: 'Unbeatable Entry'
+      winner: 'Pipedrive',
+      badge: 'Lowest Pipeline Cost'
     },
     {
       category: 'Setup Difficulty',
@@ -98,7 +98,7 @@ export default function ComparisonDetail({ comparisonSlug, comparisons, reviews,
     {
       category: 'Email Logging Sync',
       pipedrive: 'Advanced tier ($29)',
-      streak: 'Included on Free tier',
+      streak: 'Native in Gmail (Pro)',
       followupboss: 'Standard on all plans',
       winner: 'Streak',
       badge: 'Ultimate Tracking'
@@ -261,6 +261,18 @@ export default function ComparisonDetail({ comparisonSlug, comparisons, reviews,
               </div>
             ))}
           </div>
+        </div>
+
+
+        {/* Visible FAQ — same questions as FAQ schema */}
+        <div className="space-y-4">
+          <h2 className="text-xl font-bold text-primary font-display">Frequently Asked Questions</h2>
+          {comparisonFaqs.map(faq => (
+            <div key={faq.question} className="bg-white p-5 rounded-2xl border border-gray-100 shadow-xs space-y-2">
+              <h3 className="font-bold text-primary font-display text-sm">{faq.question}</h3>
+              <p className="text-xs text-gray-500 leading-relaxed">{faq.answer}</p>
+            </div>
+          ))}
         </div>
 
         {/* Dynamic In-Content Sponsor Slot */}
@@ -455,6 +467,18 @@ export default function ComparisonDetail({ comparisonSlug, comparisons, reviews,
             </button>
           </div>
         </div>
+      </div>
+
+
+      {/* Visible FAQ — same questions as FAQ schema */}
+      <div className="space-y-4">
+        <h2 className="text-xl font-bold text-primary font-display">Frequently Asked Questions</h2>
+        {comparisonFaqs.map(faq => (
+          <div key={faq.question} className="bg-white p-5 rounded-2xl border border-gray-100 shadow-xs space-y-2">
+            <h3 className="font-bold text-primary font-display text-sm">{faq.question}</h3>
+            <p className="text-xs text-gray-500 leading-relaxed">{faq.answer}</p>
+          </div>
+        ))}
       </div>
 
       {/* Newsletter Signup in Article Footer */}

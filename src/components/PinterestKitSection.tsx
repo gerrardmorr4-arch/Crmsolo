@@ -51,7 +51,7 @@ export default function PinterestKitSection() {
       title: 'Run Your Entire Real Estate Business Inside Gmail (Streak CRM Setup)',
       subtitle: 'Manage buyers, listing pipelines, and closing dates right inside your inbox.',
       destinationUrl: `${targetSite}/reviews/streak-for-real-estate-agents`,
-      description: 'How to manage real estate buyers, listing pipelines, and closing dates directly inside your Gmail inbox for $0/mo. Step-by-step Streak CRM guide for solo real estate agents. #StreakCRM #GmailForAgents #FreeAgentCRM #RealEstateProductivity',
+      description: 'How to manage real estate buyers, listing pipelines, and closing dates directly inside your Gmail inbox. Step-by-step Streak CRM guide for solo real estate agents. #StreakCRM #GmailForAgents #FreeAgentCRM #RealEstateProductivity',
       tags: ['#StreakCRM', '#GmailForAgents', '#FreeAgentCRM', '#RealEstateProductivity']
     }
   ];
