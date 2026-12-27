@@ -9,7 +9,6 @@ import { useSEO } from '../lib/seo';
 import SponsorBanner from '../components/SponsorBanner';
 import { useCRMFilterPreferences } from '../lib/useCRMFilterPreferences';
 import TableOfContents, { TocItem } from '../components/TableOfContents';
-import { generateGuidePDF } from '../lib/pdfGenerator';
 
 interface GuideDetailProps {
   guideSlug: string | null;
@@ -217,9 +216,11 @@ export default function GuideDetail({ guideSlug, guides, onNavigate }: GuideDeta
 
   const [pdfGenerating, setPdfGenerating] = useState(false);
 
-  const handleDownloadPDF = () => {
+  const handleDownloadPDF = async () => {
     setPdfGenerating(true);
     try {
+      // jsPDF (~390 KB) loads on click only, not with the page (Phase 9).
+      const { generateGuidePDF } = await import('../lib/pdfGenerator');
       const doc = generateGuidePDF(currentGuide);
       doc.save(`${currentGuide.slug}-playbook-worksheet.pdf`);
     } catch (err) {

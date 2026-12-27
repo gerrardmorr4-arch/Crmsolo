@@ -15,14 +15,13 @@ export default defineConfig(() => {
       },
     },
     build: {
-      chunkSizeWarningLimit: 2500,
+      chunkSizeWarningLimit: 600,
       rollupOptions: {
         output: {
           manualChunks: {
             'react-vendor': ['react', 'react-dom'],
             'lucide-icons': ['lucide-react'],
             'motion-vendor': ['motion'],
-            'jspdf-vendor': ['jspdf'],
           },
         },
       },

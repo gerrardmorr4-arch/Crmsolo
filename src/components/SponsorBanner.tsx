@@ -114,6 +114,8 @@ export default function SponsorBanner({ slot, className = '' }: SponsorBannerPro
             className="group block w-full relative overflow-hidden rounded-xs border border-accent/20 bg-primary shadow-xs transition hover:border-accent hover:shadow-md cursor-pointer"
           >
             <img
+              loading="lazy"
+              decoding="async"
               src={slotSettings.fallbackImage}
               alt="Sponsor Advertisement"
               className="w-full h-full object-cover transition duration-300 group-hover:scale-102 max-h-[160px] md:max-h-[200px]"

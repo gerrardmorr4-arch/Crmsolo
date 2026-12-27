@@ -3,7 +3,6 @@ import { CRMReview } from '../types';
 import Markdown from './Markdown';
 import { X, Printer, Shield, Star, Award, Check, Calendar, Globe, Sparkles, Download, FileText } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
-import { generateReviewPDF } from '../lib/pdfGenerator';
 
 interface ReviewPrintPreviewModalProps {
   isOpen: boolean;
@@ -45,9 +44,11 @@ export default function ReviewPrintPreviewModal({
     window.print();
   };
 
-  const handleDownloadPDF = () => {
+  const handleDownloadPDF = async () => {
     setDownloading(true);
     try {
+      // jsPDF (~390 KB) loads on click only, not with the page (Phase 9).
+      const { generateReviewPDF } = await import('../lib/pdfGenerator');
       const doc = generateReviewPDF(crm);
       doc.save(`${crm.slug}-crmsolo-review-evaluation.pdf`);
     } catch (err) {

@@ -1,19 +1,23 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, lazy, Suspense } from 'react';
 import Layout from './components/Layout';
-import Home from './pages/Home';
-import ReviewDetail from './pages/ReviewDetail';
-import ComparisonDetail from './pages/ComparisonDetail';
-import GuideDetail from './pages/GuideDetail';
-import BlogList from './pages/BlogList';
-import StaticPages from './pages/StaticPages';
-import ROICalculator from './components/ROICalculator';
-import FeatureChecklist from './components/FeatureChecklist';
-import { Directory } from './pages/Directory';
-import { BuyerGuide } from './pages/BuyerGuide';
-import BlueprintsPage from './pages/BlueprintsPage';
-import { PlanningToolsHub } from './pages/PlanningToolsHub';
-import { PlanningCategoryDetail } from './pages/PlanningCategoryDetail';
-import { PLANNING_CATEGORIES, getPlanningCategoryBySlug } from './data/planningToolsData';
+// Route-level code splitting (Phase 9): every page is its own chunk, loaded
+// only when its route renders, instead of one 1.2 MB bundle on every page.
+// The prerenderer renders the same App through tsx + act(), which flushes
+// these dynamic imports before serializing (verified by the SEO gates and
+// prerendered word counts).
+const Home = lazy(() => import('./pages/Home'));
+const ReviewDetail = lazy(() => import('./pages/ReviewDetail'));
+const ComparisonDetail = lazy(() => import('./pages/ComparisonDetail'));
+const GuideDetail = lazy(() => import('./pages/GuideDetail'));
+const BlogList = lazy(() => import('./pages/BlogList'));
+const StaticPages = lazy(() => import('./pages/StaticPages'));
+const ROICalculator = lazy(() => import('./components/ROICalculator'));
+const FeatureChecklist = lazy(() => import('./components/FeatureChecklist'));
+const Directory = lazy(() => import('./pages/Directory').then(m => ({ default: m.Directory })));
+const BuyerGuide = lazy(() => import('./pages/BuyerGuide').then(m => ({ default: m.BuyerGuide })));
+const BlueprintsPage = lazy(() => import('./pages/BlueprintsPage'));
+const PlanningToolsHub = lazy(() => import('./pages/PlanningToolsHub').then(m => ({ default: m.PlanningToolsHub })));
+const PlanningCategoryDetail = lazy(() => import('./pages/PlanningCategoryDetail').then(m => ({ default: m.PlanningCategoryDetail })));
 import ErrorBoundary from './components/ErrorBoundary';
 import { useSEO, resetSeoTitlePriority } from './lib/seo';
 import { getReviews, getComparisons, getGuides, getBlogPosts } from './lib/storage';
@@ -294,17 +298,15 @@ export default function App() {
     }
 
     if (currentPath.startsWith('/planning-tools/')) {
+      // Slug resolution lives in the lazy page so the planning dataset stays
+      // out of the initial bundle; unknown slugs render its Not Found state.
       const slug = currentPath.replace('/planning-tools/', '');
-      const category = getPlanningCategoryBySlug(slug);
-      if (category) {
-        return (
-          <PlanningCategoryDetail 
-            category={category} 
-            allCategories={PLANNING_CATEGORIES} 
-            onNavigate={handleNavigate} 
-          />
-        );
-      }
+      return (
+        <PlanningCategoryDetail
+          categorySlug={slug}
+          onNavigate={handleNavigate}
+        />
+      );
     }
 
     // 3. Reviews list & details
@@ -412,7 +414,9 @@ export default function App() {
       stickyCta={getStickyCta()}
     >
       <ErrorBoundary key={currentPath} onReset={reloadCmsData} onNavigateHome={() => handleNavigate('/')}>
-        {renderContent()}
+        <Suspense fallback={<div className="max-w-7xl mx-auto px-4 py-20 text-center text-sm text-gray-400">Loading…</div>}>
+          {renderContent()}
+        </Suspense>
       </ErrorBoundary>
     </Layout>
   );

@@ -3,7 +3,7 @@ import { PlanningCategory, PlanningToolItem } from '../types';
 import { useSEO } from '../lib/seo';
 import { getToolsByCategorySlug } from '../data/indexedToolsDirectory';
 import { CATEGORY_GUIDES } from '../data/categoryGuides';
-import { generatePlanningCategoryPDF } from '../lib/pdfGenerator';
+import { PLANNING_CATEGORIES, getPlanningCategoryBySlug } from '../data/planningToolsData';
 import { 
   ArrowLeft, 
   ExternalLink, 
@@ -87,7 +87,7 @@ interface PlanningCategoryDetailProps {
   onNavigate: (path: string) => void;
 }
 
-export const PlanningCategoryDetail: React.FC<PlanningCategoryDetailProps> = ({
+const PlanningCategoryDetailInner: React.FC<PlanningCategoryDetailProps> = ({
   category,
   allCategories,
   onNavigate
@@ -158,9 +158,11 @@ export const PlanningCategoryDetail: React.FC<PlanningCategoryDetailProps> = ({
 
   const [pdfGenerating, setPdfGenerating] = useState(false);
 
-  const handleDownloadPDF = () => {
+  const handleDownloadPDF = async () => {
     setPdfGenerating(true);
     try {
+      // jsPDF (~390 KB) loads on click only, not with the page (Phase 9).
+      const { generatePlanningCategoryPDF } = await import('../lib/pdfGenerator');
       const doc = generatePlanningCategoryPDF(category);
       doc.save(`${category.slug}-software-review-report.pdf`);
     } catch (err) {
@@ -721,5 +723,39 @@ export const PlanningCategoryDetail: React.FC<PlanningCategoryDetailProps> = ({
 
       </div>
     </div>
+  );
+};
+
+/**
+ * Route entry: resolves the slug here so App.tsx never imports the planning
+ * dataset into the initial bundle (Phase 9 code splitting). Unknown slugs
+ * get the same Not Found treatment as any other unmatched route.
+ */
+export const PlanningCategoryDetail: React.FC<{
+  categorySlug: string;
+  onNavigate: (path: string) => void;
+}> = ({ categorySlug, onNavigate }) => {
+  const category = getPlanningCategoryBySlug(categorySlug);
+  if (!category) {
+    return (
+      <div className="max-w-md mx-auto text-center py-20 space-y-4">
+        <span className="text-5xl">🧭</span>
+        <h1 className="text-2xl font-bold text-primary font-display">Page Not Found</h1>
+        <p className="text-gray-500 text-sm">We couldn't locate the directory or file slug you requested. Let's return to safety.</p>
+        <button
+          onClick={() => onNavigate('/')}
+          className="px-5 py-2.5 bg-primary hover:bg-primary/95 text-white font-bold text-xs rounded-xl"
+        >
+          Return to home page
+        </button>
+      </div>
+    );
+  }
+  return (
+    <PlanningCategoryDetailInner
+      category={category}
+      allCategories={PLANNING_CATEGORIES}
+      onNavigate={onNavigate}
+    />
   );
 };

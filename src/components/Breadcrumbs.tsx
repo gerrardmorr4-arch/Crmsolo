@@ -1,8 +1,7 @@
 import React, { useMemo } from 'react';
 import { Home, ChevronRight } from 'lucide-react';
 import { getReviews, getComparisons, getGuides, getBlogPosts } from '../lib/storage';
-import { getPlanningCategoryBySlug } from '../data/planningToolsData';
-import { automationBlueprints } from '../data/blueprintsData';
+import { PLANNING_CATEGORY_CRUMB_LABELS, BLUEPRINT_CRUMB_LABELS } from '../data/breadcrumbLabels';
 
 export interface BreadcrumbItem {
   label: string;
@@ -115,9 +114,8 @@ export function resolveBreadcrumbs(currentPath: string, customCrumbs?: Breadcrum
     case 'blueprints':
       crumbs.push({ label: 'Automation Blueprints', path: '/blueprints' });
       if (secondSeg) {
-        const blueprint = automationBlueprints.find(b => b.slug === secondSeg || b.id === secondSeg);
         crumbs.push({
-          label: blueprint ? blueprint.title : secondSeg.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()),
+          label: BLUEPRINT_CRUMB_LABELS[secondSeg] ?? secondSeg.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()),
           path: `/blueprints/${secondSeg}`
         });
       }
@@ -126,9 +124,8 @@ export function resolveBreadcrumbs(currentPath: string, customCrumbs?: Breadcrum
     case 'planning-tools':
       crumbs.push({ label: 'Planning Tools Directory', path: '/planning-tools' });
       if (secondSeg) {
-        const cat = getPlanningCategoryBySlug(secondSeg);
         crumbs.push({
-          label: cat ? `${cat.name} (${cat.toolCount})` : secondSeg.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()),
+          label: PLANNING_CATEGORY_CRUMB_LABELS[secondSeg] ?? secondSeg.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()),
           path: `/planning-tools/${secondSeg}`
         });
       }

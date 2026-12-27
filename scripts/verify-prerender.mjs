@@ -138,6 +138,20 @@ for (const url of urls) {
   const html = fs.readFileSync(fileFor(url), 'utf8');
   if (html.includes('og:type" content="website"') && /article:(published_time|section|tag)/.test(html)) fail(`${url} article meta leaked onto website page`);
 }
+
+// Phase 9 performance gates: the PDF generator (jsPDF, ~400 KB) must stay
+// click-loaded, never preloaded with the shell, and no prerendered page may
+// ship the Suspense fallback instead of its content (route code splitting
+// must still flush during prerender).
+{
+  const shell = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
+  if (/modulepreload[^>]+(pdfGenerator|jspdf)/.test(shell)) fail('PDF chunk is modulepreloaded in the shell');
+  for (const url of urls) {
+    const html = fs.readFileSync(fileFor(url), 'utf8');
+    if (html.includes('>Loading…</div>')) fail(`${url} prerendered the Suspense fallback, not its content`);
+  }
+}
+
 console.log(`smallest sitemap body: ${minBody} bytes (${minPath})`);
 const htmlCount = fs.readdirSync(DIST, { recursive: true }).filter(f => String(f).endsWith('.html')).length;
 console.log(`total html files: ${htmlCount}`);
