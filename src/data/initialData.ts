@@ -20,7 +20,7 @@ export const initialReviews: CRMReview[] = [
     oneLinePitch: 'The most intuitive drag-and-drop visual pipeline CRM, built for solo agents who want fast deal tracking without data entry bloat.',
     bestFor: 'Visual pipelines & habit-forming deal management',
     affiliateLink: 'https://www.pipedrive.com/taf/WHY0MH',
-    lastUpdated: 'August 2026',
+    lastUpdated: 'December 2026',
     ratingBreakdown: {
       easeOfUse: 9.6,
       valueForMoney: 8.8,
@@ -65,7 +65,7 @@ export const initialReviews: CRMReview[] = [
     pros: [
       'The clean, visual layout maps perfectly to real estate pipeline stages (e.g. Active Listing, Under Contract, Closing).',
       'The mobile app is blazing fast — upload photo showing notes or schedule next check-in while sitting in your car.',
-      'Extremely custom-field-friendly: we added fields for listing date, contract expiration, and loan condition deadlines in under 2 minutes.',
+      'Custom fields are straightforward to add, so listing date, contract expiration and loan condition deadlines can be tracked on the deal itself.',
       'No clunky legacy enterprise bloat. It gets out of your way.'
     ],
     cons: [
@@ -113,6 +113,18 @@ As a solo agent, you are constantly on your phone between showings. Pipedrive's 
 ### The Pricing Verdict: Is It Worth It?
 
 For a single agent, the **Advanced plan ($29/mo)** represents the best sweet spot. At under $1/day, the ability to fully sync your email (Gmail/Outlook) so that every exchange with a client is automatically filed on their timeline is a massive timesaver.
+
+### Setting up a pipeline that matches how deals really move
+
+The setup decision that matters is your stage list. Keep it short enough to see at a glance — new enquiry, qualified, viewing or valuation booked, offer or instruction, under contract, closing, completed is plenty for most solo agents — and make each stage mean something verifiable rather than a feeling. A deal should only move when an event happened: a viewing took place, an offer was made, contracts were exchanged. Add custom fields for the dates that create risk, such as listing expiry, finance condition deadlines and completion dates, and use activities so every open deal has a next action with a date. A pipeline where some deals have no next step is a list, not a system; the daily habit Pipedrive is built around is opening the activity view and working today's list.
+
+### Pricing: check the current plan names before you budget
+
+Pipedrive has renamed and repriced its plans in recent years, and older guides — including earlier versions of this page — describe tiers that may no longer be sold under those names. Treat any specific figure, ours included, as a starting point and confirm the current plan structure, per-seat price, billing period and add-ons on the vendor's pricing page before committing. The questions that decide the real cost are consistent whatever the names are: does the tier you are buying include two-way email sync and automations, or are those a step up? Are document signing, lead capture tools and campaigns included or paid add-ons? And what does the second seat cost when an assistant joins? For a solo agent the entry tier is often enough to build the habit; the step up is justified when email follow-up and automation, rather than pipeline visibility, become the bottleneck.
+
+### Limits to plan around
+
+Pipedrive is a sales pipeline tool, not a marketing platform or a client portal. Long-term sphere nurture by email is possible with sequences, but it is not where the product is deepest, and many agents pair it with a dedicated email tool. There is no permanent free tier, so the trial period is when to test your real pipeline with real deals, not sample data. And like every CRM, it only reflects the discipline put into it: if deals are not moved and activities not logged, the clean visual board becomes a clean visual fiction. The agents who get value from it are the ones who spend a few minutes a day keeping it true.
     `
   },
   {
@@ -473,7 +485,7 @@ One of the biggest pain points for solo agents is logging new contacts. When a l
     oneLinePitch: 'The ultimate marketing automation engine for solo agents who want sophisticated email newsletters, behavioral lead scoring, and automated nurture sequences.',
     bestFor: 'Advanced email marketing, newsletters & sphere-of-influence nurture',
     affiliateLink: 'https://www.activecampaign.com',
-    lastUpdated: 'August 2026',
+    lastUpdated: 'December 2026',
     ratingBreakdown: {
       easeOfUse: 8.3,
       valueForMoney: 9.2,
@@ -488,7 +500,7 @@ One of the biggest pain points for solo agents is logging new contacts. When a l
         features: [
           'Email marketing & visual automation workflows',
           'Send newsletters to sphere of influence',
-          'Basic sales pipeline tracking',
+          'Email automations capped at 5 actions each on Starter',
           'Web site tracking code'
         ]
       },
@@ -498,7 +510,7 @@ One of the biggest pain points for solo agents is logging new contacts. When a l
         period: 'month',
         features: [
           'Full CRM sales pipeline with deal scoring',
-          'SMS marketing & automated text sequences',
+          'SMS available as a paid add-on (not included in the plan price)',
           'Landing page builder',
           'Conditional content blocks for property listings'
         ]
@@ -506,9 +518,9 @@ One of the biggest pain points for solo agents is logging new contacts. When a l
     ],
     pros: [
       'Unmatched marketing automation: trigger different emails based on whether a buyer clicked a link for a $500k condo vs a $1M single-family home.',
-      'Best-in-class email deliverability ensures your monthly real estate newsletter reaches the inbox, not the promo tab.',
+      'Email tools are the core product, not an add-on: campaigns, automations, forms and segmentation are built around sending.',
       'Behavioral lead scoring alerts you when a past client suddenly starts visiting your website or opening old property emails.',
-      'Affordable entry tier ($15/mo) makes it easy to build a professional newsletter audience.'
+      'Entry pricing is low for a small list (Starter from $15/month billed yearly at 1,000 contacts), so a solo agent can start before the list grows.'
     ],
     cons: [
       'Higher learning curve: the visual automation builder is powerful but requires an hour of tutorial watching to master.',
@@ -517,11 +529,25 @@ One of the biggest pain points for solo agents is logging new contacts. When a l
     ],
     verdict: 'If your primary business comes from long-term sphere-of-influence marketing, educational newsletters, and sophisticated drip campaigns, ActiveCampaign is in a class of its own.',
     detailedReview: `
-### Supercharging Sphere of Influence Marketing
+### What ActiveCampaign actually is
 
-The secret of top-producing solo agents isn't buying expensive portal leads; it's staying top-of-mind with their **Sphere of Influence (SOI)** and past clients so they receive repeat business and referrals.
+ActiveCampaign is a marketing automation platform first and a CRM second. That distinction decides whether it fits a solo agent. If your business runs on a sphere of influence — past clients, neighbours, people who met you once and might move in three years — then the valuable asset is a list you can email with relevance and timing, and automation is how one person maintains that contact without spending every evening writing follow-ups. If your business runs on today's pipeline — who to call, which deal is stuck, what closes this month — a pipeline-first CRM will serve you better, and ActiveCampaign's deal tracking will feel like the secondary tool it is.
 
-**ActiveCampaign** is the undisputed king of automated email marketing. It allows you to build sophisticated visual workflows that nurture prospective buyers and sellers over 12, 24, or 36 months on complete autopilot.
+### How the pricing really works
+
+Pricing is by contact count, not by seat, and there is no free plan; there is a 14-day trial. At 1,000 contacts, published yearly-billed prices start at $15/month for Starter, $49 for Plus, $79 for Pro and $145 for Enterprise, with monthly billing higher. The number that matters is not the entry price but the price at the list size you expect in two years: the same Starter plan is $79/month at 5,000 contacts and $149 at 10,000 on yearly billing. A sphere list grows precisely when the marketing works, so budget for the tier you are growing into, and prune dead contacts — accounts created recently count all contacts toward the limit, including unsubscribed and bounced addresses, so list hygiene is a cost decision as well as a deliverability one.
+
+Two Starter limits catch agents out. Automations on Starter are capped at five actions each, which a simple welcome sequence — tag, wait, email, wait, email — already reaches. And the sales CRM, SMS and WhatsApp are paid add-ons rather than included features, with SMS unavailable on Starter at all. None of that makes Starter a bad plan; it makes it a plan for sending campaigns and short sequences. If your plan depends on long branching nurture journeys or text follow-up, price Plus with the add-ons you need before comparing it with alternatives.
+
+### A sensible setup for a solo agent
+
+Start smaller than the tool allows. Import your sphere with tags for how you know each person — past client, past enquiry, neighbour, professional contact — because every useful automation later depends on that segmentation. Build three sequences before anything else: a welcome sequence for new enquiries that sets expectations and offers something useful about your area; a monthly newsletter rhythm you can sustain, since consistency beats sophistication; and a long-term nurture for people who are not moving yet, spaced widely enough to be welcome. Behavioural triggers — a past client suddenly opening several emails or visiting listing pages — are where ActiveCampaign earns its reputation, but they only help if someone acts on the signal, so route those alerts to a daily task list you actually check.
+
+Write the emails yourself, in your own voice, about your own streets. The platform supplies the machinery, templates and recipes; it does not supply local knowledge, and generic drip content is exactly what recipients learn to ignore. Also plan the exit before you need it: check how contacts, tags and automation history export, because a list built over years is a business asset that should never be hostage to one vendor.
+
+### Who should skip it
+
+Skip ActiveCampaign if you mainly need deal tracking, if you will send one simple newsletter a month and nothing else, or if your list is large and low-value, where contact-based pricing punishes you for keeping it. In those cases a pipeline CRM with basic email, or a cheaper newsletter tool, will do the job with less learning curve. Choose it if email nurture is a genuine growth channel for your business and you will invest a few hours learning the automation builder — that investment is the price of admission, and it is why the same tool delights one agent and frustrates another.
     `
   },
   {

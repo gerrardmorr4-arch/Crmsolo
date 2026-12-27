@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { PlanningCategory, PlanningToolItem } from '../types';
 import { useSEO } from '../lib/seo';
 import { getToolsByCategorySlug } from '../data/indexedToolsDirectory';
+import { CATEGORY_GUIDES } from '../data/categoryGuides';
 import { generatePlanningCategoryPDF } from '../lib/pdfGenerator';
 import { 
   ArrowLeft, 
@@ -223,7 +224,7 @@ export const PlanningCategoryDetail: React.FC<PlanningCategoryDetailProps> = ({
             <div className="flex flex-wrap items-center gap-3 text-xs">
               <span className="inline-flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300">
                 <Globe2 className="w-4 h-4 text-emerald-400" />
-                GEO Regions: {category.geoFocus.regions.join(' • ')}
+                Regions listed: {category.geoFocus.regions.join(' • ')}
               </span>
               <span className="inline-flex items-center gap-1.5 bg-slate-800/80 px-3 py-1.5 rounded-lg border border-slate-700 text-slate-300">
                 <ShieldCheck className="w-4 h-4 text-emerald-400" />
@@ -366,7 +367,7 @@ export const PlanningCategoryDetail: React.FC<PlanningCategoryDetailProps> = ({
                   {/* GEO & Security Standards */}
                   {tool.geoCompliance && tool.geoCompliance.length > 0 && (
                     <div className="flex flex-wrap gap-1.5 items-center">
-                      <span className="text-[10px] text-slate-400 font-mono font-bold">GEO Standards:</span>
+                      <span className="text-[10px] text-slate-400 font-mono font-bold">Listed standards:</span>
                       {tool.geoCompliance.map((gc, gcIdx) => (
                         <span key={gcIdx} className="text-[10px] bg-slate-100 text-slate-700 font-mono px-2 py-0.5 rounded-md">
                           {gc}
@@ -534,6 +535,69 @@ export const PlanningCategoryDetail: React.FC<PlanningCategoryDetailProps> = ({
           )}
         </section>
 
+        {/* Original editorial deep-dive for high-impression categories */}
+        {CATEGORY_GUIDES[category.slug] && (
+          <section className="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 shadow-xs space-y-6">
+            <h2 className="text-2xl font-bold text-slate-900 font-display">{CATEGORY_GUIDES[category.slug].heading}</h2>
+            <p className="text-sm sm:text-base text-slate-700 leading-relaxed">{CATEGORY_GUIDES[category.slug].intro}</p>
+            {CATEGORY_GUIDES[category.slug].sections.map(sec => (
+              <div key={sec.heading} className="space-y-3">
+                <h3 className="text-lg font-bold text-slate-900 font-display">{sec.heading}</h3>
+                {sec.paragraphs.map((para, i) => (
+                  <p key={i} className="text-sm text-slate-700 leading-relaxed">{para}</p>
+                ))}
+              </div>
+            ))}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="bg-emerald-50/60 border border-emerald-100 rounded-xl p-5 space-y-2">
+                <h3 className="text-sm font-bold text-emerald-900 uppercase tracking-wide">Before you buy: checklist</h3>
+                <ul className="space-y-2 text-sm text-emerald-900">
+                  {CATEGORY_GUIDES[category.slug].checklist.map(item => (
+                    <li key={item} className="flex items-start gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" /><span>{item}</span></li>
+                  ))}
+                </ul>
+              </div>
+              <div className="bg-rose-50/60 border border-rose-100 rounded-xl p-5 space-y-2">
+                <h3 className="text-sm font-bold text-rose-900 uppercase tracking-wide">Common buying mistakes</h3>
+                <ul className="space-y-2 text-sm text-rose-900">
+                  {CATEGORY_GUIDES[category.slug].mistakes.map(item => (
+                    <li key={item} className="flex items-start gap-2"><span className="text-rose-500 font-bold">-</span><span>{item}</span></li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+            <p className="text-xs text-slate-500">Editorial guidance based on vendor documentation and published pricing. See our <a href="/methodology" className="font-semibold text-emerald-700 underline">methodology</a> for how assessments are made.</p>
+          </section>
+        )}
+
+        {/* Market overview, buyer takeaways and FAQs from category data */}
+        <section className="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 shadow-xs space-y-6">
+          <h2 className="text-xl font-bold text-slate-900 font-display">{category.name} market overview</h2>
+          <p className="text-sm text-slate-700 leading-relaxed">{category.marketOverview}</p>
+          <p className="text-sm text-slate-700 leading-relaxed">{category.geoFocus.regionalDeploymentNotes}</p>
+          {category.keyBuyerTakeaways.length > 0 && (
+            <div className="space-y-2">
+              <h3 className="text-base font-bold text-slate-900 font-display">Key buyer takeaways</h3>
+              <ul className="space-y-2 text-sm text-slate-700">
+                {category.keyBuyerTakeaways.map(item => (
+                  <li key={item} className="flex items-start gap-2"><Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" /><span>{item}</span></li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {category.faqs.length > 0 && (
+            <div className="space-y-4">
+              <h3 className="text-base font-bold text-slate-900 font-display">Frequently asked questions</h3>
+              {category.faqs.map(faq => (
+                <div key={faq.question} className="space-y-1">
+                  <h4 className="text-sm font-bold text-slate-900">{faq.question}</h4>
+                  <p className="text-sm text-slate-700 leading-relaxed">{faq.answer}</p>
+                </div>
+              ))}
+            </div>
+          )}
+        </section>
+
         {/* Evaluation Criteria Section */}
         <section className="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 shadow-xs space-y-6">
           <h2 className="text-xl font-bold text-slate-900 font-display">
@@ -552,7 +616,7 @@ export const PlanningCategoryDetail: React.FC<PlanningCategoryDetailProps> = ({
                 <div>
                   <h3 className="text-xs font-bold text-slate-900 mb-0.5">{criterion}</h3>
                   <p className="text-[11px] text-slate-500">
-                    Assessed for high-concurrency workflows, user permission tiers, and automated notification triggers.
+                    Check this against your own workflow during a trial, using real data rather than demo data.
                   </p>
                 </div>
               </div>
@@ -565,7 +629,7 @@ export const PlanningCategoryDetail: React.FC<PlanningCategoryDetailProps> = ({
           <div className="flex items-center gap-3">
             <Globe2 className="w-6 h-6 text-emerald-400" />
             <h2 className="text-xl font-bold font-display">
-              Regional GEO Data Sovereignty for {category.name}
+              Regional coverage and compliance for {category.name}
             </h2>
           </div>
 
@@ -575,7 +639,7 @@ export const PlanningCategoryDetail: React.FC<PlanningCategoryDetailProps> = ({
                 1. Supported Jurisdictions
               </h3>
               <p>
-                {category.geoFocus.regions.join(', ')} data centers ensuring low-latency database queries and local residency compliance.
+                Vendors in this category list coverage across {category.geoFocus.regions.join(', ')}. Confirm the hosting region for your own account before signing — coverage varies by plan.
               </p>
             </div>
 
@@ -584,7 +648,7 @@ export const PlanningCategoryDetail: React.FC<PlanningCategoryDetailProps> = ({
                 2. Security Standards
               </h3>
               <p>
-                Enforces {category.geoFocus.topComplianceStandards.join(', ')} with end-to-end encryption at rest (AES-256) and in transit (TLS 1.3).
+                Standards commonly listed in this category include {category.geoFocus.topComplianceStandards.join(', ')}. Ask the vendor which of these apply to your plan and region, and request the current audit summary.
               </p>
             </div>
 
@@ -593,7 +657,7 @@ export const PlanningCategoryDetail: React.FC<PlanningCategoryDetailProps> = ({
                 3. Currency Billing
               </h3>
               <p>
-                {category.geoFocus.typicalCurrencySupport.join(' • ')} localized billing without non-domestic exchange fee surcharges.
+                Billing currencies commonly listed: {category.geoFocus.typicalCurrencySupport.join(' • ')}. Check taxes and exchange fees at checkout.
               </p>
             </div>
           </div>
