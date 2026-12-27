@@ -334,7 +334,7 @@ Agents live on their phones. Follow Up Boss's mobile app is considered by many t
     oneLinePitch: 'A feature-packed real estate CRM combining contact management, automated drip campaigns, transaction checklists, and landing pages in one simple flat-rate plan.',
     bestFor: 'Transaction checklists & built-in marketing tools at a flat price',
     affiliateLink: 'https://wiseagent.com',
-    lastUpdated: 'August 2026',
+    lastUpdated: 'December 2026',
     ratingBreakdown: {
       easeOfUse: 8.5,
       valueForMoney: 9.4,
@@ -379,23 +379,25 @@ Agents live on their phones. Follow Up Boss's mobile app is considered by many t
     ],
     verdict: 'Wise Agent is one of the best value-for-money real estate CRMs on the market. If you want transaction management, drip campaigns, and open house landing pages bundled together for $49/mo, it is a powerhouse workhorse.',
     detailedReview: `
-### The Complete Real Estate Workhorse
+### What Wise Agent actually is
 
-While many modern CRMs focus purely on lead gen or pipelines, **Wise Agent** is built to run your entire agency operation from first contact to completion.
+Wise Agent is a real-estate-specific CRM built around the whole transaction, not just lead capture. That is its appeal for a solo agent: contacts, drip campaigns, landing pages, flyers, commission tracking and transaction checklists sit in one flat-rate account instead of being assembled from separate tools. The trade-off is breadth over polish. The interface and mobile app are functional rather than modern, and an agent who mainly wants a beautiful pipeline board will find sleeker general CRMs. An agent who wants condition dates, document checklists and vendor reminders handled in the same place as the contact record is the person this is built for.
 
-For $49/month, you get contact management, marketing flyers, text message auto-responders, and an end-to-end **Transaction Management System** that keeps all transaction coordinators, buyers, and lenders aligned on closing deadlines.
+### How the pricing really works
 
----
+Published pricing is $49 a month for the CRM plan, or $499 a year, after a 14-day trial, month-to-month with no setup fee. The flat rate covers up to five team members on a shared login, which is generous for a solo agent with an assistant but is not the same as five individual logins: each additional individual login is $20 a month, and each extra batch of five team members is another $20. A CRM + WiseSocial plan at $69 a month ($699 a year) adds automated social posting for listings; skip it if you already post your own listings.
 
-### Transaction Condition Management
+Budget the add-ons before comparing the headline price. Texting through WiseText is $11 a month for 1,000 credits plus a one-time $80 registration fee, extra landing pages are $5 a month each, and unlimited lead-enhancement credits are $5 a month beyond the 100 included. None of these is unreasonable, but a solo agent who texts heavily is really comparing about $60 a month plus the registration fee against rivals, not $49 flat.
 
-Wise Agent's standout feature for solo agents is its transaction checklist module. When you put a property under contract, you enter the mutual acceptance date and closing date. Wise Agent automatically calculates:
-*   **Deposit Deadline** (e.g. 3 business days)
-*   **Inspection Period Expiration** (e.g. 10 calendar days)
-*   **Appraisal Deadline & Loan Commitment Date**
-*   **Final Walkthrough & Closing Appointment**
+### A sensible setup for a solo agent
 
-You can attach vendor contacts (home inspectors, conveyancers, and closing agents) directly to the transaction file and trigger automatic email reminders when condition dates approach.
+Start with the transaction checklist, because that is where Wise Agent earns its keep. Build one checklist template for a purchase and one for a sale, using your own market's condition periods — deposit, inspection, appraisal, loan commitment, final walkthrough — rather than accepting generic dates. Attach the vendors you actually use, inspectors, conveyancers and closing agents, so reminders go to real people. Then set up two drip campaigns only: a new-enquiry sequence and a past-client sequence. Landing pages for open houses come third. Agents who try to configure every flyer, campaign and automation in week one usually abandon the setup; agents who get one live transaction running through the checklist tend to stay.
+
+Check data export during the trial, not after a year of records. Confirm how contacts, notes and transaction files come out, because a CRM that holds your closing history is a business asset you must be able to move.
+
+### Who should skip it
+
+Skip Wise Agent if you want an IDX property-search website included, if video texting is your main outreach, or if a dated interface will stop you opening the app — the best CRM is the one you use daily. Choose it if you run transactions yourself without a coordinator, want one predictable flat bill, and value 24/7 human support when a closing problem lands at an awkward hour.
     `
   },
   {
@@ -411,10 +413,10 @@ You can attach vendor contacts (home inspectors, conveyancers, and closing agent
     featuresList: ['Google Workspace Recommended', 'Zero Data Entry Auto-Sync', 'Chrome Extension Sidebar', 'Visual Deal Pipelines', 'Google Drive Document Linking', 'Meeting Scheduler Link', 'Task Automations'],
     deployments: ['Web / Cloud', 'Chrome Extension', 'iOS App', 'Android App'],
     targetAgents: ['Google Workspace Agent', 'Mac & iPad Solo Agent', 'Design-Conscious Broker'],
-    oneLinePitch: 'The only CRM officially recommended by Google, seamlessly embedding into Gmail, Calendar, and Google Drive with zero manual data entry.',
+    oneLinePitch: 'A CRM built for Google Workspace, embedding into Gmail, Calendar, and Google Drive with zero manual data entry.',
     bestFor: 'Google Workspace power users & automated contact scraping',
     affiliateLink: 'https://www.copper.com',
-    lastUpdated: 'August 2026',
+    lastUpdated: 'December 2026',
     ratingBreakdown: {
       easeOfUse: 9.6,
       valueForMoney: 8.6,
@@ -423,7 +425,7 @@ You can attach vendor contacts (home inspectors, conveyancers, and closing agent
     },
     pricingTiers: [
       {
-        name: 'Starter',
+        name: 'Basic',
         price: 29,
         period: 'month',
         features: [
@@ -458,15 +460,27 @@ You can attach vendor contacts (home inspectors, conveyancers, and closing agent
     ],
     verdict: 'If you love Google Workspace, use a Mac or iPad, and want an ultra-modern, zero-data-entry CRM that automatically grabs contact info from your emails, Copper is an absolute pleasure to use.',
     detailedReview: `
-### The Cleanest Google Workspace Experience
+### What Copper actually is
 
-**Copper** is built from the ground up to feel like a native Google application. If you already use Gmail, Google Calendar, Google Docs, and Google Drive to run your real estate business, Copper slots in without any learning curve.
+Copper is a CRM designed to live inside Google Workspace. It appears in the Gmail sidebar, syncs with Google Calendar and Drive, and enriches contacts from email signatures, so the record builds itself from correspondence you already have. For an agent whose business genuinely runs in Gmail, that removes the biggest reason CRMs fail: manual data entry. For an agent on Outlook or Apple Mail, there is no product here at all — Copper's strength and its limitation are the same decision.
 
----
+It is a general sales CRM, not a real-estate system. There are pipelines, tasks and custom fields you can shape around buyers, sellers and listings, but no native listing-service sync, no transaction condition calculator and no property-specific workflow out of the box. You are trading real-estate depth for inbox convenience.
 
-### Zero Data Entry Contact Auto-Capture
+### How the pricing really works
 
-One of the biggest pain points for solo agents is logging new contacts. When a lender, co-op agent, or prospective buyer emails you, Copper reads the email signature, automatically extracts their cell phone number, company name, and job title, and creates a clean contact record in one click.
+Current published plans are Basic, Professional and Business, priced per seat. Basic is $29 a seat a month billed monthly or $23 billed annually, capped at 2,500 contacts. Professional is $69 monthly or $59 annually, raising the cap to 15,000 contacts and adding workflow automation, bulk email, reporting and integrations. Business is $134 monthly or $99 annually with unlimited contacts. There is a 14-day trial and no free plan.
+
+The decision that matters is Basic versus Professional. Basic is an address book with a pipeline: contact enrichment, task automation and project views. The workflow automation, bulk email and reporting most agents picture when they buy a CRM start on Professional, so budget $59 a seat on annual billing unless you are certain Basic covers you. Also count contacts honestly: a sphere, past clients, portal leads and every vendor who ever emailed you can pass 2,500 faster than expected, and enrichment makes that growth automatic.
+
+### A sensible setup for a solo agent
+
+Connect Gmail and Calendar first and let enrichment populate contacts for a week before building anything; then clean the duplicates and tag people by relationship — past client, active buyer, seller prospect, vendor. Build two pipelines, buyers and sellers, with stages that match how you actually work, and add only the custom fields you will fill in every time: budget, area, timeline, condition dates. Link Drive folders for listing documents rather than uploading copies. Set task automation for the follow-ups you forget, not for everything the tool can automate.
+
+During the trial, test the exit: export contacts and check what history travels with them. Enrichment feels magical until you need to leave.
+
+### Who should skip it
+
+Skip Copper if your agency runs on Microsoft 365, if you need transaction management or listing data inside the CRM, or if your contact list is large and low-value, where per-seat pricing plus contact caps punish you twice. Choose it if Gmail is your office, data entry is why previous CRMs died, and a clean pipeline beside your inbox is worth more than real-estate-specific machinery.
     `
   },
   {
@@ -558,7 +572,7 @@ Skip ActiveCampaign if you mainly need deal tracking, if you will send one simpl
     overallScore: 8.8,
     categoryBadge: 'Best for IDX Lead Gen',
     pricingModel: 'paid-subscription',
-    startingPrice: 299,
+    startingPrice: 399,
     freeTrialDays: 0,
     featuresList: ['High-Converting IDX Website', 'Live Property Search Tracking', 'Automated SMS Speed-to-Lead Drips', 'Facebook & Google Ad Tool', 'Agent Mobile App', 'Market Report Generator'],
     deployments: ['Web / Cloud', 'iOS App', 'Android App'],
@@ -566,7 +580,7 @@ Skip ActiveCampaign if you mainly need deal tracking, if you will send one simpl
     oneLinePitch: 'A complete lead generation engine pairing a high-speed IDX home search website with an automated SMS/email lead conversion CRM.',
     bestFor: 'Agents wanting an IDX website + CRM lead engine in one package',
     affiliateLink: 'https://www.realgeeks.com',
-    lastUpdated: 'August 2026',
+    lastUpdated: 'December 2026',
     ratingBreakdown: {
       easeOfUse: 8.6,
       valueForMoney: 8.5,
@@ -575,8 +589,8 @@ Skip ActiveCampaign if you mainly need deal tracking, if you will send one simpl
     },
     pricingTiers: [
       {
-        name: 'Complete System',
-        price: 299,
+        name: 'Real Geeks Platform',
+        price: 399,
         period: 'month',
         features: [
           'Full customizable IDX website with local listing service sync',
@@ -594,15 +608,33 @@ Skip ActiveCampaign if you mainly need deal tracking, if you will send one simpl
       'Proven Google and Facebook pay-per-click ad integrations.'
     ],
     cons: [
-      'High monthly price ($299/mo) makes it unsuitable for low-budget or part-time solo agents.',
+      'High monthly price ($399/mo plus $500 setup) makes it unsuitable for low-budget or part-time solo agents.',
       'Requires a minimum contract commitment upon signup.',
       'Less focus on visual deal transaction stages compared to Pipedrive.'
     ],
-    verdict: 'If you want to run paid ads, have a fast IDX property search website, and automatically track buyer search behavior, Real Geeks is one of the highest-converting real estate lead engines available.',
+    verdict: 'If you want to run paid ads, have a fast IDX property search website, and automatically track buyer search behavior, Real Geeks bundles the website and CRM into one lead system — at $399/mo plus setup, so the follow-up has to justify it.',
     detailedReview: `
-### The High-Conversion IDX & CRM Engine
+### What Real Geeks actually is
 
-**Real Geeks** is built for agents whose primary growth strategy is capturing online buyer and seller leads. Unlike standalone CRMs where you must build your own website or buy leads from third parties, Real Geeks provides the **public home search portal and the CRM together**.
+Real Geeks is not really a CRM purchase; it is a lead-generation system purchase. The platform bundles an IDX property-search website, a CRM with calling and texting, marketing tools and training, and it tracks what registered visitors search for — areas, price bands, saved homes — so follow-up can reference real behaviour instead of generic check-ins. That combination is the point. A standalone CRM cannot show you which homes a lead viewed last night, and a standalone website cannot work the lead. Real Geeks sells both halves already connected.
+
+The cost of that integration is commitment and price. This is the most expensive option in this review set by a wide margin, and it only makes sense if online buyer and seller leads are a genuine growth channel you will work daily.
+
+### How the pricing really works
+
+Published pricing is now $399 a month for the platform plus a one-time $500 setup fee, with two users included. Extra users are $25 a month each for users three to ten, falling at larger team sizes, and listing-service feeds are charged per board. Managed lead packages are add-ons: social packages around $299 a month and search or seller packages around $599 a month, with the vendor estimating lead volumes that depend heavily on your market. Geek AI Text, an automated texting assistant, is $49 a month or included with a lead package.
+
+Terms matter as much as price. Plans run on six- or twelve-month initial terms, fees are non-refundable, and cancelling early carries a buyout fee of two monthly payments. A solo agent's first year is therefore over $5,000 before any lead package, and closer to $9,000 with one. Do that arithmetic against your average commission and realistic conversion before signing: how many extra closings must this produce, and is your follow-up discipline strong enough to produce them? The platform cannot fix slow response times; it amplifies whatever follow-up you already do.
+
+### A sensible setup for a solo agent
+
+Treat the website as a local search product, not a brochure: build area pages for the neighbourhoods you actually farm, with honest local content, because generic pages will not rank or convert. Connect every lead source into the CRM, set instant text and email responses for new registrations, and create saved-search alerts so visitors get a reason to return. Review search-behaviour reports weekly and call the people whose activity changed — that report is what you are paying for. If you buy a lead package, judge it on conversations and appointments, not raw lead count.
+
+Before signing, confirm in writing: total first-year cost with your board feeds, what happens to your domain and website content if you leave, and how contacts export.
+
+### Who should skip it
+
+Skip Real Geeks if your business comes from sphere and referrals, if you cannot commit to the term, or if $399 a month would pressure you into expecting instant results — lead systems compound over months. Choose it if you will run paid or organic online lead generation seriously, work new leads within minutes, and want the website and CRM tracking behaviour together.
     `
   },
   {
@@ -621,7 +653,7 @@ Skip ActiveCampaign if you mainly need deal tracking, if you will send one simpl
     oneLinePitch: 'A high-velocity sales CRM with built-in power dialing, automated 2-way SMS sequences, and call recording designed for active phone prospectors.',
     bestFor: 'High-volume phone prospecting, FSBO and expired listings, and outbound SMS',
     affiliateLink: 'https://www.close.com',
-    lastUpdated: 'August 2026',
+    lastUpdated: 'December 2026',
     ratingBreakdown: {
       easeOfUse: 9.3,
       valueForMoney: 8.7,
@@ -663,13 +695,29 @@ Skip ActiveCampaign if you mainly need deal tracking, if you will send one simpl
       'Calling minutes and outbound SMS messages consume usage credits on heavy phone volume.',
       'No native transaction document checklist or closing date calculator.'
     ],
-    verdict: 'For aggressive solo real estate agents who prospect For Sale By Owner (FSBO) and expired listings, and geographic farming lists via phone and text, Close CRM provides unmatched sales velocity.',
+    verdict: 'For aggressive solo real estate agents who prospect For Sale By Owner (FSBO) and expired listings, and geographic farming lists via phone and text, Close CRM is built for calling speed.',
     detailedReview: `
-### The Ultimate Outbound Prospecting Machine
+### What Close actually is
 
-If your daily routine consists of time-blocked phone prospecting, cold calling neighborhood lists, and texting absentee owners, traditional real estate CRMs feel painfully sluggish.
+Close is a sales CRM built around communication speed: calling, SMS and email happen inside the same screen as the contact record, with Smart Views that surface who needs attention today. It comes from inside-sales software, not real estate, and it shows in both directions. The calling workflow is faster than most real-estate CRMs, and there is no transaction checklist, no listing data and no property terminology until you build custom fields yourself.
 
-**Close CRM** was engineered from day one to minimize clicks and maximize conversation time. Everything — voice calls, SMS text messages, and emails — happens inside one single screen.
+That makes Close a prospecting tool. If your growth comes from time-blocked calls to For Sale By Owner (FSBO) listings, expired listings and geographic farming lists, the design fits your day. If your growth comes from sphere nurture and transaction management, you are paying for a dialer you will rarely open.
+
+### How the pricing really works
+
+Close's plan names and prices have changed more than once, and published sources disagree, so verify the current ladder on the vendor's pricing page before budgeting. The consistent picture is per-seat pricing starting around $49 a user a month on annual billing for an entry plan with built-in calling and SMS, with power dialing, sequences and multiple pipelines on higher plans around $99 a user and above. Calling minutes and text messages consume usage credits, so heavy phone volume adds to the seat price. There is a 14-day trial and no free plan.
+
+Two checks matter for agents outside North America. SMS availability is limited to certain countries, so confirm your market is supported before building a texting workflow. And confirm which plan actually includes the dialer features you want, because entry plans have historically included calling without the automated power dialer — the feature most prospectors are buying.
+
+### A sensible setup for a solo agent
+
+Import one list at a time — expired listings first, for example — and build Smart Views around action, not storage: not called in seven days, replied but no appointment, callback due today. Create custom fields for the property facts you need on a call: address, list price, days on market, previous agent. Write short call outcomes you can log in one click, because the system only stays useful if logging takes seconds between calls. Use sequences for the follow-up after a conversation, not as a substitute for conversations.
+
+Respect calling and texting law in your market: consent rules, do-not-call lists and identification requirements apply whatever the software allows.
+
+### Who should skip it
+
+Skip Close if you prospect mainly by email and sphere contact, if you need transaction management, or if per-seat pricing plus usage credits breaks your budget. Choose it if the phone is your main channel, you work lists in volume, and minutes saved between calls convert directly into more conversations.
     `
   },
   {
@@ -688,7 +736,7 @@ If your daily routine consists of time-blocked phone prospecting, cold calling n
     oneLinePitch: 'An affordable all-in-one suite combining free CRM contact pipelines, email newsletters, appointment booking links, and landing pages.',
     bestFor: 'New agents seeking a low-cost alternative to HubSpot',
     affiliateLink: 'https://www.engagebay.com',
-    lastUpdated: 'August 2026',
+    lastUpdated: 'December 2026',
     ratingBreakdown: {
       easeOfUse: 8.7,
       valueForMoney: 9.6,
@@ -709,7 +757,7 @@ If your daily routine consists of time-blocked phone prospecting, cold calling n
       },
       {
         name: 'Basic All-in-One',
-        price: 12.99,
+        price: 14.99,
         period: 'month',
         features: [
           'Up to 500 contacts & 2,500 emails/mo',
@@ -720,7 +768,7 @@ If your daily routine consists of time-blocked phone prospecting, cold calling n
       },
       {
         name: 'Growth All-in-One',
-        price: 44.99,
+        price: 64.99,
         period: 'month',
         features: [
           'Up to 5,000 contacts & marketing automation builder',
@@ -731,7 +779,7 @@ If your daily routine consists of time-blocked phone prospecting, cold calling n
       }
     ],
     pros: [
-      'Extremely budget-friendly: permanent free plan plus full all-in-one paid plans starting at only $12.99/mo.',
+      'Extremely budget-friendly: permanent free plan plus full all-in-one paid plans starting at $14.99/mo.',
       'Includes email marketing, landing pages, meeting schedulers, and pipeline management in one single subscription.',
       'A true low-cost alternative to HubSpot with transparent pricing that does not spike unexpectedly.',
       'Includes meeting scheduler links (like Calendly) at zero additional charge.'
@@ -743,11 +791,25 @@ If your daily routine consists of time-blocked phone prospecting, cold calling n
     ],
     verdict: 'If you want the power of HubSpot or ActiveCampaign without paying $50-$100/mo, EngageBay is the best budget all-in-one CRM suite available for new and part-time agents.',
     detailedReview: `
-### The Low-Cost All-In-One Powerhouse
+### What EngageBay actually is
 
-Starting a real estate business involves high initial overhead (licensing fees, listing service dues, lockbox subscriptions, desk fees). Spending another $100/month on marketing software can break a new agent's budget.
+EngageBay is an all-in-one small-business suite — CRM, email marketing, landing pages, appointment booking, live chat and help desk — priced to undercut the big platforms. For a new agent, the attraction is obvious: one modest bill replaces a CRM, a newsletter tool, a booking link and a landing-page builder. It is a general business tool, so real-estate structure is yours to create with custom fields and pipeline stages, and each module is competent rather than best in class. You are buying consolidation and price, not depth.
 
-**EngageBay** provides a complete sales, marketing, and scheduling suite for under $15/month (with a free plan for up to 250 contacts).
+### How the pricing really works
+
+The free plan covers up to 15 users but only 250 contacts and 1,000 branded emails a month, with two email sequences and no marketing automation workflows. That is a genuine starting point for a new agent's sphere, and a ceiling you will hit quickly once portal leads arrive.
+
+All-in-One paid plans are per user: Basic $14.99 a month on monthly billing ($13.79 yearly, $12.74 on two-year billing) for 500 contacts; Growth $64.99 ($59.79 yearly) for 5,000 contacts and the marketing automation workflows; Pro $119.99 ($110.39 yearly) for 10,000 contacts. The jump that matters is Basic to Growth. Basic still has no automation workflows, so the drip campaigns most agents imagine require Growth at over four times the price. Contact caps, not seats, will drive your upgrades: price the plan at the list size you expect in two years, and notice that two-year billing discounts assume a commitment a new business may not want.
+
+### A sensible setup for a solo agent
+
+Start on free with your sphere only, tagged by relationship, and resist importing every old lead — contact caps punish hoarding. Build buyer and seller pipelines with stages you recognise, add custom fields for budget, area and timeline, and set up the booking link and one open-house landing page. Use the two free sequences for new enquiries and past clients. When you outgrow 250 contacts, decide with data: if email nurture is producing conversations, Growth's automation may pay; if you mainly need a bigger database, a pipeline CRM with cheaper contacts may serve better.
+
+Check export before you build on it: contacts, tags and campaign history should leave with you.
+
+### Who should skip it
+
+Skip EngageBay if you need real-estate transaction tools, listing data, or sophisticated automation from day one — Growth money buys stronger specialists. Choose it if you are new, budget is the binding constraint, and one suite covering CRM, email, booking and landing pages keeps you organised while you learn what your business actually needs.
     `
   },
   {
@@ -760,13 +822,13 @@ Starting a real estate business involves high initial overhead (licensing fees, 
     pricingModel: 'free-tier',
     startingPrice: 0,
     freeTrialDays: 14,
-    featuresList: ['Free Contact Management (Up to 1M Contacts)', 'Email Tracking & Snippets', 'Meeting Scheduling Link', 'Document Tracking & Attachment Tracking', 'Mobile App with Business Card Scanner', 'Forms & Web Lead Capture'],
+    featuresList: ['Free Tools (Up to 2 Users, 1,000 Contacts)', 'Email Tracking & Snippets', 'Meeting Scheduling Link', 'Document Tracking & Attachment Tracking', 'Mobile App with Business Card Scanner', 'Forms & Web Lead Capture'],
     deployments: ['Web / Cloud', 'iOS App', 'Android App', 'Chrome Extension'],
     targetAgents: ['Inbound Marketing Agent', 'Free Tier Enthusiast', 'Enterprise-Minded Agent'],
-    oneLinePitch: 'A world-class free CRM platform offering enterprise-grade contact management, meeting scheduling, and email tracking for up to 1 million contacts.',
+    oneLinePitch: 'A world-class free CRM platform offering enterprise-grade contact management, meeting scheduling, and email tracking for up to 2 users and 1,000 contacts.',
     bestFor: 'Generous free contact database & meeting scheduling links',
     affiliateLink: 'https://www.hubspot.com',
-    lastUpdated: 'August 2026',
+    lastUpdated: 'December 2026',
     ratingBreakdown: {
       easeOfUse: 9.0,
       valueForMoney: 8.7,
@@ -779,7 +841,7 @@ Starting a real estate business involves high initial overhead (licensing fees, 
         price: 0,
         period: 'month',
         features: [
-          'Up to 1,000,000 contacts and unlimited users',
+          'Up to 2 users and 1,000 contacts',
           'Visual deal pipeline board',
           'Meeting scheduler link',
           'Email open tracking (200 notifications/mo)',
@@ -799,7 +861,7 @@ Starting a real estate business involves high initial overhead (licensing fees, 
       }
     ],
     pros: [
-      'The most generous free tier in the software industry: store up to 1,000,000 contacts with zero expiration.',
+      'The most free tier in the software industry: use free tools for up to 2 users and 1,000 contacts with no time limit.',
       'Includes a built-in meeting scheduler link that syncs with Google Calendar and Outlook.',
       'Mobile app includes a camera-based business card scanner that creates contacts in 5 seconds at networking events.',
       'Huge ecosystem of third-party integrations with Zapier, DocuSign, and Mailchimp.'
@@ -809,11 +871,29 @@ Starting a real estate business involves high initial overhead (licensing fees, 
       'Generic corporate SaaS terminology (e.g. "Deals", "Companies") rather than real estate terms (e.g. "Listings", "Closings").',
       'No native listing data sync.'
     ],
-    verdict: 'HubSpot\'s free tier is legendary. If you want a zero-cost database with a great meeting scheduler and business card scanner, it is an exceptional entry point for any real estate professional.',
+    verdict: 'HubSpot\'s free tools cover up to 2 users and 1,000 contacts. If that fits your sphere with a great meeting scheduler and business card scanner, it is an exceptional entry point for any real estate professional.',
     detailedReview: `
-### The Enterprise Free Tier for Solo Agents
+### What HubSpot actually is
 
-**HubSpot** is one of the biggest names in software, and its free CRM tier is genuinely powerful. Unlike trial-based tools that lock you out after 14 days, HubSpot allows you to store your sphere of influence, log emails, and send meeting links forever at zero cost.
+HubSpot is a large customer platform — marketing, sales, service and content tools — whose free CRM tier is the reason solo agents consider it. The free tools give you contact management, a deal pipeline, meeting scheduling, email tracking and forms with no time limit and no card. The catch is scale: current free terms cover up to two users and 1,000 contacts, not the unlimited database older guides describe. For one agent with a sphere under 1,000 people, that is still a real, usable system. For a growing lead database, you will meet the ceiling.
+
+HubSpot speaks corporate sales language — deals, companies, tickets — and has no listing data or transaction workflow. You shape it to real estate with custom properties and pipeline stages, in exchange for polish, reliability and a huge integration ecosystem.
+
+### How the pricing really works
+
+Starter's list price is $20 a seat a month. New-customer offers have discounted that to $7 a seat paid annually or $10 month to month, but offers end and renewal pricing is not guaranteed, so budget at list. Starter removes HubSpot branding, raises limits and adds simple automation. The cliff is Professional: around $90 to $100 a seat with an annual commitment plus a one-time onboarding fee reported at $1,500. That is a different purchase from Starter, aimed at teams, and it is where solo agents get hurt — the free tier feels generous until the one feature you need sits two tiers up.
+
+Seat types also matter. View-only seats are free on paid plans, which helps if an assistant only needs to look, but anyone who edits records needs a paid seat, and free seats disappear when you upgrade.
+
+### A sensible setup for a solo agent
+
+Import your sphere under the contact cap, tagged by relationship and area, and build buyer and seller pipelines. Turn on the meeting link and email tracking first — those two tools alone justify the free tier for many agents. Add custom properties sparingly: budget, timeline, area, condition dates. Use forms on your website so enquiries land in the CRM with source attached. Keep a monthly export habit from the start, because a free database you cannot easily move is not free.
+
+Decide your upgrade trigger in advance: branding removal, automation, or contact ceiling. If none of those bites, stay free without guilt.
+
+### Who should skip it
+
+Skip HubSpot if your database already exceeds the free cap and Starter's limits would frustrate you, if you need real-estate-specific transaction tools, or if Professional-tier features are what you actually want at a solo budget. Choose it if you want a polished free database, scheduling and tracking now, with eyes open about the pricing cliff later.
     `
   },
   {
@@ -832,7 +912,7 @@ Starting a real estate business involves high initial overhead (licensing fees, 
     oneLinePitch: 'The most customizable CRM platform on the market, allowing tech-savvy agents to build custom listing portals, mobile interfaces, and transaction blueprints.',
     bestFor: 'Deep custom database architecture & affordable workflows',
     affiliateLink: 'https://www.zoho.com/crm',
-    lastUpdated: 'August 2026',
+    lastUpdated: 'December 2026',
     ratingBreakdown: {
       easeOfUse: 7.9,
       valueForMoney: 9.3,
@@ -876,11 +956,25 @@ Starting a real estate business involves high initial overhead (licensing fees, 
     ],
     verdict: 'If you are comfortable configuring software and want an enterprise-grade database tailored to your exact property workflow for under $20/mo, Zoho CRM offers incredible power.',
     detailedReview: `
-### Ultimate Customization for Process-Driven Agents
+### What Zoho CRM actually is
 
-For agents who want total control over every data field, transaction stage, and automated task, **Zoho CRM** provides an unmatched sandbox.
+Zoho CRM is a deeply customisable general CRM at prices that undercut most rivals, backed by a large suite of companion apps for forms, signatures, books and campaigns. For an agent willing to configure software, it can become the closest thing to a purpose-built system: custom modules for listings, renamed fields in your market's terminology, layouts per record type, and Blueprint processes that enforce transaction steps in order. For an agent who wants to sign up and sell houses the same afternoon, that same depth is the obstacle. Zoho rewards setup effort and punishes its absence.
 
-Using **Zoho Blueprint**, you can build a rigid real estate transaction process that guides you step-by-step through every contract milestone without ever missing a legal disclosure.
+### How the pricing really works
+
+There is a free edition for up to three users with tight limits. Paid editions are per user: Standard $14 a month billed annually or $20 monthly; Professional $23 annually or $35 monthly; Enterprise $40 or $50; Ultimate $52 or $65, before local taxes. Standard already includes email integration, multiple pipelines, cadences, forecasting and custom modules. Professional is the edition most process-driven agents should price first, because Blueprint process management, inventory and quotes sit there, along with far larger record limits.
+
+The honest cost is time. Budget several hours to design modules, fields, pipelines and one Blueprint properly, or pay for help. A badly configured Zoho is worse than a simple CRM used consistently, and the low seat price can hide that trade. Also check which companion apps you would add — Sign, Forms, Campaigns — because the suite is where total cost creeps.
+
+### A sensible setup for a solo agent
+
+Design on paper first: contacts, listings as a custom module, deals for buyer and seller transactions, and the fields each truly needs. Build one Blueprint for a purchase from accepted offer to completion, with required steps for deposit, inspection, appraisal and final walkthrough, so a deal cannot advance with a condition unchecked. Set cadences for new enquiries and past clients. Use Canvas to simplify the record layout to what you look at daily, hiding the enterprise clutter. Import your sphere only after the structure exists; importing first and organising later rarely happens.
+
+Test export of contacts, deals and custom modules during the trial.
+
+### Who should skip it
+
+Skip Zoho if you dislike configuring software, need real-estate workflows ready-made, or will not protect setup time. Choose it if you want control over every field and process, your transaction steps are strict, and enterprise-grade automation at $23 a user is worth an afternoon of building.
     `
   },
   {
@@ -899,7 +993,7 @@ Using **Zoho Blueprint**, you can build a rigid real estate transaction process 
     oneLinePitch: 'A purpose-built real estate CRM famous for video emails, text drip campaigns, and simple transaction milestone tracking.',
     bestFor: 'Video texting, open house follow-up & simple transaction timelines',
     affiliateLink: 'https://www.liondesk.com',
-    lastUpdated: 'August 2026',
+    lastUpdated: 'December 2026',
     ratingBreakdown: {
       easeOfUse: 8.6,
       valueForMoney: 8.8,
@@ -943,9 +1037,25 @@ Using **Zoho Blueprint**, you can build a rigid real estate transaction process 
     ],
     verdict: 'If you want to stand out from other agents by sending personalized video texts to new leads and open house attendees, LionDesk is an easy and cost-effective real estate CRM.',
     detailedReview: `
-### Stand Out with Video Outreach
+### What LionDesk was built to do
 
-In a crowded real estate market, plain text emails often get ignored. **LionDesk** pioneered video texting for real estate agents, allowing you to record a 15-second personalized selfie video and text it directly to hot buyer leads.
+LionDesk built its name on video outreach for agents: record a short personal video, send it by text or email to open-house visitors and new leads, and run drip campaigns and simple transaction timelines around it. For an agent whose personality is the marketing, that remains a genuinely differentiating idea — a face on a phone screen stands out against templated emails. The CRM around it is deliberately simple: contacts, campaigns, tasks and closing checklists without enterprise complexity.
+
+### Check availability before anything else
+
+LionDesk's status needs verification before you budget for it. It became part of Lone Wolf Technologies, and published sources conflict: some report a wind-down announced in 2025 with users moved toward a successor product, while others still list plans and prices into late 2026, and the vendor site has routed visitors to a login rather than a public pricing ladder. Treat every price in older guides — Starter around $25 to $30, Pro+ around $49, Elite around $99 — as historical until the vendor confirms current availability, plan names, message credits and contract term in writing.
+
+That caution is the review's main point. A CRM holds your sphere, your campaign history and your transaction records; adopting one whose roadmap is unclear risks a forced migration at the worst time. If LionDesk is available to you, ask directly: is the standalone product still sold to new solo agents, what is the contract length, what happens to data export, and what is the successor path if it closes?
+
+### If you can buy it, how to judge it
+
+Judge the message credits, not the headline price. Video texts, texts and emails have historically been capped per plan, so estimate your monthly open-house and lead volume and price the tier that covers it. Confirm whether video texting is included on the entry plan or only higher tiers, because sources disagree. Set up one open-house workflow first — capture, video thank-you within the hour, then a short drip — and measure replies before building campaigns for everything.
+
+Export your contacts regularly from day one, whatever the vendor promises.
+
+### Who should skip it
+
+Skip LionDesk until availability and roadmap are confirmed, and skip it entirely if you need an IDX website, deep team features or transaction management beyond simple checklists. Consider it only if video outreach is central to how you win business and the vendor gives clear written answers on availability, credits, term and data exit. An agent who cannot get those answers should choose a CRM whose future is not in question.
     `
   }
 ];
@@ -1051,7 +1161,7 @@ export const initialComparisons: CRMComparison[] = [
     categoryWinners: {
       'Google Workspace Integration': {
         winnerId: 'copper',
-        reason: 'Copper is officially recommended by Google and lives directly in the Gmail sidebar with automatic contact scraping.'
+        reason: 'Copper lives directly in the Gmail sidebar with automatic contact scraping.'
       },
       'Sales Pipeline Usability': {
         winnerId: 'pipedrive',
@@ -1092,7 +1202,7 @@ export const initialComparisons: CRMComparison[] = [
       },
       'Entry Cost & Flexibility': {
         winnerId: 'followupboss',
-        reason: 'Follow Up Boss starts at $69/mo with no website lock-in, compared to Real Geeks\' $299/mo bundle.'
+        reason: 'Follow Up Boss starts at $69/mo with no website lock-in, compared to Real Geeks\' $399/mo platform plus setup.'
       }
     }
   },
@@ -1117,7 +1227,7 @@ export const initialComparisons: CRMComparison[] = [
       },
       'Customer Support': {
         winnerId: 'wiseagent',
-        reason: 'Wise Agent provides legendary 24/7 human phone and chat support for real estate practitioners.'
+        reason: 'Wise Agent provides 24/7 human phone and chat support for real estate practitioners.'
       },
       'Flyers & Landing Pages': {
         winnerId: 'wiseagent',
