@@ -299,7 +299,7 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
 
           <h2 className="font-display font-bold text-primary text-base mt-4">2. Cookies and Tracking</h2>
           <p>
-            This site loads an AgentLane analytics/WebMCP snippet, which may process general site-activity and technical browser data. We do not currently load Google Analytics 4 or Google AdSense in the site code. If additional analytics or advertising services are added, this policy will be updated to name them.
+            This site loads an AgentLane analytics/WebMCP snippet and Google Analytics 4, which may process general site-activity and technical browser data (such as pages visited, approximate location, and device/browser information) using cookies or similar technologies. Our ads.txt file declares Google as an authorized seller for potential Google AdSense advertising; if ad serving is enabled, Google and its partners may use cookies to serve and measure ads, and you can manage ad personalization in your Google Ads Settings. If additional analytics or advertising services are added, this policy will be updated to name them.
           </p>
 
           <h2 className="font-display font-bold text-primary text-base mt-4">3. Third-Party Referral Disclosures</h2>

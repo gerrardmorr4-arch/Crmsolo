@@ -61,7 +61,7 @@ const ROUTE_FALLBACKS: RouteFallback[] = [
   },
   {
     match: p => p === '/reviews',
-    title: 'Tested CRM Reviews for Solo Agents',
+    title: 'CRM Reviews for Solo Agents (2026 Pricing & Scores)',
     description: 'Read our honest verdicts and detailed reviews of Pipedrive, Streak, Follow Up Boss, Copper, and Wise Agent.',
     keywords: ['crm reviews', 'honest crm review', 'pipedrive review', 'streak review', 'follow up boss review']
   },
@@ -92,7 +92,7 @@ const ROUTE_FALLBACKS: RouteFallback[] = [
   {
     match: p => p === '/planning-tools' || p.startsWith('/planning-tools/'),
     title: 'Top Planning Tools & Project Management Software Directory (2026 Index)',
-    description: 'Explore 22 verified planning tool categories including Agile, Gantt, Time Tracking, Job Costing, and PPM. Compare 5,900+ software tools with GEO compliance.',
+    description: 'Compare planning and project management software — Agile, Gantt, time tracking, job costing and more — on 2026 pricing, pros and cons.',
     keywords: ['planning tools', 'project management directory', 'agile tools', 'gantt chart software', 'time tracking software']
   }
 ];

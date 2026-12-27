@@ -140,6 +140,46 @@
       "source": "/sitemap-index.xml",
       "destination": "/sitemap.xml",
       "permanent": true
+    },
+    {
+      "source": "/guides/best-job-costing-software",
+      "destination": "/planning-tools/job-costing",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/activecampaign-real-estate-review",
+      "destination": "/reviews/activecampaign-for-real-estate-agents",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/pipedrive-real-estate-review",
+      "destination": "/reviews/pipedrive-for-real-estate-agents",
+      "permanent": true
+    },
+    {
+      "source": "/comparisons/hubspot-vs-activecampaign-real-estate",
+      "destination": "/compare",
+      "permanent": true
+    },
+    {
+      "source": "/compare/crm-with-project-management",
+      "destination": "/planning-tools/project-management",
+      "permanent": true
+    },
+    {
+      "source": "/guides/best-agile-project-management-software",
+      "destination": "/planning-tools/agile-project-management",
+      "permanent": true
+    },
+    {
+      "source": "/compare/sales-crm",
+      "destination": "/directory",
+      "permanent": true
+    },
+    {
+      "source": "/compare/enterprise-crm",
+      "destination": "/directory",
+      "permanent": true
     }
   ]
 }

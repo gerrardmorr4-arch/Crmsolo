@@ -27,6 +27,22 @@ import {
  * outside the site's subject. Each carries a contextual pointer back to the real
  * estate pillar so the topical signal stays anchored to solo agents.
  */
+const RELATED_GUIDES: Record<string, { href: string; label: string }[]> = {
+  'job-costing': [
+    { href: '/blog/procore-vs-buildertrend-job-costing-guide', label: 'Procore vs Buildertrend: Commercial vs Residential Job Costing' },
+    { href: '/blog/construction-job-costing-labor-burden-guide', label: 'Construction Job Costing: Labor Burden & WIP Billing Guide' }
+  ],
+  'agile-project-management': [
+    { href: '/blog/best-agile-tools-for-startups-linear-vs-clickup', label: 'Best Agile Tools for Startups: Linear vs ClickUp' },
+    { href: '/blog/scrum-vs-kanban-agile-framework-guide', label: 'Scrum vs Kanban: Which Agile Framework Fits Your Team?' },
+    { href: '/blog/kanban-wip-limits-velocity-multiplier', label: 'Kanban WIP Limits and Team Velocity' }
+  ],
+  'project-management': [
+    { href: '/blog/how-to-choose-between-monday-asana-clickup', label: 'Monday vs Asana vs ClickUp: How to Choose' },
+    { href: '/blog/monday-vs-asana-vs-clickup-work-os-2026', label: 'Monday vs Asana vs ClickUp Work OS Comparison (2026)' }
+  ]
+};
+
 const REAL_ESTATE_CROSS_REF: Record<string, { heading: string; body: React.ReactNode }> = {
   'time-tracking': {
     heading: 'Do Solo Real Estate Agents Need Time Tracking?',
@@ -80,8 +96,8 @@ export const PlanningCategoryDetail: React.FC<PlanningCategoryDetailProps> = ({
 
   // Dynamic SEO & GEO
   useSEO({
-    title: `Best ${category.name} Software (${category.toolCount}) - 2026`,
-    description: `Compare ${category.toolCount} ${category.name} tools on 2026 pricing, deployment, and compliance.`,
+    title: (`Best ${category.name} Software 2026: ${category.toolCount} Compared`.length <= 60 ? `Best ${category.name} Software 2026: ${category.toolCount} Compared` : `Best ${category.name} Software (2026)`),
+    description: `Compare ${category.toolCount} ${category.name} tools${category.topTools.length ? ` including ${category.topTools.slice(0,3).map(t=>t.name).join(', ')}` : ''} — 2026 pricing, pros & cons.`,
     keywords: [
       category.name.toLowerCase(),
       `best ${category.name.toLowerCase()} software`,
@@ -595,26 +611,38 @@ export const PlanningCategoryDetail: React.FC<PlanningCategoryDetailProps> = ({
           </section>
         )}
 
+
+        {/* Related guides (internal links to indexed articles) */}
+        {RELATED_GUIDES[category.slug] && (
+          <section className="space-y-3">
+            <h3 className="text-lg font-bold text-slate-900 font-display">Related {category.name} Guides</h3>
+            <ul className="space-y-2">
+              {RELATED_GUIDES[category.slug].map(g => (
+                <li key={g.href}>
+                  <a href={g.href} className="text-sm font-semibold text-emerald-700 underline hover:text-emerald-800">{g.label}</a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         {/* Explore Other Planning Categories */}
         <section className="space-y-4">
           <div className="flex items-center justify-between">
             <h3 className="text-lg font-bold text-slate-900 font-display">
               Explore Related Planning Software Categories
             </h3>
-            <button
-              onClick={() => onNavigate('/planning-tools')}
-              className="text-xs font-bold text-emerald-600 hover:text-emerald-700"
-            >
-              View All 22 Categories &rarr;
-            </button>
+            <a href="/planning-tools" className="text-xs font-bold text-emerald-600 hover:text-emerald-700">
+              View All Categories &rarr;
+            </a>
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3">
             {otherCategories.map((c) => (
-              <button
+              <a
                 key={c.id}
-                onClick={() => onNavigate(`/planning-tools/${c.slug}`)}
-                className="p-3 bg-white hover:bg-emerald-50/50 border border-slate-200 hover:border-emerald-500/50 rounded-xl text-left transition group"
+                href={`/planning-tools/${c.slug}`}
+                className="block p-3 bg-white hover:bg-emerald-50/50 border border-slate-200 hover:border-emerald-500/50 rounded-xl text-left transition group"
               >
                 <div className="text-xs font-bold text-slate-800 group-hover:text-emerald-700 line-clamp-1">
                   {c.name}
@@ -622,7 +650,7 @@ export const PlanningCategoryDetail: React.FC<PlanningCategoryDetailProps> = ({
                 <div className="text-[10px] text-emerald-600 font-mono font-bold mt-1">
                   ({c.toolCount})
                 </div>
-              </button>
+              </a>
             ))}
           </div>
         </section>
