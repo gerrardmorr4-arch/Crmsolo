@@ -534,5 +534,505 @@ export const twentyBlogPosts: BlogPost[] = [
       "url": "/blog/pipedrive-pricing-real-estate-agents"
     }
   ]
+},
+{
+  "id": "follow-up-boss-alternatives-real-estate-agents",
+  "slug": "follow-up-boss-alternatives-real-estate-agents",
+  "title": "Follow Up Boss Alternatives for Real Estate Agents: Cheaper, Simpler, or With an IDX Website",
+  "metaTitle": "Follow Up Boss Alternatives for Real Estate Agents (2026)",
+  "metaDescription": "Follow Up Boss alternatives for agents: cheaper, simpler, pipeline-first and IDX options, with December 2026 prices and who should switch.",
+  "excerpt": "Most agents leaving Follow Up Boss want a lower bill, a simpler system, or a website included. Here is the honest shortlist for each reason, with December 2026 prices.",
+  "content": "### Start with why you are leaving\n\nFollow Up Boss is a strong lead-management CRM, especially for teams buying online leads. The usual reasons to look elsewhere are price, complexity, or the missing website. As checked in December 2026, Grow was $69 per user per month billed monthly, or $58 billed annually, and calling was a further $39 per user monthly, or $33 on annual billing. A solo agent who wants calling therefore pays $108 a month month-to-month, or $91 on annual billing, before tax. Pro was $499 a month including 10 users. Confirm the current figure before buying. That pricing suits a team with steady lead flow; it is harder to justify if most business comes from your sphere and past clients. The alternatives below are grouped by problem, not ranked overall.\n\n### If the bill is the problem: Wise Agent and LionDesk\n\n**Wise Agent** is the flat-rate option. December 2026 listings put it at $49 a month flat, or $499 a year, covering up to five team members. An assistant does not add a per-seat charge, and contacts, drip campaigns, reminders, and transaction tracking are built for agents. Texting may cost extra: one December 2026 source listed WiseText at $11 a month plus a one-time $80 fee, so confirm the add-on price.\n\n**LionDesk** is the cheaper starting point, with video email and video texting. December 2026 sources conflict: some list Starter at $25 a month, or $21 billed yearly, others at $30, with Pro+ at $49 and Elite at $99. Check the checkout page and message allowances yourself rather than budgeting from any article.\n\n### If Follow Up Boss feels like overkill: Cloze or HubSpot free\n\n**Cloze** suits a relationship-led business, building contact histories from email, calendar, calls, and texts. December 2026 pricing put Pro at $17 a month billed annually, or $19.99 month-to-month, with business plans from $21 to $42 per user on annual billing. Fuller real estate features sit on the higher Platinum tier, so $17 is not the whole story.\n\n**HubSpot's free CRM** covers up to 2 users and 1,000 contacts, with no time limit reported in December 2026. Paid Starter listed at $20 per seat, with a new-customer promotion of $7 billed annually or $10 month-to-month; budget at $20, because renewal pricing was not clearly published.\n\n### If you want a cleaner pipeline: Pipedrive\n\nPipedrive is a general sales CRM: a visual pipeline, email sync, and automations without lead-routing machinery you may never use. December 2026 sources describe four current plans — Lite $14, Growth $39, Premium $59, Ultimate $79 per seat billed annually — after a 2025 renaming from Essential, Advanced, Professional, and Enterprise. Older guides still show old names and lower prices. Growth is the realistic tier because email sync and automations start there. There is no free plan, only a 14-day trial.\n\n### If you actually need the website: Sierra Interactive or Real Geeks\n\nFollow Up Boss does not include an IDX website, and consolidating bills is expensive. In December 2026, Sierra Interactive Essentials was $359.95 a month billed annually, or $424.95 monthly plus $500 setup, on a 12-month agreement. Real Geeks was $399 a month on a 12-month term plus $500 setup, with IDX feeds at $10 per MLS board monthly. Lofty and BoldTrail, formerly kvCORE, bundle IDX sites but publish no prices, so figures for them are third-party reported, not official.\n\n| Reason for leaving | Look at | December 2026 entry price |\n| --- | --- | --- |\n| Per-seat cost with an assistant | Wise Agent | $49/month flat, up to 5 members |\n| Cheapest real estate CRM with texting | LionDesk | $25–$30/month; sources conflict |\n| Sphere and past-client follow-up | Cloze | $17/month billed annually |\n| Simple visual pipeline | Pipedrive Growth | $39/seat/month billed annually |\n| CRM plus IDX website | Sierra Interactive | $359.95/month billed annually |\n\n### Who should skip switching\n\nStay put if your team routes paid leads daily and uses action plans and smart lists properly. Also skip a move made only for a headline price: export contacts, tags, notes, and email history first, and check what the new system imports cleanly.\n\n### Bottom line\n\nFor a solo agent, Wise Agent is the clearest like-for-like saving, LionDesk is the budget texting option if its current checkout price holds, and Cloze fits a referral business. Pipedrive suits agents who think in pipelines. Only move to an IDX bundle if you genuinely need the website, because that decision multiplies the bill rather than reducing it. Confirm every price on the vendor's own page before buying.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "CRM Comparisons",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "follow up boss alternatives",
+    "follow up boss alternatives real estate",
+    "cheaper than follow up boss"
+  ],
+  "featuredTools": [
+    {
+      "name": "Follow Up Boss pricing guide",
+      "url": "/blog/follow-up-boss-pricing-solo-agents"
+    },
+    {
+      "name": "Follow Up Boss review",
+      "url": "/reviews/followupboss-for-real-estate-agents"
+    },
+    {
+      "name": "Pipedrive vs Follow Up Boss",
+      "url": "/compare/pipedrive-vs-followupboss"
+    }
+  ]
+},
+{
+  "id": "pipedrive-alternatives-real-estate-agents",
+  "slug": "pipedrive-alternatives-real-estate-agents",
+  "title": "Pipedrive Alternatives for Real Estate Agents: When a General Sales CRM Stops Fitting",
+  "metaTitle": "Pipedrive Alternatives for Real Estate Agents (2026)",
+  "metaDescription": "Pipedrive alternatives for real estate agents: free starts, real-estate CRMs and IDX platforms, with December 2026 pricing compared.",
+  "excerpt": "Pipedrive is a clean pipeline tool, but it was not built around listings, sphere follow-up, or IDX websites. Here are the alternatives worth considering, and when to stay.",
+  "content": "### Why agents look beyond Pipedrive\n\nPipedrive's strength is a visual sales pipeline. Its weakness for real estate is that it is a general sales CRM: listings, IDX websites, transaction checklists, and sphere nurture are things you configure or bolt on. If you build workarounds every week, an alternative may fit better.\n\nFirst, a pricing warning. Pipedrive renamed its plans in 2025; December 2026 sources describe Lite $14, Growth $39, Premium $59, and Ultimate $79 per seat billed annually, with monthly billing at $24, $49, $79, and $99. Older articles listing Essential or Advanced at lower prices describe the old lineup. Confirm plan name and price at checkout before buying.\n\nThere is also no free plan. December 2026 sources consistently describe a 14-day free trial with no credit card, then paid seats. And Lite is thinner than the headline suggests: email sync and automations start on Growth, so $39 per seat billed annually is the realistic working price for most agents, not $14.\n\n### If you want to start free: HubSpot or Zoho CRM\n\n**HubSpot's free CRM** covers up to 2 users and 1,000 contacts with no time limit, based on December 2026 reporting, and grows into marketing tools. The trade-off is the paid ladder: Starter listed at $20 per seat, with a new-customer promotion of $7 billed annually or $10 month-to-month, while Sales Hub Professional was $90 per seat billed annually plus a required $1,500 onboarding fee.\n\n**Zoho CRM** is free for up to 3 users, with Standard at $14 per user billed annually, or $20 monthly, and Professional at $23, per December 2026 sources. It is highly customisable, which suits an agent who enjoys shaping workflows — and suits less well if you want real estate workflows ready-made.\n\n### If you want real estate features built in: Wise Agent or LionDesk\n\n**Wise Agent** was listed in December 2026 at $49 a month flat, or $499 a year, for up to five team members. Contacts, drip campaigns, reminders, and transaction tracking are designed for agents, and an assistant does not add a per-seat charge. Check texting costs separately: one source listed WiseText at $11 a month plus a one-time $80 fee.\n\n**LionDesk** leans into communication, with texting, video email, and video texting. December 2026 sources conflict on entry pricing, listing Starter at $25 a month in some places and $30 in others, with Pro+ at $49 and Elite at $99. That conflict is exactly why you should confirm the current plan, message caps, and trial terms on LionDesk's own page before budgeting.\n\n### If lead follow-up is the real job: Follow Up Boss\n\nAgents buying portal or social leads often outgrow a general pipeline because speed-to-lead, routing, and action plans become the daily work. Follow Up Boss Grow was $69 per user monthly, or $58 billed annually, in December 2026, with calling a further $39 monthly or $33 annually. It still does not include an IDX website.\n\n| What you need instead | Alternative | December 2026 entry price |\n| --- | --- | --- |\n| A free start | HubSpot free / Zoho free | $0, with user and contact caps |\n| Customisation on a budget | Zoho CRM Standard | $14/user/month billed annually |\n| Real estate workflows, flat rate | Wise Agent | $49/month flat, up to 5 members |\n| Texting and video follow-up | LionDesk | $25–$30/month; sources conflict |\n| Paid-lead routing and action plans | Follow Up Boss Grow | $69/user/month, calling extra |\n\n### Who should skip switching\n\nStay with Pipedrive if your pipeline is the centre of your day and your setup already works; migrating habits and automations is where switches stall. Also be honest about IDX: none of the cheaper alternatives includes an IDX website, so if that is the real gap you are shopping around $360 to $399 a month on annual or 12-month terms as of December 2026, not $14 to $49.\n\n### Bottom line\n\nChoose HubSpot or Zoho to start free, Wise Agent for flat-rate real estate basics, LionDesk for budget texting and video, and Follow Up Boss when paid leads justify it. Keep Pipedrive if a clean pipeline is genuinely all you need. Whichever way you go, confirm current pricing before buying, especially where older Pipedrive plan names still circulate.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "CRM Comparisons",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "pipedrive alternatives real estate",
+    "pipedrive alternative for realtors",
+    "crm like pipedrive for real estate"
+  ],
+  "featuredTools": [
+    {
+      "name": "Pipedrive pricing guide",
+      "url": "/blog/pipedrive-pricing-real-estate-agents"
+    },
+    {
+      "name": "Pipedrive review",
+      "url": "/reviews/pipedrive-for-real-estate-agents"
+    },
+    {
+      "name": "Best free CRM for real estate agents",
+      "url": "/blog/best-free-crm-real-estate-agents"
+    }
+  ]
+},
+{
+  "id": "hubspot-vs-pipedrive-real-estate-agents",
+  "slug": "hubspot-vs-pipedrive-real-estate-agents",
+  "title": "HubSpot vs Pipedrive for Real Estate Agents: Free Platform or Focused Pipeline?",
+  "metaTitle": "HubSpot vs Pipedrive for Real Estate Agents (2026)",
+  "metaDescription": "HubSpot vs Pipedrive for real estate agents: free platform or focused pipeline? December 2026 pricing, limits and who each suits.",
+  "excerpt": "HubSpot starts free and grows into a marketing platform; Pipedrive charges from day 15 and stays focused on the pipeline. The right pick depends on how you win business.",
+  "content": "### The short answer\n\nHubSpot is a platform where contacts, deals, email marketing, and forms share one database, and it starts free. Pipedrive is a focused sales pipeline where deals move across stages and activities prompt the next step. HubSpot usually wins at the very start; Pipedrive often wins once you are paying anyway and want sequences without HubSpot's higher tiers.\n\nNeither is built specifically for real estate. Neither includes an IDX website, MLS listing tools, or transaction management as standard. You are choosing a general CRM and adapting it, so the decision is about workflow and pricing shape, not real estate features.\n\n### Free plan: HubSpot has one, Pipedrive does not\n\nDecember 2026 sources describe HubSpot's free CRM as covering up to 2 users and 1,000 contacts, with no time limit and no credit card. Other records are capped and branding appears on some tools, but for a sphere list under 1,000 it is a workable system.\n\nPipedrive has no free plan. It offers a 14-day free trial with no credit card, according to December 2026 sources, and then charges per seat. If your budget is genuinely zero this quarter, this comparison is already decided.\n\n### Pricing as you grow\n\nHubSpot Starter listed at $20 per seat in December 2026, with a new-customer promotion of $7 billed annually or $10 month-to-month; budget at $20, as renewal pricing was not clearly published. The steep step is Sales Hub Professional: $90 per seat billed annually, or $100 monthly, plus a required $1,500 onboarding fee, where sequences and fuller automation live.\n\nPipedrive renamed its plans in 2025. December 2026 sources list Lite at $14, Growth at $39, Premium at $59, and Ultimate at $79 per seat per month billed annually, with monthly billing higher. Older guides quoting Essential or Advanced describe the previous lineup, so check which plan names you are being sold. Growth is the realistic tier for most agents because email sync, automations, and sequences start there; Lite has no email sync or automations according to recent comparisons.\n\n| Question | HubSpot | Pipedrive |\n| --- | --- | --- |\n| Free plan | Yes: 2 users, 1,000 contacts | No: 14-day trial |\n| First paid step, Dec 2026 | Starter $20/seat list; $7–$10 promo | Lite $14/seat billed annually |\n| Realistic working tier | Starter, then a jump to Professional | Growth $39/seat billed annually |\n| Automation depth | Limited on Starter; fuller on Professional | Automations and sequences on Growth |\n| Marketing tools | Forms, email, landing pages in one platform | Sales-focused; marketing is an add-on area |\n| IDX website | No | No |\n\n### Workflow fit for agents\n\nChoose HubSpot if your growth plan is content, lead magnets, open-house forms, and email nurture feeding one database. Accept that serious sales automation may later force the Professional decision, onboarding fee included.\n\nChoose Pipedrive if your day is working buyers and sellers through stages. Email sequences and automations at the Growth price are the practical advantage; comparable HubSpot automation sits higher up its ladder. Marketing lives elsewhere, and every seat pays after the trial.\n\nA three-person example shows the shape. On Pipedrive Growth billed annually, three seats are $117 a month. On HubSpot, three Starter seats at list price are $60 a month, but with more restricted automation; three Professional seats billed annually are $270 a month plus $1,500 onboarding in year one. Those are December 2026 list figures before tax, and promotions can change the first year, so confirm before buying.\n\n### Who should skip both\n\nSkip both if you need built-in texting and calling, ready-made real estate drip campaigns, or an IDX website; Wise Agent, listed at $49 a month flat in December 2026, or Follow Up Boss will fit better. Also skip HubSpot free if your list already exceeds 1,000 contacts.\n\n### Bottom line\n\nStart on HubSpot free if you are solo, under the contact cap, and building a marketing-led database. Pay for Pipedrive Growth if pipeline discipline and email sequences are the job and you want predictable per-seat pricing. Revisit the choice when you add a third person or hit a limit, because that is when the pricing shapes diverge. Confirm current prices on each vendor's page before committing.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "Platform Comparisons",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "hubspot vs pipedrive real estate",
+    "hubspot or pipedrive for realtors",
+    "pipedrive vs hubspot pricing"
+  ],
+  "featuredTools": [
+    {
+      "name": "HubSpot review",
+      "url": "/reviews/hubspot-crm-for-solo-real-estate"
+    },
+    {
+      "name": "Pipedrive review",
+      "url": "/reviews/pipedrive-for-real-estate-agents"
+    },
+    {
+      "name": "Compare CRMs",
+      "url": "/compare"
+    }
+  ]
+},
+{
+  "id": "best-real-estate-crm-with-texting",
+  "slug": "best-real-estate-crm-with-texting",
+  "title": "Best Real Estate CRM With Texting: What to Check Before the Headline Price",
+  "metaTitle": "Best Real Estate CRM With Texting (2026)",
+  "metaDescription": "Best real estate CRM with texting: add-ons, caps, usage fees and consent checks behind the headline price, December 2026.",
+  "excerpt": "Texting is where CRM pricing gets slippery: add-ons, message caps, and usage fees hide behind the headline. Here is how the main options compare in December 2026.",
+  "content": "### Texting is a feature with fine print\n\nA CRM that texts is not one thing: one-to-one texting, bulk texting, automated drip-campaign texts, video texting, and AI lead replies are bundled, capped, and priced differently. Decide which you will use weekly, because paying for bulk and AI tools to send five personal texts a day is waste.\n\nConsent matters just as much. Texting requires proper permission and opt-out handling, and brokerage and local rules may add requirements. Consent status should be visible on the contact record; treat any tool encouraging blasts to purchased lists as a liability.\n\n### LionDesk: budget texting and video\n\nLionDesk built its name on video email and video texting, alongside drip campaigns. December 2026 sources conflict on price: some list Starter at $25 a month, or $21 billed yearly, with Pro+ at $49 and Elite at $99; others list Starter at $30. Message allowances also vary between guides, so confirm plan, caps, and trial terms on LionDesk's checkout page before budgeting.\n\nFor a solo agent who wants personal video follow-up without a large bill, LionDesk remains the budget name to check first, provided the current caps fit your volume.\n\n### Follow Up Boss: texting inside lead management\n\nFollow Up Boss is the team lead-management option, with action plans that can combine calls, emails, and texts. December 2026 pricing put Grow at $69 per user per month billed monthly, or $58 billed annually, with calling as a $39 per user monthly add-on, or $33 annually. Pro, at $499 a month including 10 users, was described as including unlimited calling and texting. Read that carefully: a solo agent on Grow should confirm exactly which calling and texting features are included versus added on, because the solo total with calling was $108 a month month-to-month, or $91 billed annually, before tax.\n\n### Wise Agent: flat rate, texting as an add-on\n\nWise Agent was listed in December 2026 at $49 a month flat, or $499 a year, for up to five team members. That flat rate is attractive, but texting has historically been priced separately: one December 2026 source listed WiseText at $11 a month plus a one-time $80 fee. If that still applies, your real starting point is closer to $60 a month plus the setup fee. Confirm current add-on pricing before comparing it with tools that bundle texting.\n\n### GoHighLevel and the IDX platforms: usage and bundles\n\nGoHighLevel starts at $97 a month for Starter with unlimited users, according to December 2026 sources, but phone numbers, SMS, email, and some AI features are billed by usage. It suits an agent who will build automations and missed-call text-back workflows; it is not real-estate-specific, and setup time is part of the cost.\n\nSierra Interactive, Real Geeks, Lofty, and BoldTrail bundle texting into IDX platforms. Sierra Essentials was $359.95 a month billed annually in December 2026 and Real Geeks $399 a month on a 12-month term plus $500 setup; Lofty and BoldTrail publish no prices. Buying an IDX platform mainly for texting is overpaying.\n\n| Option | Texting angle | December 2026 entry price |\n| --- | --- | --- |\n| LionDesk | Video texting, budget entry | $25–$30/month; sources conflict |\n| Wise Agent | Add-on texting, flat CRM rate | $49/month plus texting add-on |\n| Follow Up Boss Grow | Action-plan follow-up for leads | $69/user/month; calling extra |\n| GoHighLevel | Automation and text-back, usage-billed | $97/month plus usage |\n| Sierra Interactive | Texting inside an IDX platform | $359.95/month billed annually |\n\n### Questions to ask before buying\n\nAsk what number texts send from, whether replies land in the contact timeline, what the cap and overage costs are, whether automated texts stop on reply, and how opt-outs are recorded. Then run your real volume through the pricing.\n\n### Who should skip a texting CRM\n\nSkip paying for texting features if your clients prefer email and calls, if your brokerage already provides a compliant texting tool, or if your list has no documented consent to text. In those cases a simpler CRM and your existing phone habits will serve you better than an unused add-on.\n\n### Bottom line\n\nCheck LionDesk first for budget video texting, Follow Up Boss if texting is part of team lead follow-up, Wise Agent if flat-rate pricing matters and the texting add-on still fits, and GoHighLevel if you will build the automations yourself. Confirm caps, add-ons, and current prices before buying, because December 2026 sources already disagree on the cheapest option.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "Features & Workflows",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "best real estate crm with texting",
+    "real estate crm texting",
+    "crm with sms for realtors"
+  ],
+  "featuredTools": [
+    {
+      "name": "Follow Up Boss review",
+      "url": "/reviews/followupboss-for-real-estate-agents"
+    },
+    {
+      "name": "CRM directory",
+      "url": "/directory"
+    },
+    {
+      "name": "Compare CRMs",
+      "url": "/compare"
+    }
+  ]
+},
+{
+  "id": "best-real-estate-crm-with-idx-website",
+  "slug": "best-real-estate-crm-with-idx-website",
+  "title": "Best Real Estate CRM With an IDX Website: Published Prices vs Quote-Only Platforms",
+  "metaTitle": "Best Real Estate CRM With IDX Website (2026)",
+  "metaDescription": "Best real estate CRM with an IDX website: published prices vs quote-only platforms, contracts and traffic reality, December 2026.",
+  "excerpt": "An IDX website plus CRM in one bill sounds simple, but entry prices start around $360 a month and half the market will not publish a price. Here is the honest comparison.",
+  "content": "### What you are actually buying\n\nA CRM with an IDX website bundles a property search site fed by your MLS, lead capture, and a CRM, with saved searches visible on the contact record. You are no longer buying a $49 CRM: as of December 2026, published entry prices started around $360 to $399 a month, usually on a 12-month agreement, before setup, extra feeds, and advertising.\n\nThe platform does not include traffic. An IDX site with no visitors generates no leads, so budget for how people will find it.\n\n### Sierra Interactive: published price, 12-month term\n\nSierra Interactive is the clearest published-price option. December 2026 sources listed Essentials, for one user, at $359.95 a month billed annually, or $424.95 monthly plus $500 setup, with Growth for five users at $599.95 billed annually, all on 12-month agreements with one MLS feed included. Some November 2026 sources listed a $299.95 Starter tier that December listings did not consistently show, so confirm the current lineup.\n\n### Real Geeks: published price, setup fee, per-board feeds\n\nReal Geeks was listed in December 2026 at $399 a month on a 12-month term, $599 on six months, or $333 billed annually, plus $500 setup, including two users. IDX feeds were $10 per MLS board monthly, which matters across multiple MLSs: the headline is not the final price.\n\n### Lofty and BoldTrail: complete platforms, no published price\n\nLofty, formerly Chime, combines an IDX website, CRM, marketing automation, and AI follow-up. It does not publish plan prices; December 2026 sources describe its packages as request-pricing, with third-party reports around $449 a month for an agent plan — reported, not official. An AI Sales Agent add-on was reported as free for up to 10 leads, then $60 a month for 200 leads.\n\nBoldTrail, formerly kvCORE, is often provided through a brokerage. It publishes no price; third-party estimates in late 2026 ranged roughly $499 to $999 a month depending on team size. If your brokerage offers it, ask what you pay through them and what happens to your data if you leave.\n\n| Platform | IDX website | December 2026 price | Terms to check |\n| --- | --- | --- | --- |\n| Sierra Interactive | Yes, 1 MLS feed included | Essentials $359.95/month billed annually | 12-month agreement; setup on monthly billing |\n| Real Geeks | Yes, feeds $10/board/month | $399/month on 12-month term | $500 setup; extra users and boards |\n| Lofty | Yes | Quote only; about $449 reported | Add-ons, lead-gen fees, contract length |\n| BoldTrail (kvCORE) | Yes | Quote only; estimates vary widely | Brokerage terms, data ownership on exit |\n\n### Questions that decide whether the bundle is worth it\n\nAsk which MLS boards are included, what extra feeds cost, whether the domain and content are yours, and what happens to contacts and the website if you cancel. Ask about auto-renewal, renewal price increases, and how portal and social leads enter the CRM.\n\n### Who should skip the bundle\n\nSkip it if most of your business is sphere and referral based, if your brokerage already provides an IDX site, or if you have no plan to drive traffic to the site. In those cases a standalone CRM at $49 to $69 a month, such as Wise Agent or Follow Up Boss Grow at December 2026 prices, plus your existing website, is the financially honest setup. The bundle earns its price when website leads are a real, measured part of your pipeline. Before signing, write down how many website leads you received in the last six months, where they came from, and what a closed deal from that source was worth. If you cannot answer those questions from your own numbers, a 12-month platform contract is a guess, and a cheaper CRM plus a simple website is the safer place to gather the evidence first.\n\n### Bottom line\n\nSierra Interactive and Real Geeks are the easiest to compare because they publish prices; Lofty and BoldTrail require a sales conversation and a written quote. Whichever you consider, get the full first-year cost in writing, including setup, MLS feeds, extra users, and add-ons, and confirm current pricing before signing a 12-month agreement.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "Features & Workflows",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "best real estate crm with idx website",
+    "crm with idx website",
+    "idx website crm for agents"
+  ],
+  "featuredTools": [
+    {
+      "name": "CRM directory",
+      "url": "/directory"
+    },
+    {
+      "name": "Compare CRMs",
+      "url": "/compare"
+    },
+    {
+      "name": "Follow Up Boss pricing guide",
+      "url": "/blog/follow-up-boss-pricing-solo-agents"
+    }
+  ]
+},
+{
+  "id": "liondesk-pricing-and-availability",
+  "slug": "liondesk-pricing-and-availability",
+  "title": "LionDesk Pricing and Availability: Can You Still Buy It in 2026?",
+  "metaTitle": "LionDesk Pricing 2026: Availability and Shutdown Explained",
+  "metaDescription": "LionDesk pricing and availability in 2026: the Lone Wolf wind-down, historical tiers, and what new buyers should do instead.",
+  "excerpt": "LionDesk was wound down in 2025, yet old prices still appear online. Here is the availability conflict, the historical cost, and what solo agents should do instead.",
+  "content": "### The short answer: do not budget for LionDesk\n\nIf you are searching for LionDesk pricing in December 2026, the important fact is not a monthly figure. It is availability. LionDesk's owner, Lone Wolf Technologies, announced in May 2025 that it would wind LionDesk down. The platform stayed operational through September 2025 to give customers time to move, and existing users were directed toward Lone Wolf Relationships, the company's newer contact-management CRM. New LionDesk signups are therefore not a normal buying option for a solo agent starting today.\n\n### What LionDesk used to cost\n\nHistorical listings do not even agree with each other, which is another reason not to quote one number as live pricing. Depending on the source and the date it captured, LionDesk's entry tier appears around $25 to $39 per month, its middle tier around $49 to $69, and its top tier around $79 to $99, with annual billing usually shown lower than monthly billing. The plans were generally organised around email, text, and video-text volume rather than simply charging for every seat, and features such as drip campaigns were part of the appeal for budget-conscious agents.\n\n### What replaced it, and what that may cost\n\nLone Wolf Relationships is the named successor. Public reporting describes it as a simpler contact manager with email drafting, automated workflows, templates, and texting options, sometimes sold as part of a wider Lone Wolf bundle. The difficulty for price comparison is that clear standalone dollar pricing is not consistently published. Some third-party sources report figures starting around $25 to $30 per month, while other pages describe a free trial without listing a price, or point buyers toward a bundle or sales conversation.\n\nThat range should be treated as a prompt for questions, not as a quote. Ask whether Relationships is available on its own in your market, what one user pays after any introductory period, whether texting is included or sold through an add-on, what contact or message limits apply, and whether the price depends on buying other Lone Wolf products. Also ask what happens to tags, notes, drip campaigns, templates, and transaction records if your data was migrated from LionDesk.\n\n### The real solo-agent cost now\n\nFor a new solo agent, the real LionDesk cost is not $25, $49, or $99 a month. It is the cost of choosing the wrong starting point: time spent researching a discontinued tool, possible confusion from stale listings, and the risk of importing contacts into a system you then have to leave. If you are a former LionDesk user, the practical cost is migration work. Contacts may need cleaning, duplicate records removed, tags remapped, email templates rebuilt, and follow-up sequences recreated in the next CRM. That work is easy to underestimate because the subscription line item looks small.\n\nBudget instead for an active CRM you can evaluate properly. Start with our [best free CRM for real estate agents](/blog/best-free-crm-real-estate-agents) guide if cash is tight, or compare active paid options in the [CRM directory](/directory) and on the [compare page](/compare). If calling and lead follow-up are central to your business, read the [Follow Up Boss pricing breakdown](/blog/follow-up-boss-pricing-solo-agents) before assuming a cheaper historical LionDesk tier would have covered the same job.\n\n### Contracts, add-ons, and questions to ask\n\nBecause LionDesk itself is discontinued, contract questions now belong to the successor or replacement you are considering. Do not accept a bundle price without separating the CRM cost from other software. Confirm the initial term, renewal price, cancellation notice, data-export process, texting registration fees, message overages, extra-user charges, and whether onboarding or data migration costs extra. Get the answer in writing, especially if a salesperson quotes a figure that differs from a public page.\n\n### Who should skip LionDesk\n\nEvery new buyer should skip LionDesk as a purchase, because availability is the problem. Former users should also avoid rebuilding their business around old LionDesk workflows until they have confirmed what carried into Relationships and what did not. Agents who need an IDX website, a built-in dialer, advanced lead routing, or a large integration library should compare active platforms built for those jobs rather than trying to recreate them around a discontinued base.\n\n### Bottom line\n\nLionDesk pricing pages still circulating in 2026 are best read as history. Lone Wolf wound the product down during 2025, kept it running through September 2025 for migration, and pointed users to Relationships. If Relationships interests you, obtain a current written quote for one user, including texting and renewal terms. Otherwise, spend your evaluation time on CRMs that are actively sold and supported, and confirm every price again before you buy.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "Pricing & Costs",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "LionDesk pricing",
+    "is LionDesk still available",
+    "LionDesk alternatives for solo agents"
+  ],
+  "featuredTools": [
+    {
+      "name": "Best Free CRM for Real Estate Agents",
+      "url": "/blog/best-free-crm-real-estate-agents"
+    },
+    {
+      "name": "CRM Directory",
+      "url": "/directory"
+    },
+    {
+      "name": "Compare CRMs",
+      "url": "/compare"
+    },
+    {
+      "name": "Follow Up Boss Pricing for Solo Agents",
+      "url": "/blog/follow-up-boss-pricing-solo-agents"
+    }
+  ]
+},
+{
+  "id": "wise-agent-pricing-real-estate-agents",
+  "slug": "wise-agent-pricing-real-estate-agents",
+  "title": "Wise Agent Pricing: What a Solo Real Estate Agent Really Pays",
+  "metaTitle": "Wise Agent Pricing 2026: $49 CRM, WiseText and Add-Ons",
+  "metaDescription": "Wise Agent is $49 a month or $499 a year, but WiseText, extra logins and WiseSocial change the bill. Here is the real solo-agent cost for 2026.",
+  "excerpt": "Wise Agent is $49 a month or $499 a year, but WiseText, extra logins and WiseSocial change the bill. Here is the real solo-agent cost for 2026.",
+  "content": "### The short answer\n\nWise Agent is one of the simpler real estate CRM price lists to understand. As checked in December 2026, the core CRM costs **$49 per month billed monthly, or $499 per year billed annually**, which the pricing page presents as about $42 per month. A second plan, **CRM + WiseSocial, costs $69 per month or $699 per year**, presented as about $59 per month on annual billing. WiseSocial adds automated listing posts and branded listing content for social media. Confirm the current figure before you buy, because vendor pricing and add-on terms can change.\n\nFor a solo agent, the headline is genuinely useful: the core price is flat rather than a per-seat charge that rises with every helper you add. The plan covers up to five team members, but they share one login. That detail matters. A solo agent working alone may never care. An agent with an assistant who needs separate permissions, or a small team that wants individual accountability, will need to price the extra-login add-on rather than assuming five people means five independent accounts.\n\n### What the $49 plan includes\n\nWise Agent is built specifically for real estate rather than adapted from a general sales pipeline. The core offer is centred on contact management, drip campaigns, transaction management, landing pages, lead assignment, and follow-up organisation. Public pricing material also refers to onboarding being included and a 14-day free trial. There is no setup fee listed for the base CRM, which keeps the first payment predictable for a new agent.\n\n### WiseText and the other add-ons\n\n**WiseText SMS is listed at $11 per month**, with a **one-time $80 registration fee**. Public pricing summaries describe the monthly add-on as including 1,000 texting credits. An AI texting bot has also been reported at **$1.50 per conversation** and requires WiseText; confirm how a conversation is counted, what limits apply, and whether that feature is available on your account before relying on it. Other add-ons include $20 per month for an extra login or each extra batch of five members, and $5 per month for an extra landing page or more lead-enhancement credits.\n\n### The real solo-agent cost\n\nA solo agent using only the core CRM pays **$588 over twelve monthly payments**, or **$499 on annual billing**. Add WiseText on monthly billing and the recurring bill becomes **$60 per month**, plus the $80 registration fee, for a first-year total of **$800** before tax. On annual CRM billing, $499 plus twelve months of WiseText at $132 plus the $80 registration fee gives **$711 in year one**, again before tax and before any AI conversation charges.\n\nChoose CRM + WiseSocial instead and the base rises to **$69 per month or $699 per year**. Add WiseText and you are at **$80 per month** on monthly billing, plus the $80 registration fee. Compare that total with active alternatives in our [CRM directory](/directory) or on the [compare page](/compare), and read the [Follow Up Boss pricing guide](/blog/follow-up-boss-pricing-solo-agents) if built-in calling is the feature pulling you elsewhere.\n\n### Contract and cancellation points\n\nWise Agent's appeal includes month-to-month billing on the monthly plan, so a solo agent does not need to commit to a year to get started. Annual billing saves money, but only choose it after the trial if you are confident the workflow fits. Check whether the trial converts automatically, how cancellation must be requested, how much notice is required, and whether any part of an annual payment is refundable. Those details matter more than the small difference between monthly and annual billing if you are still deciding between CRMs.\n\n### Who should skip Wise Agent\n\nSkip it, or at least pause, if you need a sophisticated built-in dialer as the centre of your prospecting, a large IDX website and paid lead-generation platform, or separate logins for several people without paying extra. Also reconsider if you expect heavy texting volume: price the credits, registration, compliance requirements, and any AI conversation fees against the number of conversations you realistically plan to run. Agents who mainly need a free starting point should first read our [best free CRM guide](/blog/best-free-crm-real-estate-agents).\n\n### Bottom line\n\nWise Agent's $49 headline is broadly honest for a solo agent who needs a real estate CRM without texting. With WiseText, plan on $60 a month plus $80 upfront, or $711 in the first year on annual CRM billing. That is still a manageable solo-agent budget, provided the shared-login model and add-on structure fit how you work. Use the trial, confirm the add-ons in writing, and check the price again before you buy.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "Pricing & Costs",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "Wise Agent pricing",
+    "Wise Agent CRM cost",
+    "WiseText pricing"
+  ],
+  "featuredTools": [
+    {
+      "name": "Follow Up Boss Pricing for Solo Agents",
+      "url": "/blog/follow-up-boss-pricing-solo-agents"
+    },
+    {
+      "name": "Best Free CRM for Real Estate Agents",
+      "url": "/blog/best-free-crm-real-estate-agents"
+    },
+    {
+      "name": "CRM Directory",
+      "url": "/directory"
+    },
+    {
+      "name": "Compare CRMs",
+      "url": "/compare"
+    }
+  ]
+},
+{
+  "id": "real-geeks-pricing-real-estate-agents",
+  "slug": "real-geeks-pricing-real-estate-agents",
+  "title": "Real Geeks Pricing: What a Solo Real Estate Agent Really Pays",
+  "metaTitle": "Real Geeks Pricing 2026: $399 Platform and $500 Setup",
+  "metaDescription": "Real Geeks is $399 a month plus $500 setup for an IDX website and CRM. Here is the first-year solo cost, lead packages, contract terms and who should skip it.",
+  "excerpt": "Real Geeks is $399 a month plus $500 setup for an IDX website and CRM. Here is the first-year solo cost, lead packages, contract terms and who should skip it.",
+  "content": "### The short answer\n\nReal Geeks is not priced like a basic CRM, because it is not selling only a CRM. As checked in December 2026, the **Real Geeks Platform costs $399 per month plus a one-time $500 setup fee**, with **two users included**. The bundle combines an IDX property-search website, a lead-management CRM, calling and texting tools, email automation, landing pages, home-valuation and market-report tools, and marketing features. Confirm the current figure and term before you buy, because the monthly price depends on the commitment you choose.\n\nThat term point needs care. December 2026 pricing summaries describe **$399 per month on a 12-month term**, with a higher figure reported for a six-month term and a lower monthly figure reported for an annual term. Before signing, ask Real Geeks to state in writing which term you are buying, how much is charged upfront, when the price can change, and what cancellation would cost. Do not compare the $399 headline with a month-to-month CRM until you understand that commitment.\n\n### What is included for a solo agent\n\nFor one agent, the included second user could suit an assistant or transaction coordinator, but you are still paying for a platform designed to generate and manage website leads. The IDX website is central to the value: live MLS listings, property search, landing pages, a custom domain, local area pages, and lead-capture tools feed contacts into the CRM. Inside the CRM, the published offer includes a dialer, calling, texting, email, video, drip marketing, lead routing, live chat, and integrations.\n\n### Add-ons that change the bill\n\nExtra users are priced in bands. Published December 2026 figures list **$25 per user per month for users three to ten**, then lower per-user rates for larger teams. A solo agent should not need those at the start. IDX feeds have been listed at **$10 per MLS board per month**, so confirm whether your board is included, what your MLS charges separately, and whether additional boards would add cost.\n\nThe larger add-ons are managed lead packages. Public pricing summaries list a **Social package at $299 per month** for Facebook and Instagram listing ads, a **Search package at $599 per month** for Google and Bing property-search ads, and a **Seller package at $599 per month** for home-valuation advertising. Geek AI text follow-up has been listed at **$49 per month** unless a lead package is purchased.\n\n### The real first-year solo cost\n\nOn the $399 monthly figure, a solo agent pays **$500 setup plus twelve months at $399, which is $5,288 in year one**, before tax, MLS-related charges, lead packages, and optional design work. After setup, the platform alone is **$4,788 per year** at that monthly rate. Add the Social lead package for a full year and the first-year total rises by **$3,588**, before considering whether the package term matches the platform term. Add a $599 Search or Seller package and the increase is **$7,188 over twelve months**.\n\nJudge Real Geeks as a lead-generation and website investment, not a contact database. Compare it in the [CRM directory](/directory) and on the [compare page](/compare); if you mainly need follow-up for leads you already have, read the [Follow Up Boss pricing breakdown](/blog/follow-up-boss-pricing-solo-agents) first.\n\n### Contract terms to check\n\nReal Geeks has not positioned itself as a casual month-to-month trial product. Public terms summaries describe an initial commitment term, fees that are non-refundable, renewal after the initial term until cancelled, possible price changes after that term, and an early-cancellation buyout equal to **two full monthly payments**. At $399 a month, that buyout figure would be $798, but your actual amount depends on your contracted rate and add-ons. Confirm the exact clause in the agreement you are offered.\n\n### Who should skip Real Geeks\n\nSkip Real Geeks if you are a new solo agent without a marketing budget, if you do not plan to send traffic to an IDX site, or if a twelve-month platform commitment would strain cash flow. Also skip it if your brokerage already provides a strong website and CRM that you are required to use. The platform makes more sense for an agent who will actively work website leads, use the dialer and automation, and judge the spend against closings rather than software features.\n\n### Bottom line\n\nReal Geeks at $399 a month plus $500 setup is a serious first-year commitment of $5,288 before lead packages. It can be rational for a solo agent building a website-led lead pipeline, but it is overkill as a simple sphere CRM. Confirm the term, buyout, MLS charges, domain ownership, and data-export rules in writing before you buy.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "Pricing & Costs",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "Real Geeks pricing",
+    "Real Geeks cost for solo agents",
+    "Real Geeks setup fee"
+  ],
+  "featuredTools": [
+    {
+      "name": "Follow Up Boss Pricing for Solo Agents",
+      "url": "/blog/follow-up-boss-pricing-solo-agents"
+    },
+    {
+      "name": "Best Free CRM for Real Estate Agents",
+      "url": "/blog/best-free-crm-real-estate-agents"
+    },
+    {
+      "name": "CRM Directory",
+      "url": "/directory"
+    },
+    {
+      "name": "Compare CRMs",
+      "url": "/compare"
+    }
+  ]
+},
+{
+  "id": "streak-crm-pricing-real-estate-agents",
+  "slug": "streak-crm-pricing-real-estate-agents",
+  "title": "Streak CRM Pricing for Real Estate Agents: The Solo-Agent Cost",
+  "metaTitle": "Streak CRM Pricing 2026: Pro, Pro+ and Gmail Costs",
+  "metaDescription": "Streak Pro is $49 per user monthly billed annually, but automations start on Pro+. Here is what a solo real estate agent really pays and who should skip it.",
+  "excerpt": "Streak Pro is $49 per user monthly billed annually, but automations start on Pro+. Here is what a solo real estate agent really pays and who should skip it.",
+  "content": "### The short answer\n\nStreak is a CRM that lives inside Gmail. As checked in December 2026, its paid plans are **Pro at $49 per user per month billed annually or $59 billed monthly**, **Pro+ at $69 billed annually or $89 billed monthly**, and **Enterprise at $129 billed annually or $159 billed monthly**. Prices are listed in US dollars. There is also a free plan, but it is mainly a set of Gmail email tools rather than a full CRM. Confirm the current price before you buy, especially if you are choosing between annual and monthly billing.\n\nFor a solo real estate agent, the attraction is obvious: your pipeline, contacts, and email history sit beside the inbox where much of your client communication already happens. There is no separate CRM tab to remember to open. The trade-off is equally clear. Streak is a general-purpose Gmail CRM, not a real estate platform with an IDX website, property-search lead capture, transaction management built around closings, or a native real estate texting system. Price it as an inbox pipeline, not as an all-in-one brokerage tool.\n\n### What the free plan does and does not do\n\nStreak's free plan includes email and link tracking, snippets, a limited mail-merge allowance described as 50 sends per day, shareable email-thread links, and a thread splitter. It does not provide the CRM pipelines that most agents mean when they say they need a CRM. Do not plan a buyer and seller pipeline around the free tier unless you have checked exactly which pipeline features are available on your account.\n\n### Pro versus Pro+: the decision that matters\n\n**Pro** is the entry paid CRM. Published plan details include unlimited contacts, pipelines, and records, shared pipelines, custom fields, tasks, mail merge with follow-ups, standard reporting dashboards, basic permissions, standard API access, and **20 AI credits per user per month**.\n\n**Pro+** is where automations, Zapier and direct integrations, webhooks, advanced reporting, archived users, priority support, and **150 AI credits per user per month** appear. That gap matters. If your reason for buying Streak is to connect lead sources, trigger follow-up steps automatically, or sync other tools without manual copying, Pro may not be enough. In that case, your real starting price is $69 per month on annual billing, not $49. Most solo agents will not need Enterprise.\n\n### The real solo-agent cost\n\nOne agent on Pro pays **$588 per year on annual billing**, or **$708 over twelve monthly payments**. Pro+ costs **$828 per year billed annually**, or **$1,068 on monthly billing**. Enterprise is **$1,548 per year billed annually** for one user, which is difficult to justify for a solo practice unless a brokerage or team requirement drives it.\n\nThose figures cover Streak only. Paid Google Workspace, texting, an IDX website, a dialer, e-signature, or transaction software cost extra, and mail merge remains subject to Google sending limits for your account type. Compare the full stack in the [CRM directory](/directory) and on the [compare page](/compare).\n\nRead our [Streak for real estate agents review](/reviews/streak-for-real-estate-agents) for the workflow fit, then compare the total stack cost in the [CRM directory](/directory) and on the [compare page](/compare). If your main need is calling new leads quickly, the [Follow Up Boss pricing guide](/blog/follow-up-boss-pricing-solo-agents) shows how a real estate-specific follow-up tool prices that job.\n\n### Contracts and seat rules\n\nStreak pricing is per user, and every person who needs access should be counted as a paid seat on the relevant plan. A solo agent with an assistant may therefore pay for two users, even if the assistant only updates records part-time. Confirm whether there is any view-only or limited seat, whether all users must be on the same plan, and how archived users are treated on the tier you choose.\n\n### Who should skip Streak\n\nSkip Streak if you use Outlook as your main mailbox, because the product is built for Gmail and Google Workspace. Skip it if you want IDX lead capture, property alerts, built-in texting, or transaction checklists inside the same subscription. Also reconsider if your follow-up depends on automations but your budget only stretches to Pro; buying the lower tier and then working around missing integrations can cost more time than choosing a different CRM.\n\n### Bottom line\n\nStreak Pro at $49 per user per month billed annually is a credible solo-agent price for a pipeline inside Gmail. Pro+ at $69 is the realistic tier if automations and integrations are essential. The value depends on whether inbox-centred organisation solves your main problem. If it does, start monthly, confirm seat and export rules, and check the price again before you buy.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "Pricing & Costs",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "Streak CRM pricing",
+    "Streak for real estate agents",
+    "Streak Pro cost"
+  ],
+  "featuredTools": [
+    {
+      "name": "Streak for Real Estate Agents Review",
+      "url": "/reviews/streak-for-real-estate-agents"
+    },
+    {
+      "name": "Best Free CRM for Real Estate Agents",
+      "url": "/blog/best-free-crm-real-estate-agents"
+    },
+    {
+      "name": "Follow Up Boss Pricing for Solo Agents",
+      "url": "/blog/follow-up-boss-pricing-solo-agents"
+    },
+    {
+      "name": "Compare CRMs",
+      "url": "/compare"
+    }
+  ]
+},
+{
+  "id": "zoho-crm-pricing-real-estate-agents",
+  "slug": "zoho-crm-pricing-real-estate-agents",
+  "title": "Zoho CRM Pricing for Real Estate Agents: The Solo-Agent Cost",
+  "metaTitle": "Zoho CRM Pricing 2026: Free, Standard and Professional",
+  "metaDescription": "Zoho CRM pricing for real estate agents: free tier, Standard and Professional costs, setup time and missing real-estate features.",
+  "excerpt": "Zoho CRM starts free for up to three users, with Standard at $14 and Professional at $23 per user billed annually. Here is the real solo-agent cost and setup trade-off.",
+  "content": "### The short answer\n\nZoho CRM is one of the lowest-priced paid CRMs a solo real estate agent can consider, provided you are willing to adapt a general sales system to real estate work. As checked in December 2026, Zoho lists a **Free edition for up to three users**, then **Standard at $14 per user per month billed annually or $20 billed monthly**, **Professional at $23 billed annually or $35 billed monthly**, **Enterprise at $40 billed annually or $50 billed monthly**, and **Ultimate at $52 billed annually or $65 billed monthly**. Prices are per user, before local taxes where applicable. Confirm the current figure in your country and currency before you buy.\n\nThe low headline is real, but it buys a configurable CRM rather than a real estate platform. Zoho does not arrive with an IDX website, MLS property search, buyer and seller lead packages, or transaction workflows already shaped around listings and closings. You, or someone you hire, will need to set up pipelines, fields, stages, email templates, and follow-up rules. For an agent who likes systems, that flexibility is a benefit. For an agent who wants to import contacts and start calling today, setup time is part of the price.\n\n### Which edition a solo agent should price\n\nThe **Free edition** suits a very small database for up to three users, but check its record limits before importing a large sphere. **Standard** is the first paid tier most solo agents should examine. Published edition details include email integration, multiple pipelines, mass email within stated limits, built-in calling features, sales forecasting, cadences for follow-up sequences, custom reports, and custom modules. At $14 per month billed annually, it covers much of the organisation a solo agent needs: separate buyer and seller pipelines, property-interest fields, follow-up tasks, and basic automation.\n\n**Professional**, at $23 billed annually, adds deeper process management, more automation, inventory-related functions, additional AI features, and higher limits. It becomes relevant if you want more structured workflows or expect to connect more tools. **Enterprise** and **Ultimate** add items such as territories, approvals, sandboxes, advanced customisation, and higher limits. Those are team and operations features; a solo agent should need a specific reason before paying $40 or $52 per month.\n\n### The real solo-agent cost\n\nOne user on Standard pays **$168 per year on annual billing**, or **$240 over twelve monthly payments**, before tax. Professional costs **$276 per year billed annually**, or **$420 on monthly billing**. Enterprise is **$480 per year billed annually** for one user, and Ultimate is **$624**. Even Professional is far below many real estate-specific CRMs, which is why Zoho deserves a place in a budget comparison.\n\nThe subscription is not the whole stack. Texting, phone numbers, call usage, WhatsApp credits, extra storage, premium support, implementation help, and third-party integrations may cost extra depending on how you configure the account. If you need an IDX website, e-signature, transaction management, or a dedicated dialer, price those separately. A cheap CRM plus three paid add-ons can still be good value, but compare the full monthly total with alternatives in the [CRM directory](/directory) and on the [compare page](/compare).\n\nCount setup time honestly too: designing fields, templates, and cadences takes selling hours, and paying someone to configure Zoho adds a one-time cost to year one.\n\n### Contracts, trials, and taxes\n\nZoho generally presents its CRM pricing as pay-as-you-go monthly or yearly, without the kind of long initial platform contract associated with some real estate website bundles. Paid editions have been listed with a 15-day free trial. Use that trial to test the exact workflows you need, not just to look at the dashboard. Import a small sample of contacts, create buyer and seller pipelines, send yourself the follow-up sequence, and check the mobile app during a normal working day.\n\n### Who should skip Zoho CRM\n\nSkip Zoho if you want real estate workflows ready-made, an IDX site feeding leads into the CRM, built-in texting included in the headline price, or support staff who specialise only in agent pipelines. Also skip it if you know you will not finish the setup. An unfinished custom CRM is worse than a simpler tool you actually open every day. Agents who want a pipeline inside Gmail should read the [Streak review](/reviews/streak-for-real-estate-agents), while those who need lead calling and real estate follow-up should compare the [Follow Up Boss pricing guide](/blog/follow-up-boss-pricing-solo-agents) and our [best free CRM guide](/blog/best-free-crm-real-estate-agents).\n\n### Bottom line\n\nZoho CRM Standard at $14 per user per month billed annually is excellent value on subscription price alone, and Professional at $23 still undercuts many agent-specific tools. The catch is configuration and the missing real estate layer. Choose Zoho if you will build the system properly and price any phone, texting, website, and transaction add-ons separately. Confirm taxes, limits, and renewal terms before you buy.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "Pricing & Costs",
+  "readTime": "4 min read",
+  "targetKeywords": [
+    "Zoho CRM pricing",
+    "Zoho CRM for real estate agents",
+    "Zoho CRM Standard cost"
+  ],
+  "featuredTools": [
+    {
+      "name": "Best Free CRM for Real Estate Agents",
+      "url": "/blog/best-free-crm-real-estate-agents"
+    },
+    {
+      "name": "Pipedrive Pricing for Real Estate Agents",
+      "url": "/blog/pipedrive-pricing-real-estate-agents"
+    },
+    {
+      "name": "Streak for Real Estate Agents Review",
+      "url": "/reviews/streak-for-real-estate-agents"
+    },
+    {
+      "name": "Compare CRMs",
+      "url": "/compare"
+    }
+  ]
+},
+{
+  "id": "hubspot-crm-pricing-real-estate-agents",
+  "slug": "hubspot-crm-pricing-real-estate-agents",
+  "title": "HubSpot CRM Pricing for Real Estate Agents: Free, Starter, and the Professional Cliff",
+  "metaTitle": "HubSpot CRM Pricing for Real Estate Agents (2026)",
+  "metaDescription": "HubSpot pricing for agents checked December 2026: free tools, Starter at $7–$20 per seat, Professional at $90 plus $1,500 onboarding. Confirm before buying.",
+  "excerpt": "HubSpot looks cheap until Professional. December 2026 pricing, the seat trap for teams, and when a solo agent should stay on Free or Starter.",
+  "content": "HubSpot can look like the cheapest CRM in real estate and, one upgrade later, one of the most expensive. That gap is the whole story for agents. Prices below were checked against December 2026 reporting of HubSpot's own pricing pages; confirm the live figure, billing term, and renewal price before you buy, because promotional seat prices are for new customers and do not state what year two costs.\n\n### HubSpot CRM pricing at a glance (December 2026)\n\n| Tier | Price per seat/month | Commitment | One-time onboarding |\n|---|---|---|---|\n| Free tools | $0, up to 2 users | None | None |\n| Starter | $7 billed annually or $10 monthly on a new-customer offer; $20 list | Monthly option available | None |\n| Sales Hub Professional | $90 billed annually; $100 paid monthly | Annual commitment either way | $1,500 required |\n| Sales Hub Enterprise | $150 | Through sales | $3,500 required |\n\nOne conflict to know about: some HubSpot pages and older guides still show Starter at $9 annually or $15 monthly. December 2026 checks of the pricing pages consistently showed the $7/$10 promotional pair against a $20 list price, so budget from the list price and treat any discount as temporary until HubSpot confirms renewal terms in writing.\n\n### What a solo agent actually pays\n\nOn Free, you get contacts, deals, a personal meetings link, and a small number of email templates, with HubSpot branding. For an agent whose business is referrals and past clients, that may genuinely be enough to organise a pipeline. Starter removes branding and adds limited workflows, calling minutes, and the wider Starter platform tools, including a marketing-contact allowance. At list price that is $240 a year for one seat; at the promotional annual rate it is $84 for the first year.\n\nProfessional is a different purchase. One seat at $90 a month billed annually is $1,080 a year, plus the required $1,500 onboarding fee, so year one is about $2,580 before tax. What you are buying is sequences, forecasting, fuller workflow automation, and more calling minutes. Those are sales-team features. A solo agent should ask a blunt question: will sequences and forecasting produce an extra closing that Starter plus disciplined follow-up would not? If the answer is vague, stay on Starter.\n\n### Where HubSpot fits real estate — and where it does not\n\nHubSpot is a general CRM, not a real-estate platform. There is no IDX website, no MLS forms library, and no built-in portal-lead routing of the kind dedicated real-estate CRMs sell. You will build your own pipeline stages, properties, and templates, and connect lead sources yourself or through integrations. In return you get a polished interface, strong email and meetings tools, and a product that also works if you later add a team, a newsletter, or a second business line.\n\nThat trade suits agents who market themselves: content, email lists, landing pages, and a database they work systematically. It suits less well an agent buying portal leads who needs instant routing, round-robin assignment, and calling and texting from one inbox. For that workflow, compare a purpose-built option in our [Follow Up Boss pricing guide](/blog/follow-up-boss-pricing-solo-agents) before committing to Professional.\n\n### The seat trap for small teams\n\nHubSpot charges per seat, and Professional and Enterprise use pricier Sales Seats while Starter uses Core Seats. View-only seats are free, which helps an assistant or transaction coordinator who only needs to look. But three agents on Professional at $90 is $270 a month plus onboarding, every year, on an annual commitment. Run that maths against flat-rate real-estate CRMs before assuming HubSpot scales cheaply. Our [free CRM roundup](/blog/best-free-crm-real-estate-agents) and the [HubSpot review for solo agents](/reviews/hubspot-crm-for-solo-real-estate) give the comparison points.\n\n### Who should skip HubSpot\n\nSkip it if you need IDX, MLS forms, or transaction management included; HubSpot does none of those natively. Skip Professional if you are a solo agent without a documented follow-up process — automation amplifies a process, it does not create one. Skip it entirely if annual commitments and onboarding fees are a deal-breaker, because the tiers with the interesting automation require both.\n\n### Bottom line\n\nStart free, move to Starter when branding and limits bite, and treat Professional as a considered $2,580 first-year decision rather than a casual upgrade. Confirm the renewal price after any promotional term, in writing, before you enter a card. Prices checked December 2026 and subject to change.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "CRM Pricing",
+  "readTime": "6 min read",
+  "targetKeywords": [
+    "hubspot crm pricing",
+    "hubspot pricing real estate agents",
+    "hubspot sales hub cost"
+  ],
+  "featuredTools": [
+    {
+      "name": "HubSpot CRM for Solo Real Estate",
+      "url": "/reviews/hubspot-crm-for-solo-real-estate"
+    },
+    {
+      "name": "Best Free CRM for Real Estate Agents",
+      "url": "/blog/best-free-crm-real-estate-agents"
+    },
+    {
+      "name": "Follow Up Boss Pricing for Solo Agents",
+      "url": "/blog/follow-up-boss-pricing-solo-agents"
+    }
+  ]
+},
+{
+  "id": "activecampaign-pricing-real-estate-agents",
+  "slug": "activecampaign-pricing-real-estate-agents",
+  "title": "ActiveCampaign Pricing for Real Estate Agents: You Pay by Contacts, Not Seats",
+  "metaTitle": "ActiveCampaign Pricing for Real Estate Agents (2026)",
+  "metaDescription": "ActiveCampaign pricing checked December 2026 by list size: Starter $15, Plus $49, Pro $79 at 1,000 contacts billed yearly. Confirm your tier before buying.",
+  "excerpt": "ActiveCampaign charges by database size, so list hygiene is pricing. December 2026 tiers, the contact-counting rule, and which plan fits an agent.",
+  "content": "ActiveCampaign is priced by contacts, not by seats, and that single fact decides whether it is cheap or expensive for a real estate agent. A tidy 800-person sphere fits the smallest tier. A 6,000-contact database of old portal leads pushes you into a bill that rivals a dedicated real-estate CRM, without the real-estate features. Prices below reflect ActiveCampaign's pricing page as checked in December 2026; confirm your exact contact tier and add-ons before buying.\n\n### ActiveCampaign pricing by list size (December 2026)\n\n| Contacts | Starter | Plus | Pro | Enterprise |\n|---|---|---|---|---|\n| 1,000 | $15/mo yearly, $19 monthly | $49 / $59 | $79 / $99 | $145 / $179 |\n| 2,500 | $39 / $49 | $95 / $119 | $149 / $189 | $255 / $319 |\n| 5,000 | $79 / $99 | $145 / $179 | $205 / $259 | $375 / $469 |\n| 10,000 | $149 / $189 | $189 / $239 | $375 / $469 | $589 / $739 |\n\nThere is no free plan; December 2026 checks showed a 14-day trial. Starter and Plus include one user, Pro includes three, and Enterprise five, with extra seats and channels such as SMS sold as add-ons. Email sends are capped as a multiple of your contact limit — 10 times on Starter and Plus, 12 on Pro, 15 on Enterprise — which is generous for a monthly newsletter but worth checking if you send frequent listing blasts.\n\n### The contact-counting rule that catches agents\n\nFor accounts created on or after 3 November 2025, ActiveCampaign states that all contacts count toward the limit regardless of list status. Unsubscribed and bounced contacts are therefore billed until you delete or archive them under its rules. For agents, whose databases accumulate dead portal leads, expired-listing contacts, and one-off open-house sign-ins, list hygiene is not housekeeping; it is pricing. Clean the database before you import it, segment past clients and sphere from cold leads, and re-check the count before each renewal.\n\n### Which tier does an agent need?\n\nStarter caps each automation at five actions, limits lists, and excludes landing pages. That is enough for a welcome sequence and a monthly market update, but tight for branching buyer and seller nurture. Plus removes the automation-action cap and adds landing pages and cross-channel tools, which is why most agents who choose ActiveCampaign for marketing will land there: $49 a month at 1,000 contacts billed yearly, $95 at 2,500.\n\nPro adds predictive sending, conditional content, attribution, and three users. Those help a team running serious email marketing; they rarely justify the jump for a solo agent whose email is a monthly newsletter. Enterprise, with compliance and integration features aimed at larger organisations, is overkill for almost every individual agent.\n\n### What ActiveCampaign does not do\n\nThis is an email-marketing and automation platform with CRM features, not a real-estate CRM. There is no IDX website, no MLS forms, no transaction management, and no portal-lead routing. If your main problem is working buyer leads quickly, a purpose-built CRM fits better; see our [Follow Up Boss pricing guide](/blog/follow-up-boss-pricing-solo-agents) and [Pipedrive pricing guide](/blog/pipedrive-pricing-real-estate-agents) for the contrast. ActiveCampaign earns its place when your main problem is staying in front of a database you already own, with automations a basic CRM cannot match.\n\nPairing it with a separate CRM is common but means two bills and an integration to maintain. Price the pair together, not ActiveCampaign alone, and check that contact syncing does not double-count people across both systems.\n\n### Who should skip ActiveCampaign\n\nSkip it if your database is large and mostly cold; you will pay for contacts who will never reply. Skip it if you need calling, texting, IDX, or transaction tools in the same subscription. Skip Starter if you already know you need landing pages or multi-step branching automations, because you will upgrade within months.\n\n### Bottom line\n\nFor a solo agent with a clean list under 2,500 contacts who actually sends email, Plus at $49–$95 a month billed yearly is a defensible marketing spend. For everyone else, clean the list first, trial for 14 days with real campaigns, and confirm the contact tier, seat count, and add-on costs in writing. Prices checked December 2026 and subject to change.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "CRM Pricing",
+  "readTime": "6 min read",
+  "targetKeywords": [
+    "activecampaign pricing",
+    "activecampaign for real estate agents",
+    "activecampaign cost per contact"
+  ],
+  "featuredTools": [
+    {
+      "name": "Pipedrive Pricing for Real Estate Agents",
+      "url": "/blog/pipedrive-pricing-real-estate-agents"
+    },
+    {
+      "name": "Follow Up Boss Pricing for Solo Agents",
+      "url": "/blog/follow-up-boss-pricing-solo-agents"
+    },
+    {
+      "name": "CRMSolo Directory",
+      "url": "/directory"
+    }
+  ]
+},
+{
+  "id": "best-crm-for-small-real-estate-teams",
+  "slug": "best-crm-for-small-real-estate-teams",
+  "title": "Best CRM for Small Real Estate Teams: Routing, Flat Rates, and All-in-Ones",
+  "metaTitle": "Best CRM for Small Real Estate Teams (2026)",
+  "metaDescription": "Small-team real estate CRMs compared December 2026: Wise Agent $49 flat, Follow Up Boss per user or Pro for 10, Pipedrive Growth, quote-only BoldTrail.",
+  "excerpt": "Two to ten agents need shared visibility without lead disputes. December 2026 pricing for Wise Agent, Follow Up Boss, Pipedrive, and BoldTrail.",
+  "content": "A small real estate team — two to ten agents, perhaps an assistant or transaction coordinator — needs something a solo agent does not: shared visibility without everyone stepping on each other's leads. The right CRM depends less on feature lists than on how your leads arrive. Prices below were checked in December 2026; several platforms are quote-only, so confirm contract length, setup fees, and per-seat maths in writing before signing.\n\n### Small-team CRM options compared (December 2026)\n\n| CRM | Published price | Model | Best fit |\n|---|---|---|---|\n| Wise Agent | $49/mo flat, $42 billed annually | Up to 5 members, shared login; extra logins $20/mo | Budget teams, sphere-based business |\n| Follow Up Boss Grow | $69/user/mo, $58 annual | Per user; calling/texting add-on $39/user, $33 annual | Teams buying portal leads |\n| Follow Up Boss Pro | $499/mo for 10 users, $416 annual | Flat for 10, calling included | Growing teams, 5–10 agents |\n| Pipedrive Growth | $39/user/mo annual, $49 monthly | Per seat, general CRM | Pipeline-first teams, no IDX need |\n| BoldTrail (formerly kvCORE) | Quote only; reported from about $499/mo | Platform, usually annual contract | Teams wanting IDX plus CRM in one |\n\nNote the conflicts in the wild: Pipedrive renamed its plans in 2025, so guides citing Essential or Advanced describe plans you can no longer buy; Growth is the current automation tier. BoldTrail publishes no price list, and third-party reports of its starting price and setup fees disagree, which is exactly why a written quote matters. Our [kvCORE, BoldTrail and Lofty pricing guide](/blog/kvcore-boldtrail-lofty-pricing-solo-agents) unpacks that further.\n\n### If leads come from portals, routing is the product\n\nTeams buying Zillow or Realtor.com leads live or die on speed and assignment: who gets the lead, how fast, and whether follow-up happened. That is Follow Up Boss's strength, with lead capture from hundreds of sources, automatic assignment, action plans, and accountability reporting. The catch is arithmetic. Five agents on Grow at $58 annual is $290 a month, and adding calling at $33 a user takes it to about $455. At that point Pro at $416 a month billed annually for ten users, with calling included, is cheaper and leaves room to hire. Do this sum for your actual headcount, not the brochure price. Details are in our [Follow Up Boss pricing guide](/blog/follow-up-boss-pricing-solo-agents).\n\n### If business comes from sphere and referrals, flat rate wins\n\nA team working past clients, referrals, and open houses does not need industrial lead routing. Wise Agent at $49 a month flat for up to five members on a shared login, with drip campaigns and transaction checklists, is hard to beat on cost. The shared login is the compromise: individual logins cost extra, and permissions and reporting are simpler than Follow Up Boss. For many two-to-five-person teams that trade is worth several hundred dollars a month.\n\nPipedrive sits between the two: a clean visual pipeline at $39 a seat for Growth, strong email sync and automations, but no IDX, MLS forms, or real-estate-specific routing. It suits a team that also does other sales work, or one that prefers building its own stages. See our [Pipedrive pricing guide](/blog/pipedrive-pricing-real-estate-agents).\n\n### The all-in-one temptation\n\nBoldTrail and similar platforms bundle IDX website, CRM, marketing automation, and lead tools. One bill and one login are appealing, but quote-only pricing, setup fees, and annual contracts raise the cost of choosing wrong. Ask what happens to your website, content, and database if you leave, and get export terms in writing. Compare options side by side on our [compare page](/compare) and browse the [directory](/directory) before a sales call.\n\n### Who should skip what\n\nSkip per-seat pricing if half your team barely logs in; you will pay for shelfware. Skip flat-rate shared-login tools if lead ownership disputes are already a problem; you need individual accountability. Skip all-in-one platforms if your brokerage already provides an IDX site and CRM you are paying for through fees.\n\n### Bottom line\n\nPortal-led team: Follow Up Boss, priced at Pro once calling is included. Sphere-led team: Wise Agent flat rate. Pipeline-led team comfortable building its own setup: Pipedrive Growth. Confirm every figure, contract term, and exit clause before buying. Prices checked December 2026 and subject to change.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "CRM Comparisons",
+  "readTime": "6 min read",
+  "targetKeywords": [
+    "best crm small real estate teams",
+    "real estate team crm pricing",
+    "follow up boss vs wise agent teams"
+  ],
+  "featuredTools": [
+    {
+      "name": "Follow Up Boss Pricing for Solo Agents",
+      "url": "/blog/follow-up-boss-pricing-solo-agents"
+    },
+    {
+      "name": "kvCORE, BoldTrail and Lofty Pricing",
+      "url": "/blog/kvcore-boldtrail-lofty-pricing-solo-agents"
+    },
+    {
+      "name": "Compare CRMs",
+      "url": "/compare"
+    }
+  ]
+},
+{
+  "id": "real-estate-lead-generation-software-cost",
+  "slug": "real-estate-lead-generation-software-cost",
+  "title": "Real Estate Lead Generation Software Cost: Five Pricing Models, Compared",
+  "metaTitle": "Real Estate Lead Generation Software Cost (2026)",
+  "metaDescription": "Lead generation costs checked December 2026: Zillow $139–$223 per connection, REDX from $60, Ylopo and Market Leader reported, quote-only models flagged.",
+  "excerpt": "Per connection, per month, per closing, or per lead type — lead generation pricing models are incomparable until you separate them. December 2026 figures inside.",
+  "content": "Lead generation is where real estate software budgets go to die — not because the tools are useless, but because the pricing models are incomparable. One vendor charges per connection, another per month plus ad spend, a third takes a slice of commission, and a fourth sells you data and expects you to make the calls. This guide separates those models with December 2026 figures. Several vendors publish no price list, so treat every number here as a planning figure and confirm your ZIP-level quote before signing anything.\n\n### What lead generation costs by model (December 2026)\n\n| Model | Example | Reported cost | You also pay |\n|---|---|---|---|\n| Portal connections | Zillow Premier Agent | Average $223 per connection in major metros, $139 elsewhere (Zillow's figures) | Monthly ZIP budget, often $300–$1,000+ reported |\n| Portal subscription | Realtor.com Connections Plus | No public rate card; third-party estimates from about $200/mo | Contract term, ZIP competition |\n| Pay at closing | Zillow Preferred; Realtor.com ReadyConnect | Zillow reports 15–40% of commission; ReadyConnect fee set at broker level | Nothing upfront; invitation or broker route |\n| Platform plus ads | Ylopo; Market Leader | Ylopo Starter reported $395/mo; Market Leader reported $189/mo solo | Ad spend on top for Ylopo-style models |\n| Prospecting data | REDX; Vulcan7 | REDX $60/mo per lead type, bundles from $199; Vulcan7 quote-only, reported from $299 | Your time on the phone, dialer costs |\n\nSources disagree where vendors stay silent. Market Leader appears at $139, $189, and higher in different 2026 guides depending on plan and date; Vulcan7 publishes no list price, and the $299 figure comes from a competitor's comparison page. That disagreement is the point: get the quote for your market, in writing, with contract length and cancellation terms.\n\n### The cost nobody puts in the brochure\n\nSoftware is only part of the bill. Portal leads need a CRM that routes and chases them, which is why lead spend and CRM spend should be budgeted together; our [Follow Up Boss pricing guide](/blog/follow-up-boss-pricing-solo-agents) shows what that follow-up layer costs. Platform-plus-ads models need ad spend every month, not just the subscription. Prospecting data needs hours of calling, and a dialer if you want volume. Pay-at-closing models need no cash upfront but take the largest share of the deals that do close, and access is controlled by the portal or your broker, not you.\n\nAlso ask what a lead actually is in each model: a live connection, a shared inquiry, an exclusive ZIP share, or a name and phone number for an expired listing. Comparing a $139 connection with a $60 month of expired-listing data is comparing different products.\n\n### Matching spend to your stage\n\nNewer agents with more time than money usually fit prospecting data or sphere work first: REDX at $60 a month for one lead type is a contained experiment if you will genuinely call. Agents with steady closings and a follow-up system can justify portal or platform spend, because they can work volume quickly and measure cost per closing from their own records. Agents who hate upfront risk but have capacity can ask their broker about pay-at-closing routes, understanding the commission share before the first lead arrives.\n\nWhatever you choose, set a review date and a kill criterion in advance: total spend, conversations held, appointments set, and closings, from your own tracking. Vendor dashboards will show activity; only your numbers show return. Browse alternatives in our [directory](/directory) and compare CRM costs on the [compare page](/compare) before stacking subscriptions.\n\n### Who should skip paid lead generation\n\nSkip it if you have no CRM or follow-up routine; paid leads decay fast without one. Skip long contracts if you have not yet closed business from that lead type in your market. Skip prospecting data if you know you will not call daily — the data is not the product, your calls are. Skip pay-at-closing if the commission share would make your typical deal unprofitable after splits and fees.\n\n### Bottom line\n\nBudget by model, not by headline price: connections, subscriptions, commission share, platform plus ads, or data plus your time. Confirm ZIP-level pricing, contract length, lead exclusivity, and exit terms in writing, and review against your own cost per closing. Figures checked December 2026; several are reported rather than published, and all are subject to change.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "Lead Generation",
+  "readTime": "6 min read",
+  "targetKeywords": [
+    "real estate lead generation software cost",
+    "zillow premier agent cost",
+    "redx pricing real estate"
+  ],
+  "featuredTools": [
+    {
+      "name": "Follow Up Boss Pricing for Solo Agents",
+      "url": "/blog/follow-up-boss-pricing-solo-agents"
+    },
+    {
+      "name": "CRMSolo Directory",
+      "url": "/directory"
+    },
+    {
+      "name": "Compare CRMs",
+      "url": "/compare"
+    }
+  ]
+},
+{
+  "id": "best-transaction-management-software-real-estate-agents",
+  "slug": "best-transaction-management-software-real-estate-agents",
+  "title": "Best Transaction Management Software for Real Estate Agents: dotloop, SkySlope, and Per-Deal Pricing",
+  "metaTitle": "Best Transaction Management Software for Agents (2026)",
+  "metaDescription": "Transaction software compared December 2026: dotloop free to 10 deals then $34.99, SkySlope Suite from $340, Paperless Pipeline $69 by volume.",
+  "excerpt": "From contract to closing: dotloop, SkySlope, Paperless Pipeline, and Wise Agent compared on December 2026 pricing, units, and who should skip what.",
+  "content": "Transaction management software is the file cabinet, checklist, and signature desk for a deal between contract and closing. It is not a CRM, and buying it to fix a lead problem will disappoint you. The good news is that this category has some of the clearest pricing in real estate software, including a genuinely free starting point. Prices below were checked in December 2026; confirm forms-library coverage for your state and association before buying, because that detail decides whether a tool is usable at all.\n\n### Transaction management options compared (December 2026)\n\n| Tool | Published price | Pricing unit | Best fit |\n|---|---|---|---|\n| dotloop | Free up to 10 transactions; Premium $34.99/mo or $344/yr | Per agent | Most solo agents and small teams |\n| SkySlope Forms | $15.99/mo or $149/yr | Per agent | Agents wanting forms plus e-signature cheaply |\n| SkySlope Suite | From $340/mo | Per brokerage | Brokerage compliance and file review |\n| Paperless Pipeline | $69/mo up to 5 new transactions; higher tiers by volume | Per new transaction, unlimited users | Teams and brokerages paying by deal volume |\n| Wise Agent | $49/mo flat, $42 annual | Per account, up to 5 members | Agents wanting CRM plus checklists together |\n\nWatch for stale figures: dotloop Premium rose to $34.99 a month in February 2026, so guides still showing $31.99 are out of date, and one dotloop page was still showing the older figure in December checks. Teams and brokerage tiers at dotloop, and several SkySlope modules, are quote-based rather than published.\n\n### dotloop: the default starting point\n\ndotloop organises each deal as a loop with forms, signatures, tasks, and shared access for clients and co-op agents. Free covers up to 10 transactions, which is enough to learn whether the workflow fits before paying. Premium removes the transaction cap and adds task templates and support. For a solo agent whose brokerage does not mandate a system, starting free and upgrading at $34.99 a month is the lowest-risk path in this category — provided your association's forms are available in its library.\n\n### SkySlope: built for the broker's desk\n\nSkySlope Suite is designed around compliance: checklists, broker dashboards, and file review before commission is released. That is why it is priced per brokerage from $340 a month rather than per agent. If your brokerage already provides SkySlope, use it and spend your own money elsewhere. If you are a broker or team leader who audits every file, Suite is the relevant comparison; if you are an individual agent, SkySlope Forms at $15.99 a month is the agent-level product, with e-signature included.\n\n### Paperless Pipeline and the per-deal model\n\nPaperless Pipeline charges by new transactions opened, with unlimited users on every plan: $69 a month for up to five, stepping up with volume, no contract, and a 14-day trial reported in December 2026. That suits a team or small brokerage where many people touch each file but deal count is predictable. It is not a forms library or CRM, so pair it with whatever you use for forms and signatures, and note that commission tracking is a paid module.\n\nWise Agent deserves a mention for a different reason: at $49 a month flat it bundles CRM, drip campaigns, and transaction checklists, so a small team may not need a separate transaction tool at all. Compare it against your CRM shortlist in our [directory](/directory) and on the [compare page](/compare).\n\n### Who should skip what\n\nSkip a separate transaction platform if your brokerage provides one free; duplicate systems create duplicate files. Skip per-agent pricing for a large team before doing the multiplication — ten agents on dotloop Premium is about $350 a month, at which point per-deal or brokerage pricing may win. Skip any tool whose forms library does not cover your market, however good the demo looks. And skip buying transaction software to solve follow-up problems; that is CRM territory, covered in our [free CRM roundup](/blog/best-free-crm-real-estate-agents).\n\n### Bottom line\n\nSolo agent: start on dotloop free, upgrade to Premium when volume demands it. Brokerage or compliance-led team: compare SkySlope Suite with Paperless Pipeline's per-deal model. Confirm forms coverage, quote-based tiers, and current pricing before buying. Prices checked December 2026 and subject to change.",
+  "author": "CRMSolo Editorial Team",
+  "publishDate": "December 27, 2026",
+  "category": "Transaction Management",
+  "readTime": "6 min read",
+  "targetKeywords": [
+    "best transaction management software real estate",
+    "dotloop vs skyslope pricing",
+    "paperless pipeline cost"
+  ],
+  "featuredTools": [
+    {
+      "name": "Best Free CRM for Real Estate Agents",
+      "url": "/blog/best-free-crm-real-estate-agents"
+    },
+    {
+      "name": "CRMSolo Directory",
+      "url": "/directory"
+    },
+    {
+      "name": "Compare CRMs",
+      "url": "/compare"
+    }
+  ]
 }
 ];
