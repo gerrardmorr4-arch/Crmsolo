@@ -68,6 +68,53 @@ if (dupes.length) {
   dupes.forEach(([t, u]) => console.log(`  "${t.slice(0, 60)}" x${u.length}`));
 }
 
+// Every internal href in the prerendered output must resolve to a real file
+// (or a vercel.json redirect source). This is the gate that stops a renamed
+// or mistyped blog slug shipping as a live 404.
+{
+  const routes = new Set();
+  const htmlFiles = [];
+  for (const entry of fs.readdirSync(DIST, { recursive: true })) {
+    const rel = String(entry);
+    const full = path.join(DIST, rel);
+    if (!fs.statSync(full).isFile()) continue;
+    if (rel.endsWith('.html')) {
+      htmlFiles.push(full);
+      let route = `/${rel.slice(0, -'.html'.length)}`;
+      if (route.endsWith('/index')) route = route.slice(0, -'/index'.length) || '/';
+      if (route === '/index') route = '/';
+      routes.add(route);
+    } else {
+      routes.add(`/${rel}`);
+    }
+  }
+  const redirectSources = new Set();
+  const redirectPatterns = [];
+  try {
+    const vercel = JSON.parse(fs.readFileSync(path.resolve('vercel.json'), 'utf8'));
+    for (const r of vercel.redirects ?? []) {
+      if (r.source.includes(':') || r.source.includes('(')) {
+        redirectPatterns.push(new RegExp(`^${r.source.replace(/:[a-zA-Z]+/g, '[^/]+').replace(/\(\.\*\)/g, '.*')}$`));
+      } else {
+        redirectSources.add(r.source);
+      }
+    }
+  } catch { /* vercel.json optional for this check */ }
+
+  const missing = new Map();
+  for (const file of htmlFiles) {
+    const html = fs.readFileSync(file, 'utf8');
+    for (const m of html.matchAll(/href="(\/[^"]*)"/g)) {
+      const href = m[1].split('#')[0].split('?')[0].replace(/\/+$/, '') || '/';
+      if (routes.has(href) || redirectSources.has(href)) continue;
+      if (redirectPatterns.some(p => p.test(href))) continue;
+      if (!missing.has(href)) missing.set(href, path.relative(DIST, file));
+    }
+  }
+  for (const [href, from] of missing) fail(`internal link ${href} (in ${from}) resolves to no prerendered page or redirect`);
+  console.log(`internal href check: ${htmlFiles.length} html files, ${missing.size} unresolved`);
+}
+
 const notFound = path.join(DIST, '404.html');
 if (!fs.existsSync(notFound)) fail('404.html missing');
 else {

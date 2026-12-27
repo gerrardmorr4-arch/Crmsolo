@@ -180,6 +180,66 @@
       "source": "/compare/enterprise-crm",
       "destination": "/directory",
       "permanent": true
+    },
+    {
+      "source": "/blogs",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/:slug",
+      "destination": "/blog/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/blog/followupboss-pricing",
+      "destination": "/blog/follow-up-boss-pricing-solo-agents",
+      "permanent": true
+    },
+    {
+      "source": "/blog/follow-up-boss-pricing",
+      "destination": "/blog/follow-up-boss-pricing-solo-agents",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pipedrive-pricing",
+      "destination": "/blog/pipedrive-pricing-real-estate-agents",
+      "permanent": true
+    },
+    {
+      "source": "/blog/best-free-crm",
+      "destination": "/blog/best-free-crm-real-estate-agents",
+      "permanent": true
+    },
+    {
+      "source": "/blog/free-crm-real-estate-agents",
+      "destination": "/blog/best-free-crm-real-estate-agents",
+      "permanent": true
+    },
+    {
+      "source": "/blog/kvcore-pricing",
+      "destination": "/blog/kvcore-boldtrail-lofty-pricing-solo-agents",
+      "permanent": true
+    },
+    {
+      "source": "/blog/boldtrail-pricing",
+      "destination": "/blog/kvcore-boldtrail-lofty-pricing-solo-agents",
+      "permanent": true
+    },
+    {
+      "source": "/blog/lofty-pricing",
+      "destination": "/blog/kvcore-boldtrail-lofty-pricing-solo-agents",
+      "permanent": true
+    },
+    {
+      "source": "/blog/crm-for-new-agents",
+      "destination": "/blog/crm-for-new-real-estate-agents",
+      "permanent": true
+    },
+    {
+      "source": "/blog/new-real-estate-agent-crm",
+      "destination": "/blog/crm-for-new-real-estate-agents",
+      "permanent": true
     }
   ]
 }

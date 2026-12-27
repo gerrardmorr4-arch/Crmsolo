@@ -104,10 +104,10 @@ export function resolveBreadcrumbs(currentPath: string, customCrumbs?: Breadcrum
       crumbs.push({ label: 'Blog & Articles', path: '/blog' });
       if (secondSeg) {
         const blogs = getBlogPosts();
-        const blog = blogs.find(b => b.slug === secondSeg || b.id === secondSeg);
+        const blog = blogs.find(b => b.slug.toLowerCase() === secondSeg.toLowerCase() || b.id.toLowerCase() === secondSeg.toLowerCase());
         crumbs.push({
           label: blog ? blog.title : secondSeg.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase()),
-          path: `/blog/${secondSeg}`
+          path: `/blog/${blog ? blog.slug : secondSeg.toLowerCase()}`
         });
       }
       break;

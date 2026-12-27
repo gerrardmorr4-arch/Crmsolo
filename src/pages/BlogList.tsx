@@ -15,8 +15,22 @@ interface BlogListProps {
 }
 
 export default function BlogList({ blogSlug, blogs, onNavigate }: BlogListProps) {
-  const isListView = !blogSlug;
-  const currentPost = blogs.find(b => b.slug === blogSlug || b.id === blogSlug);
+  // Normalize slug variants (uppercase, trailing slash, URL-encoding, extra
+  // path segments) so a shared or mistyped blog URL resolves to the article
+  // instead of the "Article Not Found" soft-404. Canonical stays lowercase
+  // via the prerendered page / seo normalization.
+  let normalizedSlug: string | null = null;
+  if (blogSlug) {
+    try {
+      normalizedSlug = decodeURIComponent(blogSlug).split('/').filter(Boolean)[0]?.toLowerCase() ?? null;
+    } catch {
+      normalizedSlug = blogSlug.split('/').filter(Boolean)[0]?.toLowerCase() ?? null;
+    }
+  }
+  const isListView = !normalizedSlug;
+  const currentPost = normalizedSlug
+    ? blogs.find(b => b.slug.toLowerCase() === normalizedSlug || b.id.toLowerCase() === normalizedSlug)
+    : undefined;
 
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [searchQuery, setSearchQuery] = useState<string>('');

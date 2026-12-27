@@ -354,9 +354,12 @@ export default function App() {
       );
     }
 
-    // 6. Blog List & details
-    if (currentPath === '/blog' || currentPath.startsWith('/blog/')) {
-      const slug = currentPath === '/blog' ? null : currentPath.replace('/blog/', '');
+    // 6. Blog List & details (/blogs is a legacy plural alias; Vercel
+    // redirects it on direct load, this covers in-app navigation)
+    if (currentPath === '/blog' || currentPath.startsWith('/blog/') || currentPath === '/blogs' || currentPath.startsWith('/blogs/')) {
+      const slug = currentPath === '/blog' || currentPath === '/blogs'
+        ? null
+        : currentPath.replace(/^\/(blog|blogs)\//, '');
       return (
         <BlogList 
           blogSlug={slug}
