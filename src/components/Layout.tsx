@@ -53,7 +53,6 @@ export default function Layout({ children, currentPath, onNavigate, stickyCta = 
     { name: 'Buyer\'s Guides', path: '/buyer-guide', icon: BookOpen },
     { name: 'ROI Calculator', path: '/calculator', icon: Calculator },
     { name: 'Feature Checklist', path: '/checklist', icon: Check },
-    { name: 'CRM Reviews', path: '/reviews', icon: Star },
     { name: 'Comparisons', path: '/compare', icon: Layers },
     { name: 'Blog', path: '/blog', icon: Info },
     { name: 'About', path: '/about', icon: Info },

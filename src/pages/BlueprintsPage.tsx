@@ -62,8 +62,17 @@ export default function BlueprintsPage({ blueprintSlug, onNavigate }: Blueprints
       ? activeBlueprint.tagline
       : 'Actionable, step-by-step CRM automation workflows, speed-to-lead scripts, Kanban closing tracking, and Pinterest traffic blueprints for solo agents.',
     keywords: ['real estate crm blueprint', 'speed to lead automation', 'agent workflow templates', 'pipedrive blueprint', 'follow up boss scripts', 'real estate lead funnel'],
-    ogType: 'article'
+    ogType: blueprintSlug ? 'article' : 'website'
   }, [activeBlueprintId, blueprintSlug]);
+
+  if (blueprintSlug && !automationBlueprints.some(b => b.slug === blueprintSlug || b.id === blueprintSlug)) {
+    return (
+      <div className="max-w-md mx-auto text-center py-20 space-y-4">
+        <h1 className="text-2xl font-bold text-primary font-display">Blueprint Not Found</h1>
+        <button onClick={() => onNavigate('/blueprints')} className="px-5 py-2.5 bg-primary text-white font-bold text-xs rounded-xl">Browse blueprints</button>
+      </div>
+    );
+  }
 
   const handleCopy = (text: string, id: string) => {
     navigator.clipboard.writeText(text);

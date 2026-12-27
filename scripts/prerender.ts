@@ -18,13 +18,13 @@ import { JSDOM } from 'jsdom';
 import { initialReviews, initialComparisons, initialGuides, initialBlogPosts } from '../src/data/initialData';
 import { PLANNING_BLOG_ARTICLES } from '../src/data/planningBlogArticles';
 import { automationBlueprints } from '../src/data/blueprintsData';
-import { PLANNING_CATEGORIES, PLANNING_SLUG_ALIASES } from '../src/data/planningToolsData';
+import { PLANNING_CATEGORIES } from '../src/data/planningToolsData';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
 const PUBLIC = path.join(ROOT, 'public');
 const ORIGIN = 'https://crmsolo.online';
-const NOT_FOUND_SENTINEL = '/__not-found__';
+const NOT_FOUND_SENTINEL = '/404';
 
 interface SeoSnapshot {
   title: string;
@@ -46,9 +46,7 @@ const STATIC_ROUTES = [
   '/buyer-guide',
   '/calculator',
   '/checklist',
-  '/reviews',
   '/compare',
-  '/guides',
   '/blog',
   '/blueprints',
   '/planning-tools',
@@ -154,39 +152,6 @@ function collectCanonicalRoutes(): RouteEntry[] {
   return [...entries.values()].sort((a, b) => a.path.localeCompare(b.path));
 }
 
-/**
- * Legacy/duplicate URLs the client router still resolves. They are rendered so
- * crawlers never hit a soft 404, but each declares the canonical URL so ranking
- * signals consolidate onto a single page.
- */
-function collectAliasRoutes(): RouteEntry[] {
-  const aliases: RouteEntry[] = [
-    { path: '/comparisons', canonicalPath: '/compare', noindex: false },
-    { path: '/guide', canonicalPath: '/guides', noindex: false },
-    { path: '/buyers-guide', canonicalPath: '/buyer-guide', noindex: false },
-    { path: '/privacy', canonicalPath: '/privacy-policy', noindex: false },
-    { path: '/terms-of-service', canonicalPath: '/terms', noindex: false },
-    { path: '/affiliate', canonicalPath: '/affiliate-disclosure', noindex: false },
-    { path: '/category', canonicalPath: '/directory', noindex: false },
-    { path: '/category/crm', canonicalPath: '/directory', noindex: false },
-    { path: '/settings', canonicalPath: '/admin', noindex: true }
-  ];
-  initialComparisons.forEach(c => {
-    aliases.push({ path: `/comparison/${c.slug}`, canonicalPath: `/compare/${c.slug}`, noindex: false });
-  });
-  initialGuides.forEach(g => {
-    aliases.push({ path: `/guide/${g.slug}`, canonicalPath: `/guides/${g.slug}`, noindex: false });
-  });
-  for (const [retired, canonical] of Object.entries(PLANNING_SLUG_ALIASES)) {
-    aliases.push({
-      path: `/planning-tools/${retired}`,
-      canonicalPath: `/planning-tools/${canonical}`,
-      noindex: false
-    });
-  }
-  return aliases;
-}
-
 function escapeXml(value: string): string {
   return value
     .replace(/&/g, '&amp;')
@@ -220,6 +185,10 @@ function applySeoToDocument(doc: Document, seo: SeoSnapshot, route: string, noin
   setMeta('property', 'og:description', seo.description);
   setMeta('property', 'og:url', seo.canonicalUrl);
   setMeta('property', 'og:image', seo.ogImage);
+  setMeta('property', 'og:site_name', 'CRMsolo');
+  // Shared-DOM head reset: author/article metas are not in the snapshot, so
+  // any left from a previous route are leakage and must not persist.
+  doc.querySelectorAll('meta[name="author"], meta[property^="article:"]').forEach(el => el.remove());
 
   setMeta('name', 'twitter:title', seo.title);
   setMeta('name', 'twitter:description', seo.description);
@@ -246,7 +215,7 @@ function applySeoToDocument(doc: Document, seo: SeoSnapshot, route: string, noin
   );
 
   let jsonLd = doc.getElementById('seo-json-ld');
-  if (seo.jsonLd) {
+  if (seo.jsonLd && !(Array.isArray(seo.jsonLd) && seo.jsonLd.length === 0)) {
     if (!jsonLd) {
       jsonLd = doc.createElement('script');
       jsonLd.setAttribute('type', 'application/ld+json');
@@ -307,24 +276,12 @@ function generateSitemap(entries: RouteEntry[]) {
   // deliberately withheld. Advertising a noindex URL in the sitemap sends
   // crawlers conflicting signals and is reported as an error in Search Console.
   const indexable = entries.filter(e => !e.noindex).map(e => e.path);
-  const today = new Date().toISOString().slice(0, 10);
-  const priorityFor = (r: string) => {
-    if (r === '/') return '1.0';
-    if (['/directory', '/reviews', '/compare', '/blueprints'].includes(r)) return '0.9';
-    if (r === '/blog' || r === '/guides' || r === '/buyer-guide') return '0.8';
-    return '0.7';
-  };
-  const changefreqFor = (r: string) => (r === '/' || r.startsWith('/blog/') ? 'weekly' : 'monthly');
-
+  // No lastmod/changefreq/priority: we have no per-URL modification dates,
+  // and stamping every URL with the build date fabricates freshness.
   const urlEntries = indexable
-    .map(route => [
-      '  <url>',
-      `    <loc>${escapeXml(`${ORIGIN}${route === '/' ? '/' : route}`)}</loc>`,
-      `    <lastmod>${today}</lastmod>`,
-      `    <changefreq>${changefreqFor(route)}</changefreq>`,
-      `    <priority>${priorityFor(route)}</priority>`,
-      '  </url>'
-    ].join('\n'))
+    .map(route => `  <url>
+    <loc>${escapeXml(`${ORIGIN}${route === '/' ? '/' : route}`)}</loc>
+  </url>`)
     .join('\n');
 
   const xml = [
@@ -445,10 +402,6 @@ async function main() {
     written.push(writeRouteFile(entry.path, await renderAndSerialize(entry)));
   }
 
-  for (const alias of collectAliasRoutes()) {
-    const canonicalUrl = `${ORIGIN}${alias.canonicalPath}`;
-    written.push(writeRouteFile(alias.path, await renderAndSerialize(alias, canonicalUrl)));
-  }
 
   // Custom 404: same shell rendered at an unmatched path, marked noindex.
   captured = null;
@@ -459,7 +412,7 @@ async function main() {
   await act(async () => {
     notFoundRoot.render(React.createElement(App));
   });
-  const notFoundSeo: SeoSnapshot = captured ?? {
+  const notFoundSeo: SeoSnapshot = {
     title: 'Page Not Found (404) | CRMsolo',
     description: 'The page you requested could not be found on CRMsolo.',
     canonicalUrl: `${ORIGIN}/`,

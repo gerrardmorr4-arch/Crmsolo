@@ -188,7 +188,7 @@ export default function GuideDetail({ guideSlug, guides, onNavigate }: GuideDeta
         <HelpCircle className="w-12 h-12 text-accent mx-auto" />
         <h2 className="text-2xl font-bold text-primary font-display">Guide Handbook Not Found</h2>
         <p className="text-gray-500 text-sm">The playbook page you requested does not exist or has been modified in the CMS.</p>
-        <button onClick={() => onNavigate('/guides')} className="px-4 py-2 bg-primary text-white font-bold rounded-xl text-xs">
+        <button onClick={() => onNavigate('/buyer-guide')} className="px-4 py-2 bg-primary text-white font-bold rounded-xl text-xs">
           Return to guides directory
         </button>
       </div>
@@ -244,7 +244,7 @@ export default function GuideDetail({ guideSlug, guides, onNavigate }: GuideDeta
       
       {/* Return button */}
       <button 
-        onClick={() => onNavigate('/guides')}
+        onClick={() => onNavigate('/buyer-guide')}
         className="inline-flex items-center gap-1 text-xs font-bold text-gray-500 hover:text-primary cursor-pointer transition"
       >
         <ArrowLeft className="w-3.5 h-3.5" /> Return to guides directory

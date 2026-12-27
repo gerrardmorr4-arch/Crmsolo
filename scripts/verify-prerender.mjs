@@ -122,6 +122,22 @@ else {
   if (!/noindex/.test(html)) fail('404.html is not noindex');
 }
 
+// Phase 6 gates: no alias duplicates prerendered, sitemap carries no
+// fabricated lastmod, 404 has no schema/canonical leak, no article-meta
+// leakage onto website-type pages.
+for (const alias of ['comparisons.html','guide.html','buyers-guide.html','privacy.html','terms-of-service.html','affiliate.html','category.html','reviews.html','guides.html']) {
+  if (fs.existsSync(path.join(DIST, alias))) fail(`alias duplicate prerendered: ${alias}`);
+}
+if (/<lastmod>|<changefreq>|<priority>/.test(sitemap)) fail('sitemap carries lastmod/changefreq/priority');
+{
+  const nf = fs.readFileSync(notFound, 'utf8');
+  if (nf.includes('__not-found__')) fail('404 canonical leaks sentinel');
+  if (/application\/ld\+json/.test(nf) && !nf.includes('"@type": "WebSite"')) fail('404 carries non-website schema');
+}
+for (const url of urls) {
+  const html = fs.readFileSync(fileFor(url), 'utf8');
+  if (html.includes('og:type" content="website"') && /article:(published_time|section|tag)/.test(html)) fail(`${url} article meta leaked onto website page`);
+}
 console.log(`smallest sitemap body: ${minBody} bytes (${minPath})`);
 const htmlCount = fs.readdirSync(DIST, { recursive: true }).filter(f => String(f).endsWith('.html')).length;
 console.log(`total html files: ${htmlCount}`);

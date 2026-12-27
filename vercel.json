@@ -240,6 +240,71 @@
       "source": "/blog/new-real-estate-agent-crm",
       "destination": "/blog/crm-for-new-real-estate-agents",
       "permanent": true
+    },
+    {
+      "source": "/reviews",
+      "destination": "/directory",
+      "permanent": true
+    },
+    {
+      "source": "/guides",
+      "destination": "/buyer-guide",
+      "permanent": true
+    },
+    {
+      "source": "/comparisons",
+      "destination": "/compare",
+      "permanent": true
+    },
+    {
+      "source": "/comparison/:slug",
+      "destination": "/compare/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/guide",
+      "destination": "/buyer-guide",
+      "permanent": true
+    },
+    {
+      "source": "/guide/:slug",
+      "destination": "/guides/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/buyers-guide",
+      "destination": "/buyer-guide",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/terms-of-service",
+      "destination": "/terms",
+      "permanent": true
+    },
+    {
+      "source": "/affiliate",
+      "destination": "/affiliate-disclosure",
+      "permanent": true
+    },
+    {
+      "source": "/category",
+      "destination": "/directory",
+      "permanent": true
+    },
+    {
+      "source": "/category/crm",
+      "destination": "/directory",
+      "permanent": true
+    },
+    {
+      "source": "/settings",
+      "destination": "/admin",
+      "permanent": true
     }
   ]
 }

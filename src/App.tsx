@@ -321,7 +321,7 @@ export default function App() {
 
     if (currentPath.startsWith('/reviews/')) {
       const slug = currentPath.replace('/reviews/', '');
-      const selectedCrm = reviews.find(r => r.slug === slug || r.id === slug || r.slug.includes(slug) || slug.includes(r.id));
+      const selectedCrm = reviews.find(r => r.slug === slug || r.id === slug);
       if (selectedCrm) {
         return <ReviewDetail crm={selectedCrm} onNavigate={handleNavigate} />;
       }
@@ -393,7 +393,7 @@ export default function App() {
     return (
       <div className="max-w-md mx-auto text-center py-20 space-y-4">
         <span className="text-5xl">🧭</span>
-        <h2 className="text-2xl font-bold text-primary font-display">Page Not Found</h2>
+        <h1 className="text-2xl font-bold text-primary font-display">Page Not Found</h1>
         <p className="text-gray-500 text-sm">We couldn't locate the directory or file slug you requested. Let's return to safety.</p>
         <button 
           onClick={() => handleNavigate('/')}

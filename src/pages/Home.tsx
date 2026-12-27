@@ -594,7 +594,7 @@ export default function Home({ reviews, guides, blogs, onNavigate }: HomeProps) 
             <div className="flex justify-between items-center border-b-2 border-primary pb-3">
               <h3 className="text-2xl font-black text-primary font-display uppercase tracking-tighter">LATEST GUIDES &amp; HANDBOOKS</h3>
               <button 
-                onClick={() => onNavigate('/guides')}
+                onClick={() => onNavigate('/buyer-guide')}
                 className="text-xs font-black uppercase tracking-widest text-accent hover:underline flex items-center gap-1"
               >
                 All Guides <ChevronRight className="w-4 h-4" />

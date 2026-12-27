@@ -25,7 +25,7 @@ export function resolveBreadcrumbs(currentPath: string, customCrumbs?: Breadcrum
     return customCrumbs;
   }
 
-  if (!currentPath || currentPath === '/') {
+  if (!currentPath || currentPath === '/' || currentPath === '/404') {
     return [];
   }
 
@@ -65,7 +65,7 @@ export function resolveBreadcrumbs(currentPath: string, customCrumbs?: Breadcrum
       break;
 
     case 'reviews':
-      crumbs.push({ label: 'CRM Reviews', path: '/reviews' });
+      crumbs.push({ label: 'CRM Directory', path: '/directory' });
       if (secondSeg) {
         const reviews = getReviews();
         const review = reviews.find(r => r.slug === secondSeg || r.id === secondSeg);
@@ -89,7 +89,7 @@ export function resolveBreadcrumbs(currentPath: string, customCrumbs?: Breadcrum
       break;
 
     case 'guides':
-      crumbs.push({ label: 'Guides & Workbooks', path: '/guides' });
+      crumbs.push({ label: 'Guides & Workbooks', path: '/buyer-guide' });
       if (secondSeg) {
         const guides = getGuides();
         const guide = guides.find(g => g.slug === secondSeg || g.id === secondSeg);
@@ -170,7 +170,7 @@ export function resolveBreadcrumbs(currentPath: string, customCrumbs?: Breadcrum
     // alias pages never link to another alias (or to the bare /comparison path,
     // which is not prerendered and 404s).
     case 'guide':
-      crumbs.push({ label: 'Guides & Workbooks', path: '/guides' });
+      crumbs.push({ label: 'Guides & Workbooks', path: '/buyer-guide' });
       if (secondSeg) {
         const guides = getGuides();
         const guide = guides.find(g => g.slug === secondSeg || g.id === secondSeg);

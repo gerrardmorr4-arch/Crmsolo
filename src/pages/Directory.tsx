@@ -90,7 +90,7 @@ export const Directory: React.FC<DirectoryPageProps> = ({
 
       // Max Starting Price
       const startPrice = crm.startingPrice ?? crm.pricingTiers[0]?.price ?? 0;
-      if (startPrice > filters.maxStartingPrice) {
+      if (filters.maxStartingPrice < 300 && startPrice > filters.maxStartingPrice) {
         return false;
       }
 
