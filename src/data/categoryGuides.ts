@@ -154,4 +154,185 @@ export const CATEGORY_GUIDES: Record<string, CategoryGuide> = {
       'Buying sprint software for a solo workload a simple board would cover.',
     ],
   },
+
+  'task-management': {
+    heading: 'How to choose task management software that people actually update',
+    intro: 'Task management software fails in a predictable way: it is bought to create clarity, then quietly becomes a second inbox that nobody trusts because half the real work lives in chat, email and memory. The tool that wins is rarely the one with the most views. It is the one where capturing a task takes seconds, ownership is unambiguous, and a manager can see what is blocked without asking for a status meeting. Judge every platform in this category against those three tests before you look at automations or dashboards.',
+    sections: [
+      { heading: 'Capture speed beats feature depth', paragraphs: [
+        'Most tasks are born in a conversation, not at a desk. If adding one means opening an app, choosing a project, setting three fields and dismissing a template prompt, people will keep using sticky notes and messages instead. Look for fast capture from where work already happens: a keyboard shortcut, an email-to-task address, a chat integration, or a mobile quick-add that works offline. Then test it honestly — time how long it takes a non-technical teammate to add a task with an owner and a due date. Under fifteen seconds is a good sign; anything that needs training for basic capture will decay within a month.',
+        'The opposite trap is a tool so flexible that every team invents its own system. Custom fields, statuses and tags are useful, but unlimited flexibility produces five incompatible workflows in one account, and reporting across them becomes meaningless. Prefer sensible defaults you can adjust slightly over a blank canvas you must design.',
+      ]},
+      { heading: 'One owner, one due date, visible blockers', paragraphs: [
+        'A task with three assignees has no owner. Whatever platform you choose, enforce a house rule the software should make easy: exactly one accountable person, a due date that means something, and a way to flag blocked work that surfaces to whoever can unblock it. Check how the tool handles dependencies and waiting-on states, because a list of red overdue tasks with no reason attached teaches people to ignore red.',
+        'Recurring work deserves the same scrutiny. If your team runs weekly reports, monthly closes or regular client check-ins, test how recurrences behave when someone completes a task late or skips a cycle. Some tools spawn duplicates, others silently drop the next occurrence — both erode trust in the list.',
+      ]},
+      { heading: 'What to watch in 2027', paragraphs: [
+        'Expect AI assistance to move from summarising tasks to drafting them: turning meeting notes and message threads into assigned, dated tasks for human approval. That is genuinely useful for capture, but check the controls before enabling it — who approves AI-created tasks, what data leaves your workspace, and whether the feature is included or a per-seat add-on. Prices in this category also keep drifting upward as vendors bundle goals, docs and automation; in 2027, compare the tier you will actually need in a year, not the entry tier in the advertisement, and confirm renewal pricing in writing.',
+      ]},
+    ],
+    checklist: [
+      'Time a non-technical teammate adding a task with owner and due date; it should take seconds, not training.',
+      'Enforce one owner per task and test how blocked or waiting work surfaces.',
+      'Test recurring tasks completed late and skipped, and check for duplicates or silent drops.',
+      'Confirm guest and client visibility on the tier you will buy, not the tier in the demo.',
+      'Price the second year: per-seat growth, AI add-ons and renewal terms.',
+    ],
+    mistakes: [
+      'Buying the most flexible tool and letting every team invent an incompatible system.',
+      'Assigning tasks to groups, which means nobody is accountable.',
+      'Letting due dates become decorative by never reviewing overdue work.',
+      'Paying for goals, docs and automation bundles the team never opens.',
+    ],
+  },
+  'kanban-tools': {
+    heading: 'Kanban tools: when a board is enough, and when it is not',
+    intro: 'A kanban board is the simplest honest picture of work: columns for stages, cards for jobs, movement left to right. That simplicity is exactly why kanban tools spread — and why they disappoint when a team quietly needs dependencies, deadlines across projects, or reporting a board cannot give. The buying question is not which board looks best. It is whether your work is a flow to be visualised or a plan to be scheduled, because those need different software.',
+    sections: [
+      { heading: 'Work-in-progress limits are the point', paragraphs: [
+        'Kanban is not a to-do list drawn as columns; its discipline is limiting how much is in progress at once so work finishes instead of starting. Check whether the tool supports column limits and makes breaches visible, and whether cards can show age — how long a card has sat in a column is usually more revealing than how many cards there are. A board where everything is in progress and nothing moves is a wall of good intentions.',
+        'Also test what a card can carry without becoming a document: checklists, attachments, comments and due dates should be one click away, and moving a card should not require opening it. If updating the board feels like paperwork, the board will lag reality by days and stop being trusted in meetings.',
+      ]},
+      { heading: 'Boards versus plans', paragraphs: [
+        'Boards answer "where is everything?" They do not answer "will we hit the date?" If your work has hard deadlines, dependencies between teams, or capacity limits, you need timeline views, dependency handling and workload reporting alongside the board — or a different category of tool altogether. Many kanban products now add those views on higher tiers, so check which tier unlocks them before assuming the entry price is your price.',
+        'Swimlanes, filtering and saved views matter more than they sound once a board passes fifty cards. Test the board at your real volume, with your real card titles, and see whether a new joiner can find their work in under a minute.',
+      ]},
+      { heading: 'What to watch in 2027', paragraphs: [
+        'Boards are absorbing automation and AI triage: auto-assigning cards, suggesting due dates, flagging stale work. Useful, provided a human can see and override what the automation did. In 2027 also watch pricing fences — timeline views, guests and automation runs are the features most often moved up a tier at renewal. If your workflow depends on one of them, get the tier and price confirmed for the contract term, and keep an export of your boards so switching stays possible.',
+      ]},
+    ],
+    checklist: [
+      'Set work-in-progress limits in the trial and see whether breaches are visible at a glance.',
+      'Load the board with realistic volume and test filtering, swimlanes and card age.',
+      'Check which tier unlocks timeline views, dependencies and automation runs.',
+      'Confirm guests and clients see only their cards, on the tier you will buy.',
+      'Export a board and confirm the data is usable outside the tool.',
+    ],
+    mistakes: [
+      'Using columns as a prettier to-do list with no work-in-progress limits.',
+      'Letting one board grow to hundreds of cards nobody can scan.',
+      'Buying a board when the real problem is deadlines and dependencies.',
+      'Discovering at renewal that the timeline view moved to a higher tier.',
+    ],
+  },
+  'gantt-chart': {
+    heading: 'Gantt chart software without the false precision',
+    intro: 'A Gantt chart promises certainty: bars, dependencies and a finish date. Used well, it is the clearest way to show a client or a team how work sequences and where a delay actually matters. Used badly, it is a beautiful fiction updated the night before the meeting. The difference is rarely the software. It is whether dependencies are real, durations are honest, and someone owns keeping the plan current. Choose a tool that makes those three things easy, and be suspicious of any demo with a perfectly cascading plan.',
+    sections: [
+      { heading: 'Dependencies and the critical path', paragraphs: [
+        'The value of a Gantt chart is the dependency chain: if the foundations slip a week, what else moves? Test how the tool handles the four dependency types, lags and leads, and whether it highlights the critical path — the sequence with no slack. Then break the plan on purpose: drag a predecessor late and watch whether successors move, whether conflicts are flagged, and whether the finish date updates honestly or silently absorbs the delay.',
+        'Baselines matter just as much. You need to compare today\u2019s plan against the original commitment, or every slip quietly becomes the new normal. Check that baselines are available on your tier and that variance reporting is readable by someone who did not build the plan.',
+      ]},
+      { heading: 'Who updates it, and how often', paragraphs: [
+        'A Gantt chart is only as current as its last update, so the real evaluation is effort: can the people doing the work update progress from where they already are, or does one planner re-type everyone\u2019s status every Friday? Tools that connect tasks to the chart — complete the task, the bar moves — survive. Standalone charting tools fed by manual entry decay into presentation graphics.',
+        'Resource views deserve a test too. A plan that needs one person in three places at once is not a plan. Check overallocation warnings and how easily work can be levelled or reassigned without breaking dependencies.',
+      ]},
+      { heading: 'What to watch in 2027', paragraphs: [
+        'Expect more AI scheduling assistance: suggested durations from past projects, automatic rescheduling around absences, risk flags on tasks likely to slip. Treat these as prompts for a human planner, not as truth — the model does not know your client, your weather or your inspector. In 2027, also check data portability before committing: a multi-year programme locked in a proprietary format is expensive to move, so confirm export to common formats and what happens to your plans if you cancel.',
+      ]},
+    ],
+    checklist: [
+      'Break the plan in the trial: move a predecessor and verify successors, conflicts and finish date update honestly.',
+      'Confirm baselines and variance reporting are on the tier you will buy.',
+      'Test resource overallocation warnings with one person double-booked.',
+      'Check that completing tasks updates the chart without manual re-entry.',
+      'Confirm export formats and what happens to plans on cancellation.',
+    ],
+    mistakes: [
+      'Drawing bars with no real dependencies, producing a picture instead of a plan.',
+      'Reporting percentage complete that nobody can verify.',
+      'Letting one planner re-type status weekly until updates stop.',
+      'Presenting the finish date as certain when durations were guesses.',
+    ],
+  },
+  'time-tracking': {
+    heading: 'Time tracking software: accurate hours without surveillance creep',
+    intro: 'Time tracking sits on a fault line: businesses need accurate hours for billing, payroll and costing, while the people being tracked reasonably ask what else is being watched. The tools that work long term are the ones that make honest entry effortless and keep the purpose narrow and transparent. If your team experiences the software as surveillance, the data will be gamed, late or fictional — and you will have paid for numbers you cannot trust.',
+    sections: [
+      { heading: 'Entry friction decides data quality', paragraphs: [
+        'The best predictor of accurate timesheets is how little effort entry takes. Timers that start from the task, calendar or job the person is already looking at beat a separate portal visited on Friday afternoon. Test the mobile experience where work actually happens, including offline entry for sites with poor signal, and check how corrections work — people will forget to stop timers, and a humane edit flow with an audit trail beats rigid locking that encourages rounding everything to whole hours.',
+        'Rounding rules, minimum increments and approval flows should match how you bill and pay. If clients are billed in six-minute units or payroll runs weekly with overtime thresholds, confirm the tool models that natively rather than exporting to a spreadsheet for surgery every cycle.',
+      ]},
+      { heading: 'Purpose, privacy and trust', paragraphs: [
+        'Decide in writing what the data is for — client billing, job costing, payroll, capacity planning — and configure the tool to collect that and no more. Screenshot capture, keystroke logging and always-on location tracking change the relationship with your team and, in many jurisdictions, carry legal obligations. If a vendor\u2019s headline feature is monitoring, ask whether you need it, and how you would explain it to the people being monitored.',
+        'Visibility cuts both ways: let people see their own data, their billable ratio and how their hours were used. Transparency is what separates a costing tool from a spying tool in practice, whatever the brochure says.',
+      ]},
+      { heading: 'What to watch in 2027', paragraphs: [
+        'Automatic time capture from calendars, documents and app usage will keep improving, and AI-drafted timesheets for human approval are becoming normal. The questions to ask in 2027 are about consent and correction: what is captured, where is it processed, who can see the raw activity, and how easily can a person fix a wrong entry? Also watch per-seat pricing as tracking gets bundled into broader suites — a cheap timer that forces a suite upgrade for reporting is not cheap.',
+      ]},
+    ],
+    checklist: [
+      'Test entry where work happens, including mobile and offline, and time it.',
+      'Confirm rounding, overtime and approval rules match billing and payroll exactly.',
+      'Write down the purpose of tracking and disable collection beyond it.',
+      'Check employees can see and correct their own data with an audit trail.',
+      'Verify exports into your accounting and payroll systems before signing.',
+    ],
+    mistakes: [
+      'Buying monitoring features you cannot justify to the team.',
+      'Expecting Friday-afternoon recall to produce billable accuracy.',
+      'Locking timesheets so corrections become rounding and guesswork.',
+      'Tracking hours that nobody reviews or uses for costing.',
+    ],
+  },
+  'product-management': {
+    heading: 'Product management software: roadmaps people can trust',
+    intro: 'Product management tools promise one home for feedback, roadmaps, prioritisation and release planning. The failure mode is a roadmap that looks authoritative and means nothing: dates nobody committed to, priorities set by whoever shouted last, and customer feedback filed where it never influences a decision. Software cannot fix that, but the right tool makes the honest workflow the easy workflow — evidence linked to decisions, and a roadmap that distinguishes commitment from intention.',
+    sections: [
+      { heading: 'Feedback to decision, visibly', paragraphs: [
+        'Test the full loop: a customer request arrives, gets tagged and deduplicated, accumulates evidence, and eventually influences a prioritised item whose status the customer can be told about. If feedback lives in one module and the roadmap in another with no link between them, you have bought two filing cabinets. Check how duplicates merge, how revenue or segment weighting works if you use it, and whether sales and support can contribute without full licences.',
+        'Prioritisation frameworks — scoring models, opportunity trees, simple stack ranking — are only useful if the inputs are visible. A score nobody can interrogate becomes a rubber stamp. Prefer tools where the reasoning sits next to the ranking.',
+      ]},
+      { heading: 'Roadmaps: now, next, later beats fake dates', paragraphs: [
+        'Date-based roadmaps for work that is genuinely exploratory create broken promises. Look for horizon views — now, next, later — alongside date views for committed releases, and check audience controls: the board view, the sales view and the public view should come from one source with different detail, not three manually maintained copies. When dates do appear, the tool should make confidence and dependencies visible rather than implying certainty.',
+        'Release and launch coordination is the other half: checklists, stakeholder updates and changelog drafting. If launches still run from a spreadsheet, ask why before buying more roadmap features.',
+      ]},
+      { heading: 'What to watch in 2027', paragraphs: [
+        'AI summarisation of feedback at scale is the headline feature everywhere, and it is useful for clustering themes across thousands of requests. In 2027, interrogate it: can you trace a summary back to the underlying customer words, correct a misclassification, and keep sensitive feedback out of training data? Also expect continued consolidation — product tools being absorbed into broader work suites — so check export quality for feedback and roadmap data before a multi-year commitment.',
+      ]},
+    ],
+    checklist: [
+      'Run one real customer request through capture, dedupe, prioritisation and status update.',
+      'Confirm board, sales and public roadmap views come from one source.',
+      'Check horizon planning alongside dates, with confidence made visible.',
+      'Verify feedback contributors in sales and support do not need full licences.',
+      'Test export of feedback and roadmap data in a usable format.',
+    ],
+    mistakes: [
+      'Publishing date roadmaps for exploratory work and breaking promises quarterly.',
+      'Collecting feedback that never visibly influences a decision.',
+      'Maintaining separate roadmap copies for every audience by hand.',
+      'Letting an opaque priority score replace an actual decision.',
+    ],
+  },
+  'team-management': {
+    heading: 'Team management software: visibility without micromanagement',
+    intro: 'Team management software bundles goals, workload, one-to-ones, feedback and sometimes performance reviews into one place. Bought well, it replaces scattered documents and gives managers a fair, current picture. Bought badly, it becomes a reporting burden where people perform activity for the dashboard. The evaluation question is whether the tool reduces the cost of good management — clear goals, balanced workload, regular conversations — or merely digitises status theatre.',
+    sections: [
+      { heading: 'Workload first, goals second', paragraphs: [
+        'The most immediately useful view in this category is honest workload: who is overloaded, who has capacity, and what happens to deadlines when someone is away. Test how workload is calculated — task counts flatter, estimated hours are better, and both need a way to account for meetings and non-project work. If the tool cannot show that one person is carrying three critical paths, its goal dashboards are decoration.',
+        'Goals and OKRs then need to connect to the work itself. A goal that updates only when someone remembers to type a percentage will be stale at review time. Prefer goals linked to projects or metrics that move on their own, with a lightweight check-in rhythm the tool prompts rather than polices.',
+      ]},
+      { heading: 'Conversations and fairness', paragraphs: [
+        'One-to-one notes, feedback and review cycles involve sensitive data. Check permissions carefully: who can see notes, what happens when a manager changes, what an employee can see about themselves, and how data exports if someone leaves. In many jurisdictions employees have rights over this data; the tool should make honouring them straightforward, not a support ticket.',
+        'Also test the manager\u2019s weekly cost. If keeping the system current takes longer than the conversations it supports, managers will batch-update before reviews and the data will describe the review, not the work.',
+      ]},
+      { heading: 'What to watch in 2027', paragraphs: [
+        'AI drafting of reviews, summaries of one-to-ones and sentiment signals from messages are spreading fast in this category. In 2027, treat each as a policy decision before a feature toggle: what is analysed, who sees it, can employees opt out or correct it, and does it comply with employment and privacy law where your team works? Vendors will also keep bundling engagement surveys and recognition into suites; buy the modules you will run properly rather than the bundle that demos well.',
+      ]},
+    ],
+    checklist: [
+      'Test workload views with realistic hours, meetings and absence included.',
+      'Confirm goals update from linked work or metrics, not manual percentages.',
+      'Audit permissions for one-to-one notes, feedback and review data.',
+      'Time the manager\u2019s weekly upkeep; it must cost less than the conversations.',
+      'Check employee data export and deletion handling before rollout.',
+    ],
+    mistakes: [
+      'Measuring activity instead of workload, outcomes and fairness.',
+      'Launching OKRs with no link to actual projects or metrics.',
+      'Collecting sensitive feedback with unclear visibility rules.',
+      'Buying the full suite and running none of it properly.',
+    ],
+  },
 };
