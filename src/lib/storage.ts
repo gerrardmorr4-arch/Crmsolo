@@ -127,16 +127,10 @@ export function getReviews(): CRMReview[] {
       changed = true;
     } else {
       // Sync any missing new metadata fields like categoryBadge, featuresList, etc.
-      reviews[idx] = {
-        ...initRev,
-        ...reviews[idx],
-        featuresList: reviews[idx].featuresList || initRev.featuresList,
-        deployments: reviews[idx].deployments || initRev.deployments,
-        targetAgents: reviews[idx].targetAgents || initRev.targetAgents,
-        categoryBadge: reviews[idx].categoryBadge || initRev.categoryBadge,
-        pricingModel: reviews[idx].pricingModel || initRev.pricingModel,
-        startingPrice: reviews[idx].startingPrice ?? initRev.startingPrice,
-      };
+      // Editorial source of truth is the deployed code: sync pricing/content
+      // so returning visitors do not keep stale localStorage reviews.
+      reviews[idx] = { ...reviews[idx], ...initRev };
+      changed = true;
     }
   }
 
@@ -247,20 +241,10 @@ export function getBlogPosts(): BlogPost[] {
   const remediated = combined.map(p => {
     const fresh = allBaselinePosts.find(f => f.id === p.id);
     if (fresh) {
-      const pWords = p.content ? p.content.trim().split(/\s+/).filter(Boolean).length : 0;
-      const pExcerptLen = p.excerpt ? p.excerpt.length : 0;
-      if (pWords < 250 || pExcerptLen > 160 || pExcerptLen < 80) {
-        updated = true;
-        return {
-          ...p,
-          excerpt: fresh.excerpt,
-          content: fresh.content,
-          metaTitle: fresh.metaTitle,
-          metaDescription: fresh.metaDescription,
-          targetKeywords: fresh.targetKeywords,
-          featuredTools: fresh.featuredTools
-        };
-      }
+      // Baseline articles are editorial code, not user data: always sync so
+      // pricing/link refreshes reach returning visitors.
+      updated = true;
+      return { ...p, ...fresh };
     }
     return p;
   });
@@ -269,7 +253,7 @@ export function getBlogPosts(): BlogPost[] {
     localStorage.setItem(BLOG_POSTS_KEY, JSON.stringify(remediated));
     return remediated;
   }
-  return posts;
+  return remediated;
 }
 
 export function saveBlogPosts(posts: BlogPost[]): void {
