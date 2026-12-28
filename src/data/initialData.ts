@@ -29,36 +29,33 @@ export const initialReviews: CRMReview[] = [
     },
     pricingTiers: [
       {
-        name: 'Essential',
+        name: 'Lite (billed annually; $24 monthly)',
         price: 14,
         period: 'month',
         features: [
-          'Visual drag-and-drop pipeline',
-          'Custom fields (for Property Address, listing reference, Commission %)',
-          'Activity scheduling & calendar view',
-          'Lead Inbox for incoming web leads'
+          'Visual drag-and-drop pipeline, custom fields and activity scheduling',
+          'Checked 28 December 2026; confirm current plan names before buying',
+          'Email sync and workflow automation are not the Lite tier job'
         ]
       },
       {
-        name: 'Advanced',
-        price: 29,
+        name: 'Growth (billed annually; $49 monthly)',
+        price: 39,
         period: 'month',
         features: [
-          'Full email sync with open and click tracking',
-          'Automated email templates & sequences',
-          'Custom workflows (e.g. prompt for home anniversary 1 year after closing)',
-          'Scheduler link (like Calendly)'
+          'Two-way email sync with tracking and workflow automations',
+          'Email sequences, forecasts and meeting scheduler',
+          'The tier most solo agents should budget for'
         ]
       },
       {
-        name: 'Professional',
-        price: 49,
+        name: 'Premium (billed annually; $79 monthly)',
+        price: 59,
         period: 'month',
         features: [
-          'Active revenue forecasting & advanced charts',
-          'Required fields for stage changes (never forget commission notes!)',
-          'E-signatures built into deals',
-          'Priority telephone support'
+          'Team and reporting features above Growth',
+          'Ultimate is $79 billed annually / $99 monthly in December 2026 checks',
+          'Most solo agents will not need Premium or Ultimate'
         ]
       }
     ],
@@ -70,7 +67,7 @@ export const initialReviews: CRMReview[] = [
     ],
     cons: [
       'There is no permanent free tier — after the 14-day trial, you must subscribe.',
-      'To get automated email follow-up templates, you must pay for the Advanced plan ($29/mo).',
+      'Email sync and workflow automation sit on Growth ($39/seat/mo billed annually in December 2026 checks), not Lite.',
       'No native client-portal options, meaning you cannot share a direct deal checklist with your buyer.'
     ],
     verdict: 'If you want to look at a clean pipeline, know exactly who to call today, and spend less than 10 minutes a day on data entry, Pipedrive is our absolute top recommendation for solo agents. It is the easiest CRM to form a habit of using.',
@@ -112,7 +109,7 @@ As a solo agent, you are constantly on your phone between showings. Pipedrive's 
 
 ### The Pricing Verdict: Is It Worth It?
 
-For a single agent, the **Advanced plan ($29/mo)** represents the best sweet spot. At under $1/day, the ability to fully sync your email (Gmail/Outlook) so that every exchange with a client is automatically filed on their timeline is a massive timesaver.
+For a single agent, **Growth ($39/seat/mo billed annually, checked 28 December 2026)** is the realistic sweet spot. The ability to fully sync your email (Gmail/Outlook) so that every exchange with a client is automatically filed on their timeline is a massive timesaver.
 
 ### Setting up a pipeline that matches how deals really move
 
@@ -125,6 +122,10 @@ Pipedrive has renamed and repriced its plans in recent years, and older guides �
 ### Limits to plan around
 
 Pipedrive is a sales pipeline tool, not a marketing platform or a client portal. Long-term sphere nurture by email is possible with sequences, but it is not where the product is deepest, and many agents pair it with a dedicated email tool. There is no permanent free tier, so the trial period is when to test your real pipeline with real deals, not sample data. And like every CRM, it only reflects the discipline put into it: if deals are not moved and activities not logged, the clean visual board becomes a clean visual fiction. The agents who get value from it are the ones who spend a few minutes a day keeping it true.
+
+### December 2026 refresh: price the Growth tier
+
+Checked 28 December 2026, Pipedrive's published ladder is Lite $14, Growth $39, Premium $59 and Ultimate $79 per seat a month billed annually ($24/$49/$79/$99 monthly), excluding VAT where it applies. Budget from Growth if you need two-way email sync and automations. Read the full [Pipedrive pricing breakdown](/blog/pipedrive-pricing-real-estate-agents), compare [Pipedrive alternatives](/blog/pipedrive-alternatives-real-estate-agents) and [HubSpot vs Pipedrive](/compare/hubspot-vs-pipedrive), then run your seat count through the [ROI calculator](/calculator) and [feature checklist](/checklist). Disclosure: tracked referral links may earn CRMsolo a commission at no extra cost to you; see the [affiliate disclosure](/affiliate-disclosure).
     `
   },
   {
@@ -210,6 +211,10 @@ At $49/month annually, Streak costs more than Pipedrive's entry tier and approac
 ### Setup that works
 
 Keep one pipeline for transactions with verifiable stages, one for sphere follow-up, and resist building a box for everything. Use snippets for the five emails you send weekly, and let tracking inform follow-up timing rather than becoming surveillance theatre. Trial Pro+ (14 days) with real threads, not sample data, and decide before the trial ends whether inbox residence changed your daily habit — that, not the feature list, is the product.
+
+### December 2026 refresh: free is not a CRM
+
+Checked 28 December 2026, Streak Pro is $49 per user a month billed annually ($59 monthly) and Pro+ is $69/$89; the free plan is Gmail email tools without CRM pipelines. Price every seat, including an assistant. See [Streak pricing](/blog/streak-crm-pricing-real-estate-agents), [Copper alternatives](/blog/copper-crm-alternatives-real-estate-agents) for the other Gmail-native route, and the [directory](/directory) and [feature checklist](/checklist) before trialling. Disclosure: tracked referral links may earn CRMsolo a commission at no extra cost to you; see the [affiliate disclosure](/affiliate-disclosure).
 `
   },
   {
@@ -377,6 +382,10 @@ Check data export during the trial, not after a year of records. Confirm how con
 ### Who should skip it
 
 Skip Wise Agent if you want an IDX property-search website included, if video texting is your main outreach, or if a dated interface will stop you opening the app — the best CRM is the one you use daily. Choose it if you run transactions yourself without a coordinator, want one predictable flat bill, and value 24/7 human support when a closing problem lands at an awkward hour.
+
+### December 2026 refresh: flat rate, add-ons separate
+
+Checked 28 December 2026, Wise Agent remains the flat-rate option at $49 a month or $499 a year in published pricing, with texting historically a paid add-on with its own setup — confirm the current bundle and shared-login limit in writing. Compare the [Wise Agent pricing guide](/blog/wise-agent-pricing-real-estate-agents), [EngageBay alternatives](/blog/engagebay-alternatives-real-estate-agents), the [compare page](/compare) and [ROI calculator](/calculator) at your real team size. Disclosure: tracked referral links may earn CRMsolo a commission at no extra cost to you; see the [affiliate disclosure](/affiliate-disclosure).
     `
   },
   {
@@ -434,7 +443,7 @@ Skip Wise Agent if you want an IDX property-search website included, if video te
     ],
     cons: [
       'Completely useless if your agency uses Microsoft Outlook or Office 365.',
-      'Starting price of $29/mo is higher than Streak, and the Starter tier limits you to 2,500 contacts.',
+      'Basic is $23/seat/mo billed annually ($29 monthly) with a 2,500-contact cap; automation and bulk email wait for Professional at $59/$69 (checked 28 December 2026).',
       'No native real estate listing service portal integration out-of-the-box (requires Zapier).'
     ],
     verdict: 'If you love Google Workspace, use a Mac or iPad, and want an ultra-modern, zero-data-entry CRM that automatically grabs contact info from your emails, Copper is an absolute pleasure to use.',
@@ -541,6 +550,10 @@ Write the emails yourself, in your own voice, about your own streets. The platfo
 ### Who should skip it
 
 Skip ActiveCampaign if you mainly need deal tracking, if you will send one simple newsletter a month and nothing else, or if your list is large and low-value, where contact-based pricing punishes you for keeping it. In those cases a pipeline CRM with basic email, or a cheaper newsletter tool, will do the job with less learning curve. Choose it if email nurture is a genuine growth channel for your business and you will invest a few hours learning the automation builder — that investment is the price of admission, and it is why the same tool delights one agent and frustrates another.
+
+### December 2026 refresh: clean the list before you price it
+
+Checked 28 December 2026, ActiveCampaign at 1,000 contacts is Starter $15 a month billed yearly ($19 monthly), Plus $49/$59, Pro $79/$99 and Enterprise $145/$179, rising by contact band. Delete or archive dead contacts under the vendor's counting rules before importing. See [ActiveCampaign pricing by list size](/blog/activecampaign-pricing-real-estate-agents), [ActiveCampaign alternatives](/blog/activecampaign-alternatives-real-estate-agents), the [directory](/directory) and [feature checklist](/checklist). Disclosure: tracked referral links may earn CRMsolo a commission at no extra cost to you; see the [affiliate disclosure](/affiliate-disclosure).
     `
   },
   {
@@ -873,6 +886,10 @@ Decide your upgrade trigger in advance: branding removal, automation, or contact
 ### Who should skip it
 
 Skip HubSpot if your database already exceeds the free cap and Starter's limits would frustrate you, if you need real-estate-specific transaction tools, or if Professional-tier features are what you actually want at a solo budget. Choose it if you want a polished free database, scheduling and tracking now, with eyes open about the pricing cliff later.
+
+### December 2026 refresh: budget from list price
+
+Checked 28 December 2026, HubSpot Free remains capped at 2 users and 1,000 contacts in published checks, Starter lists at $20 a seat with new-customer promotions below that, and Sales Hub Professional is a far larger commitment with onboarding. Budget from list and renewal terms, not a promotion. See [HubSpot pricing](/blog/hubspot-crm-pricing-real-estate-agents), [HubSpot alternatives](/blog/hubspot-alternatives-real-estate-agents), [EngageBay vs HubSpot](/compare/engagebay-vs-hubspot) and the [ROI calculator](/calculator). Disclosure: tracked referral links may earn CRMsolo a commission at no extra cost to you; see the [affiliate disclosure](/affiliate-disclosure).
     `
   },
   {
