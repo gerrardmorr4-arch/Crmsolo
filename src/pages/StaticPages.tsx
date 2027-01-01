@@ -356,7 +356,7 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
             Analytics and advertising storage are denied by default (Google Consent Mode). In the EEA, UK
             and Switzerland, consent is collected by Google Privacy &amp; messaging, a Google-certified
             consent management platform; elsewhere our own banner asks. Only if you accept do we enable
-            Google Analytics 4 cookies (measurement ID G-1ZY4TRNJZJ) and load the AgentLane analytics
+            Google Analytics 4 cookies (measurement ID G-S6ZRMGXZRN) and load the AgentLane analytics
             snippet. They may process pages visited, approximate location, device and browser information,
             and similar site-activity data using cookies or similar technologies. If you reject, analytics
             cookies stay off. You can change your choice at any time with the "Cookie settings" link in
