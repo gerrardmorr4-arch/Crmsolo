@@ -1,9 +1,18 @@
 import React, { useEffect, useState } from 'react';
 
+type TcData = {
+  gdprApplies?: boolean;
+  cmpId?: number;
+  cmpLoaded?: boolean;
+  eventStatus?: string;
+  purpose?: { consents?: Record<string, boolean> };
+};
+
 declare global {
   interface Window {
     __crmsoloLoadAnalytics?: () => void;
-    __tcfapi?: (command: string, version: number, callback: (data: { gdprApplies?: boolean; cmpId?: number; cmpLoaded?: boolean } | null, success: boolean) => void) => void;
+    __tcfapi?: (command: string, version: number, callback: (data: TcData | null, success: boolean) => void) => void;
+    gtag?: (...args: unknown[]) => void;
   }
 }
 
@@ -11,42 +20,91 @@ export default function ConsentBanner() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
+    // Footer "Cookie settings" fallback: always able to reopen this banner,
+    // even when Google's revocation message does not appear.
+    const open = () => setVisible(true);
+    window.addEventListener('crmsolo:open-consent', open);
+
     let stored: string | null = null;
     try { stored = localStorage.getItem('crmsolo_consent'); } catch { /* show below */ }
-    if (stored) return;
-    // No double banner: where Google Privacy & messaging applies
-    // (EEA/UK/Switzerland, gdprApplies), the certified CMP owns consent
-    // and this custom GA4/AgentLane banner stays hidden. Elsewhere, or
-    // if the CMP never answers, fall back to the custom banner.
+    if (stored) return () => window.removeEventListener('crmsolo:open-consent', open);
+
+    // No double banner, but no dead end either: the custom banner stays
+    // hidden only if the Google CMP actually shows its UI (cmpuishown) or
+    // a TC consent already exists (tcloaded / useractioncomplete). A ping
+    // saying gdprApplies + cmpLoaded is NOT enough — the published message
+    // may never display (site still in AdSense review, no ad code, message
+    // capped), which previously left EEA visitors with no banner at all
+    // and no way to grant analytics consent.
     let settled = false;
+    let listenerAdded = false;
     const showCustom = () => { if (!settled) { settled = true; setVisible(true); } };
-    const deadline = Date.now() + 2500;
+    const cmpOwnsConsent = (data: TcData | null) => {
+      if (settled) return;
+      settled = true;
+      setVisible(false);
+      if (data?.eventStatus === 'tcloaded' || data?.eventStatus === 'useractioncomplete') {
+        // Sync analytics with the CMP choice (Purpose 1: store/access info).
+        const granted = data.purpose?.consents?.['1'] === true;
+        try { localStorage.setItem('crmsolo_consent', granted ? 'granted' : 'denied'); } catch { /* ignore */ }
+        if (granted) window.__crmsoloLoadAnalytics?.();
+      }
+    };
+    const deadline = Date.now() + 4000;
     const poll = () => {
       if (settled) return;
       if (typeof window.__tcfapi === 'function') {
+        if (!listenerAdded) {
+          listenerAdded = true;
+          window.__tcfapi('addEventListener', 2, (data, success) => {
+            if (!success || !data) return;
+            if (data.gdprApplies === false) { showCustom(); return; }
+            if (data.eventStatus === 'cmpuishown' || data.eventStatus === 'tcloaded' || data.eventStatus === 'useractioncomplete') {
+              cmpOwnsConsent(data);
+            }
+          });
+        }
         window.__tcfapi('ping', 2, (data, success) => {
-          if (success && data?.gdprApplies && data.cmpLoaded) { settled = true; return; }
+          if (settled) return;
           if (success && data && data.gdprApplies === false) showCustom();
-          else if (Date.now() < deadline) setTimeout(poll, 150);
+          else if (Date.now() < deadline) setTimeout(poll, 250);
           else showCustom();
         });
-      } else if (Date.now() < deadline) setTimeout(poll, 150);
+      } else if (Date.now() < deadline) setTimeout(poll, 250);
       else showCustom();
     };
     poll();
-    return () => { settled = true; };
+    return () => {
+      settled = true;
+      window.removeEventListener('crmsolo:open-consent', open);
+    };
   }, []);
 
   if (!visible) return null;
 
   const choose = (granted: boolean) => {
+    let wasGranted = false;
     try {
+      wasGranted = localStorage.getItem('crmsolo_consent') === 'granted';
       localStorage.setItem('crmsolo_consent', granted ? 'granted' : 'denied');
     } catch {
       // Storage unavailable: still honour the choice for this page view.
     }
-    if (granted) window.__crmsoloLoadAnalytics?.();
-    setVisible(false);
+    if (granted) {
+      // Consent update + granted page_view (see index.html) => GA4 collect.
+      window.__crmsoloLoadAnalytics?.();
+      setVisible(false);
+    } else {
+      window.gtag?.('consent', 'update', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied',
+      });
+      setVisible(false);
+      // Analytics already loaded under a previous grant: reload so it stops.
+      if (wasGranted) window.location.reload();
+    }
   };
 
   return (
