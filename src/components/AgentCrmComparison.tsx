@@ -43,7 +43,7 @@ const ROWS: ComparisonRow[] = [
     ],
     tradeOffs: [
       'There is no permanent free tier — after the 14-day trial, you must subscribe.',
-      'To get automated email follow-up templates, you must pay for the Advanced plan ($29/mo).',
+      'Email sync and workflow automation sit on Growth ($39/seat/mo billed annually, checked December 2026), not Lite.',
       'No native client-portal options, meaning you cannot share a direct deal checklist with your buyer.'
     ]
   },

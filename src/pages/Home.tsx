@@ -24,8 +24,8 @@ interface HomeProps {
 
 export default function Home({ reviews, guides, blogs, onNavigate }: HomeProps) {
   useSEO({
-    title: 'Best CRM for Solo Real Estate Agents (2026 Pricing)',
-    description: 'Pipedrive vs Streak vs Follow Up Boss for solo agents: 2026 pricing, editorial scores, pros/cons and an ROI calculator. No team bloat.',
+    title: 'Best CRM for Solo Real Estate Agents (2027 Pricing)',
+    description: 'Pipedrive vs Streak vs Follow Up Boss for solo agents: 2027 pricing, editorial scores, pros/cons and an ROI calculator. No team bloat.',
     keywords: ['real estate crm', 'solo real estate agent crm', 'pipedrive vs streak', 'follow up boss', 'agent tool'],
     ogType: 'website',
     faqSchema: faqData.map(f => ({ question: f.question, answer: f.answer.replace(/\*\*/g, '') }))

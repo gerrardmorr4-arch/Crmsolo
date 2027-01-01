@@ -64,13 +64,13 @@ const ROUTE_FALLBACKS: RouteFallback[] = [
   },
   {
     match: p => p === '/reviews',
-    title: 'CRM Reviews for Solo Agents (2026 Pricing & Scores)',
+    title: 'CRM Reviews for Solo Agents (2027 Pricing & Scores)',
     description: 'Read our honest verdicts and detailed reviews of Pipedrive, Streak, Follow Up Boss, Copper, and Wise Agent.',
     keywords: ['crm reviews', 'honest crm review', 'pipedrive review', 'streak review', 'follow up boss review']
   },
   {
     match: p => p === '/compare' || p === '/comparisons',
-    title: 'Real Estate CRM Head-to-Head Comparisons (2026)',
+    title: 'Real Estate CRM Head-to-Head Comparisons (2027)',
     description: 'Side-by-side CRM comparisons for solo agents: Pipedrive vs Streak, Follow Up Boss vs Real Geeks, and more, scored on pricing, pipelines, and lead conversion.',
     keywords: ['crm comparison', 'pipedrive vs streak', 'follow up boss vs real geeks', 'real estate crm comparison']
   },
