@@ -41,6 +41,10 @@
       also replaces the title, description, canonical and Open Graph tags above
       with route-specific values.
     -->
+    <!-- Google Privacy & messaging (Funding Choices) CMP, publisher pub-1587039209512710.
+         CMP only: no AdSense ad code / ad units are loaded by this tag. -->
+    <script async src="https://fundingchoicesmessages.google.com/i/pub-1587039209512710?ers=1"></script>
+    <script>(function() {function signalGooglefcPresent() {if (!window.frames['googlefcPresent']) {if (document.body) {const iframe = document.createElement('iframe'); iframe.style = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;'; iframe.style.display = 'none'; iframe.name = 'googlefcPresent'; document.body.appendChild(iframe);} else {setTimeout(signalGooglefcPresent, 0);}}}signalGooglefcPresent();})();</script>
     <!-- Analytics consent gate: GA4 + AgentLane load only after opt-in.
          Consent Mode defaults are denied until the visitor accepts. -->
     <script>
@@ -61,12 +65,17 @@
           ad_personalization: 'granted',
           analytics_storage: 'granted'
         });
+        window.__crmsoloLoadGA4();
         window.__WEBMCP_CONFIG__ = { domainPublicId: "dom-69afsedgtvdb" };
         var agentlane = document.createElement('script');
         agentlane.defer = true;
         agentlane.src = 'https://cdn.agentlane.com/v1/snippet.js';
         agentlane.setAttribute('data-domain', 'dom-69afsedgtvdb');
         document.head.appendChild(agentlane);
+      };
+      window.__crmsoloLoadGA4 = function () {
+        if (window.__crmsoloGA4Loaded) return;
+        window.__crmsoloGA4Loaded = true;
         var ga = document.createElement('script');
         ga.async = true;
         ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-1ZY4TRNJZJ';
@@ -74,6 +83,9 @@
         gtag('js', new Date());
         gtag('config', 'G-1ZY4TRNJZJ');
       };
+      // Consent Mode: tag present, all storage denied until custom banner
+      // accept or Google CMP analytics consent updates the state.
+      window.__crmsoloLoadGA4();
       try {
         if (localStorage.getItem('crmsolo_consent') === 'granted') {
           window.__crmsoloLoadAnalytics();

@@ -353,12 +353,14 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
 
           <h2 className="font-display font-bold text-primary text-base mt-4">2. Cookies, analytics, and consent</h2>
           <p>
-            Analytics cookies are off by default. Only if you accept in the consent banner do we load Google
-            Analytics 4 (measurement ID G-1ZY4TRNJZJ) and the AgentLane analytics snippet. They may process
-            pages visited, approximate location, device and browser information, and similar site-activity
-            data using cookies or similar technologies. If you reject, those scripts are not loaded. You can
-            change your choice at any time with the "Cookie settings" link in the footer, which clears your
-            stored choice and asks again.
+            Analytics and advertising storage are denied by default (Google Consent Mode). In the EEA, UK
+            and Switzerland, consent is collected by Google Privacy &amp; messaging, a Google-certified
+            consent management platform; elsewhere our own banner asks. Only if you accept do we enable
+            Google Analytics 4 cookies (measurement ID G-1ZY4TRNJZJ) and load the AgentLane analytics
+            snippet. They may process pages visited, approximate location, device and browser information,
+            and similar site-activity data using cookies or similar technologies. If you reject, analytics
+            cookies stay off. You can change your choice at any time with the "Cookie settings" link in
+            the footer.
           </p>
 
           <h2 className="font-display font-bold text-primary text-base mt-4">3. Advertising</h2>
@@ -371,8 +373,9 @@ export default function StaticPages({ pageType, onUpdateCMS, onNavigate }: Stati
             <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener" className="text-accent font-bold hover:underline"> Google Ads Settings</a>,
             and you can opt out of some third-party vendors' use of cookies for personalized advertising at
             <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener" className="text-accent font-bold hover:underline"> aboutads.info</a>.
-            Before personalized ads are served to visitors in the EEA or UK, a Google-certified consent
-            management platform will be used to obtain consent as required.
+            For visitors in the EEA, UK and Switzerland, consent for personalised ads is collected through
+            Google Privacy &amp; messaging, a Google-certified consent management platform integrated with
+            the IAB Transparency and Consent Framework.
           </p>
 
           <h2 className="font-display font-bold text-primary text-base mt-4">4. Outbound and referral links</h2>

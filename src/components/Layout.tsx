@@ -488,7 +488,7 @@ export default function Layout({ children, currentPath, onNavigate, stickyCta = 
           </div>
           <div className="flex gap-4 shrink-0 text-gray-400">
             <NavLink to='/' onNavigate={onNavigate} className="hover:text-white">Home</NavLink>
-            <button onClick={() => { try { localStorage.removeItem('crmsolo_consent'); } catch {} window.location.reload(); }} className="hover:text-white transition cursor-pointer">Cookie settings</button>
+            <button onClick={() => { const fc = (window as unknown as { googlefc?: { showRevocationMessage?: () => void } }).googlefc; if (fc?.showRevocationMessage) { fc.showRevocationMessage(); return; } try { localStorage.removeItem('crmsolo_consent'); } catch {} window.location.reload(); }} className="hover:text-white transition cursor-pointer">Cookie settings</button>
           </div>
         </div>
       </footer>

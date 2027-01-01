@@ -3,6 +3,7 @@ import React, { useEffect, useState } from 'react';
 declare global {
   interface Window {
     __crmsoloLoadAnalytics?: () => void;
+    __tcfapi?: (command: string, version: number, callback: (data: { gdprApplies?: boolean; cmpId?: number; cmpLoaded?: boolean } | null, success: boolean) => void) => void;
   }
 }
 
@@ -10,11 +11,30 @@ export default function ConsentBanner() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    try {
-      if (!localStorage.getItem('crmsolo_consent')) setVisible(true);
-    } catch {
-      setVisible(true);
-    }
+    let stored: string | null = null;
+    try { stored = localStorage.getItem('crmsolo_consent'); } catch { /* show below */ }
+    if (stored) return;
+    // No double banner: where Google Privacy & messaging applies
+    // (EEA/UK/Switzerland, gdprApplies), the certified CMP owns consent
+    // and this custom GA4/AgentLane banner stays hidden. Elsewhere, or
+    // if the CMP never answers, fall back to the custom banner.
+    let settled = false;
+    const showCustom = () => { if (!settled) { settled = true; setVisible(true); } };
+    const deadline = Date.now() + 2500;
+    const poll = () => {
+      if (settled) return;
+      if (typeof window.__tcfapi === 'function') {
+        window.__tcfapi('ping', 2, (data, success) => {
+          if (success && data?.gdprApplies && data.cmpLoaded) { settled = true; return; }
+          if (success && data && data.gdprApplies === false) showCustom();
+          else if (Date.now() < deadline) setTimeout(poll, 150);
+          else showCustom();
+        });
+      } else if (Date.now() < deadline) setTimeout(poll, 150);
+      else showCustom();
+    };
+    poll();
+    return () => { settled = true; };
   }, []);
 
   if (!visible) return null;
