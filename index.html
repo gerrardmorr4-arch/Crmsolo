@@ -54,18 +54,26 @@
         ad_storage: 'denied',
         ad_user_data: 'denied',
         ad_personalization: 'denied',
-        analytics_storage: 'denied'
+        analytics_storage: 'denied',
+        wait_for_update: 500
       });
       window.__crmsoloLoadAnalytics = function () {
         if (window.__crmsoloAnalyticsLoaded) return;
         window.__crmsoloAnalyticsLoaded = true;
+        var ga4AlreadyLoaded = !!window.__crmsoloGA4Loaded;
         gtag('consent', 'update', {
           ad_storage: 'granted',
           ad_user_data: 'granted',
           ad_personalization: 'granted',
           analytics_storage: 'granted'
         });
-        window.__crmsoloLoadGA4();
+        if (ga4AlreadyLoaded) {
+          // Config page_view already fired while denied; send a granted
+          // page_view now so the accept itself produces a collect hit.
+          gtag('event', 'page_view');
+        } else {
+          window.__crmsoloLoadGA4();
+        }
         window.__WEBMCP_CONFIG__ = { domainPublicId: "dom-69afsedgtvdb" };
         var agentlane = document.createElement('script');
         agentlane.defer = true;
@@ -85,12 +93,18 @@
       };
       // Consent Mode: tag present, all storage denied until custom banner
       // accept or Google CMP analytics consent updates the state.
-      window.__crmsoloLoadGA4();
+      // Returning granted visitors: apply the consent update BEFORE the
+      // GA4 config call, otherwise the config page_view is queued while
+      // still denied and no granted hit is sent for that page view.
       try {
         if (localStorage.getItem('crmsolo_consent') === 'granted') {
           window.__crmsoloLoadAnalytics();
+        } else {
+          window.__crmsoloLoadGA4();
         }
-      } catch (e) { /* storage unavailable: stay denied */ }
+      } catch (e) {
+        window.__crmsoloLoadGA4();
+      }
     </script>
   </head>
   <body>
