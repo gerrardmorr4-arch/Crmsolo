@@ -175,6 +175,8 @@ export interface PlanningCategory {
   toolCount: number; // Exact bracket number
   tagline: string;
   description: string;
+  metaTitle?: string;
+  metaDescription?: string;
   evaluationCriteria: string[];
   marketOverview: string;
   geoFocus: {

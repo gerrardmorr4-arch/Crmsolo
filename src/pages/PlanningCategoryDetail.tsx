@@ -31,16 +31,20 @@ import {
 const RELATED_GUIDES: Record<string, { href: string; label: string }[]> = {
   'job-costing': [
     { href: '/blog/procore-vs-buildertrend-job-costing-guide', label: 'Procore vs Buildertrend: Commercial vs Residential Job Costing' },
-    { href: '/blog/construction-job-costing-labor-burden-guide', label: 'Construction Job Costing: Labor Burden & WIP Billing Guide' }
+    { href: '/blog/construction-job-costing-labor-burden-guide', label: 'Construction Job Costing: Labor Burden & WIP Billing Guide' },
+    { href: '/planning-tools/project-management', label: 'Best Project Management Software Compared' }
   ],
   'agile-project-management': [
     { href: '/blog/best-agile-tools-for-startups-linear-vs-clickup', label: 'Best Agile Tools for Startups: Linear vs ClickUp' },
     { href: '/blog/scrum-vs-kanban-agile-framework-guide', label: 'Scrum vs Kanban: Which Agile Framework Fits Your Team?' },
-    { href: '/blog/kanban-wip-limits-velocity-multiplier', label: 'Kanban WIP Limits and Team Velocity' }
+    { href: '/blog/kanban-wip-limits-velocity-multiplier', label: 'Kanban WIP Limits and Team Velocity' },
+    { href: '/planning-tools/project-management', label: 'Best Project Management Software Compared' }
   ],
   'project-management': [
     { href: '/blog/how-to-choose-between-monday-asana-clickup', label: 'Monday vs Asana vs ClickUp: How to Choose' },
-    { href: '/blog/monday-vs-asana-vs-clickup-work-os-2026', label: 'Monday vs Asana vs ClickUp Work OS Comparison (2026)' }
+    { href: '/blog/monday-vs-asana-vs-clickup-work-os-2026', label: 'Monday vs Asana vs ClickUp Work OS Comparison' },
+    { href: '/planning-tools/agile-project-management', label: 'Best Agile Project Management Software Compared' },
+    { href: '/planning-tools/job-costing', label: 'Best Job Costing Software Compared' }
   ]
 };
 
@@ -97,12 +101,12 @@ const PlanningCategoryDetailInner: React.FC<PlanningCategoryDetailProps> = ({
 
   // Dynamic SEO & GEO
   useSEO({
-    title: (`Best ${category.name} Software 2026: ${category.toolCount} Compared`.length <= 60 ? `Best ${category.name} Software 2026: ${category.toolCount} Compared` : `Best ${category.name} Software (2026)`),
-    description: `Compare ${category.toolCount} ${category.name} tools${category.topTools.length ? ` including ${category.topTools.slice(0,3).map(t=>t.name).join(', ')}` : ''} — 2026 pricing, pros & cons.`,
+    title: category.metaTitle ?? (`Best ${category.name} Software 2027: ${category.toolCount} Compared`.length <= 60 ? `Best ${category.name} Software 2027: ${category.toolCount} Compared` : `Best ${category.name} Software (2027)`),
+    description: category.metaDescription ?? `Compare ${category.toolCount} ${category.name} tools${category.topTools.length ? ` including ${category.topTools.slice(0,3).map(t=>t.name).join(', ')}` : ''} — 2027 pricing, pros & cons.`,
     keywords: [
       category.name.toLowerCase(),
       `best ${category.name.toLowerCase()} software`,
-      `${category.name.toLowerCase()} reviews 2026`,
+      `${category.name.toLowerCase()} reviews 2027`,
       `${category.name.toLowerCase()} comparison`,
       ...category.evaluationCriteria.map(c => c.toLowerCase())
     ],

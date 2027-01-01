@@ -10,6 +10,8 @@ const PLANNING_CATEGORY_DEFS: Omit<PlanningCategory, 'toolCount'>[] = [
     name: 'Agile Project Management',
     tagline: 'Iterative sprint tracking, burndown metrics, and cross-functional team execution software.',
     description: 'Directory and expert evaluations of 8 Agile Project Management platforms. Built for engineering squads, Scrum teams, growth agencies, and agile real estate operations to track backlogs, user stories, velocity charts, and continuous delivery cycles.',
+    metaTitle: 'Best Agile Project Management Software 2027 | Jira vs Linear',
+    metaDescription: 'Compare Jira, Linear and ClickUp for Scrum and Kanban in 2027: sprint boards, pricing, pros, cons and which agile tool fits your team size.',
     evaluationCriteria: [
       'Sprint backlog management & flexible story point estimation',
       'Burndown, burnup, and cumulative flow velocity charts',
@@ -289,6 +291,8 @@ const PLANNING_CATEGORY_DEFS: Omit<PlanningCategory, 'toolCount'>[] = [
     name: 'Job Costing',
     tagline: 'Labor burden calculation, materials tracking, work-in-progress (WIP) accounting, and profitability analysis.',
     description: 'Directory of 3 Job Costing software systems. Engineered for general contractors, real estate developers, architectural firms, and field service contractors to prevent budget overruns and track actual vs. estimated project margins.',
+    metaTitle: 'Best Job Costing Software 2027 | Procore vs Buildertrend',
+    metaDescription: 'Compare job costing software for contractors in 2027: labour burden, WIP billing, accounting sync, pricing and Procore vs Buildertrend fit.',
     evaluationCriteria: [
       'Real-time labor burden calculation (wages, taxes, benefits, overtime)',
       'Subcontractor bid management and purchase order tracking',
@@ -702,6 +706,8 @@ const PLANNING_CATEGORY_DEFS: Omit<PlanningCategory, 'toolCount'>[] = [
     name: 'Project Management',
     tagline: 'Universal work orchestration, multi-view boards, cross-team collaboration, and enterprise portfolio oversight.',
     description: 'The directory and benchmark of 3 Project Management software solutions. Covering every tier from solo practitioner task managers to enterprise collaboration suites.',
+    metaTitle: 'Best Project Management Software 2027 Compared',
+    metaDescription: 'Compare Monday.com, Asana and ClickUp in 2027: pricing per seat, guests, automations, pros and cons, and which fits solo and small teams.',
     evaluationCriteria: [
       'Multi-view flexibility (List, Kanban, Gantt, Calendar, Workload, Map)',
       'Custom automation engine (no-code trigger & action builders)',
